@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "the-specification-gap"
 version = "1.0.0"
-description = "The Specification Gap: Why Two AI Agents Fail Where One Succeeds"
+description = "The Specification Gap: Coordination Failure Under Partial Knowledge in Code Agents"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 dependencies = [

@@ -1,6 +1,6 @@
 # The Specification Gap
 
-Research code and data for **"The Specification Gap: Why Two AI Agents Fail Where One Succeeds"**.
+Research code and data for **"The Specification Gap: Coordination Failure Under Partial Knowledge in Code Agents"**.
 
 This repository contains the experimental framework, benchmark data, and analysis scripts used to study how specification detail affects multi-agent code generation coordination.
 
