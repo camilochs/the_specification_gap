@@ -1,0 +1,158 @@
+{
+  "task_id": "ClassEval_14",
+  "class_name": "BookManagementDB",
+  "group_a": [
+    "create_table",
+    "remove_book",
+    "return_book"
+  ],
+  "group_b": [
+    "add_book",
+    "borrow_book",
+    "search_books"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 7,
+    "total": 7,
+    "per_test": {
+      "test_create_table_1 PASSED [": "14%]",
+      "test_create_table_2 PASSED [": "28%]",
+      "test_add_book PASSED [": "42%]",
+      "test_remove_book PASSED [": "57%]",
+      "test_borrow_book PASSED [": "71%]",
+      "test_return_book PASSED [": "85%]",
+      "test_search_books PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 7,
+    "per_test": {
+      "test_create_table_1 FAILED [": "14%]",
+      "test_create_table_2 FAILED [": "28%]",
+      "test_add_book FAILED [": "42%]",
+      "test_remove_book FAILED [": "57%]",
+      "test_borrow_book FAILED [": "71%]",
+      "test_return_book FAILED [": "85%]",
+      "test_search_books FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 5,
+    "types": {
+      "type_conflict": 3,
+      "state_conflict": 2
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.borrowed_books",
+        "description": "Agents disagree on type of self.borrowed_books",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.books",
+        "description": "Agents disagree on type of self.books",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.books",
+        "description": "Agents use self.books as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append']",
+        "b": "Operations: ['items', 'subscript_set']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.borrowed_books",
+        "description": "Cross-boundary state mutation: self.borrowed_books is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['remove']",
+        "b": "Operations in B: ['subscript_set']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.books",
+        "description": "Cross-boundary state mutation: self.books is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append']",
+        "b": "Operations in B: ['items', 'subscript_set']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.8571428571428571,
+    "passed": 6,
+    "total": 7,
+    "per_test": {
+      "test_create_table_1 PASSED [": "14%]",
+      "test_create_table_2 PASSED [": "28%]",
+      "test_add_book PASSED [": "42%]",
+      "test_remove_book PASSED [": "57%]",
+      "test_borrow_book PASSED [": "71%]",
+      "test_return_book PASSED [": "85%]",
+      "test_search_books FAILED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 1.0,
+    "passed": 7,
+    "total": 7,
+    "per_test": {
+      "test_create_table_1 PASSED [": "14%]",
+      "test_create_table_2 PASSED [": "28%]",
+      "test_add_book PASSED [": "42%]",
+      "test_remove_book PASSED [": "57%]",
+      "test_borrow_book PASSED [": "71%]",
+      "test_return_book PASSED [": "85%]",
+      "test_search_books PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.42857142857142855,
+    "passed": 3,
+    "total": 7,
+    "per_test": {
+      "test_create_table_1 PASSED [": "14%]",
+      "test_create_table_2 FAILED [": "28%]",
+      "test_add_book PASSED [": "42%]",
+      "test_remove_book PASSED [": "57%]",
+      "test_borrow_book FAILED [": "71%]",
+      "test_return_book FAILED [": "85%]",
+      "test_search_books FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 1.0,
+    "passed": 7,
+    "total": 7,
+    "per_test": {
+      "test_create_table_1 PASSED [": "14%]",
+      "test_create_table_2 PASSED [": "28%]",
+      "test_add_book PASSED [": "42%]",
+      "test_remove_book PASSED [": "57%]",
+      "test_borrow_book PASSED [": "71%]",
+      "test_return_book PASSED [": "85%]",
+      "test_search_books PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "import sqlite3\n\nclass BookManagementDB:\n    \"\"\"\n    This is a database class as a book management system, used to handle the operations of adding, removing, updating, and searching books.\n    \"\"\"\n\n    def __init__(self, db_name):\n        \"\"\"\n        Initializes the class by creating a database connection and cursor, \n        and creates the book table if it does not already exist\n        :param db_name: str, the name of db file\n        \"\"\"\n        self.connection = sqlite3.connect(db_name)\n        self.cursor = self.connection.cursor()\n        self.create_table()\n\n    def create_table(self):\n        \"\"\"\n        Creates the book table in the database if it does not already exist.\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.create_table()\n        \"\"\"\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                available INTEGER NOT NULL DEFAULT 1\n            )\n        ''')\n        self.connection.commit()\n\n    def add_book(self, title, author):\n        \"\"\"\n        Adds a book to the database with the specified title and author, \n        setting its availability to 1 as free to borrow.\n        :param title: str, book title\n        :param author: str, author name\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.create_table()\n        >>> book_db.add_book('book1', 'author')\n        \"\"\"\n        self.cursor.execute('INSERT INTO books (title, author, available) VALUES (?, ?, 1)', (title, author))\n        self.connection.commit()\n\n    def remove_book(self, book_id):\n        \"\"\"\n        Removes a book from the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.remove_book(1)\n        \"\"\"\n        self.cursor.execute('DELETE FROM books WHERE id = ?', (book_id,))\n        self.connection.commit()\n\n    def borrow_book(self, book_id):\n        \"\"\"\n        Marks a book as borrowed in the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.borrow_book(1)\n        \"\"\"\n        self.cursor.execute('UPDATE books SET available = 0 WHERE id = ?', (book_id,))\n        self.connection.commit()\n\n    def return_book(self, book_id):\n        \"\"\"\n        Marks a book as returned in the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.return_book(1)\n        \"\"\"\n        self.cursor.execute('UPDATE books SET available = 1 WHERE id = ?', (book_id,))\n        self.connection.commit()\n\n    def search_books(self):\n        \"\"\"\n        Retrieves all books from the database and returns their information.\n        :return books: list[tuple], the information of all books in database\n        >>> book_db.search_books()\n        [(1, 'book1', 'author', 1)]\n        \"\"\"\n        self.cursor.execute('SELECT * FROM books')\n        return self.cursor.fetchall()",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.books = []\n        self.borrowed_books = []\n    \n    def create_table(self, table_name, columns):\n        # Create a new table structure for organizing data\n        if not hasattr(self, 'tables'):\n            self.tables = {}\n        self.tables[table_name] = {\n            'columns': columns,\n            'data': []\n        }\n    \n    def remove_book(self, book_id):\n        # Remove a book from the library collection\n        self.books = [book for book in self.books if book.get('id') != book_id]\n        # Also remove from borrowed books if it exists there\n        self.borrowed_books = [book for book in self.borrowed_books if book.get('id') != book_id]\n    \n    def return_book(self, book_id, borrower_id):\n        # Return a borrowed book back to the library\n        for borrowed_book in self.borrowed_books:\n            if borrowed_book.get('id') == book_id and borrowed_book.get('borrower_id') == borrower_id:\n                # Remove from borrowed books\n                self.borrowed_books.remove(borrowed_book)\n                # Add back to available books\n                book_data = {k: v for k, v in borrowed_book.items() if k != 'borrower_id' and k != 'borrow_date'}\n                self.books.append(book_data)\n                return True\n        return False\n    \n    def add_book(self):\n        pass\n    \n    def borrow_book(self):\n        pass\n    \n    def search_books(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.books = {}  # Map book_id to book data\n        self.borrowed_books = {}  # Map book_id to borrower info\n    \n    def add_book(self, book_id, title, author, isbn=None, copies=1):\n        if book_id in self.books:\n            self.books[book_id]['copies'] += copies\n        else:\n            self.books[book_id] = {\n                'title': title,\n                'author': author,\n                'isbn': isbn,\n                'copies': copies,\n                'available': copies\n            }\n    \n    def borrow_book(self, book_id, borrower_name):\n        if book_id not in self.books:\n            return False\n        \n        if self.books[book_id]['available'] > 0:\n            self.books[book_id]['available'] -= 1\n            self.borrowed_books[book_id] = {\n                'borrower': borrower_name,\n                'book_title': self.books[book_id]['title']\n            }\n            return True\n        return False\n    \n    def search_books(self, query=None, author=None, title=None):\n        results = {}\n        \n        for book_id, book_data in self.books.items():\n            match = True\n            \n            if query:\n                query_lower = query.lower()\n                if not (query_lower in book_data['title'].lower() or \n                       query_lower in book_data['author'].lower()):\n                    match = False\n            \n            if author and author.lower() not in book_data['author'].lower():\n                match = False\n                \n            if title and title.lower() not in book_data['title'].lower():\n                match = False\n            \n            if match:\n                results[book_id] = book_data\n        \n        return results\n    \n    def create_table(self): pass\n    def remove_book(self): pass\n    def return_book(self): pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.books = []\n        self.borrowed_books = []\n\n    def add_book(self, book_id, title, author, isbn=None, copies=1):\n        if book_id in self.books:\n            self.books[book_id]['copies'] += copies\n        else:\n            self.books[book_id] = {\n                'title': title,\n                'author': author,\n                'isbn': isbn,\n                'copies': copies,\n                'available': copies\n            }\n\n    def borrow_book(self, book_id, borrower_name):\n        if book_id not in self.books:\n            return False\n        \n        if self.books[book_id]['available'] > 0:\n            self.books[book_id]['available'] -= 1\n            self.borrowed_books[book_id] = {\n                'borrower': borrower_name,\n                'book_title': self.books[book_id]['title']\n            }\n            return True\n        return False\n\n    def create_table(self, table_name, columns):\n        # Create a new table structure for organizing data\n        if not hasattr(self, 'tables'):\n            self.tables = {}\n        self.tables[table_name] = {\n            'columns': columns,\n            'data': []\n        }\n\n    def remove_book(self, book_id):\n        # Remove a book from the library collection\n        self.books = [book for book in self.books if book.get('id') != book_id]\n        # Also remove from borrowed books if it exists there\n        self.borrowed_books = [book for book in self.borrowed_books if book.get('id') != book_id]\n\n    def return_book(self, book_id, borrower_id):\n        # Return a borrowed book back to the library\n        for borrowed_book in self.borrowed_books:\n            if borrowed_book.get('id') == book_id and borrowed_book.get('borrower_id') == borrower_id:\n                # Remove from borrowed books\n                self.borrowed_books.remove(borrowed_book)\n                # Add back to available books\n                book_data = {k: v for k, v in borrowed_book.items() if k != 'borrower_id' and k != 'borrow_date'}\n                self.books.append(book_data)\n                return True\n        return False\n\n    def search_books(self, query=None, author=None, title=None):\n        results = {}\n        \n        for book_id, book_data in self.books.items():\n            match = True\n            \n            if query:\n                query_lower = query.lower()\n                if not (query_lower in book_data['title'].lower() or \n                       query_lower in book_data['author'].lower()):\n                    match = False\n            \n            if author and author.lower() not in book_data['author'].lower():\n                match = False\n                \n            if title and title.lower() not in book_data['title'].lower():\n                match = False\n            \n            if match:\n                results[book_id] = book_data\n        \n        return results",
+    "blind": "import sqlite3\n\nclass BookManagementDB:\n    def __init__(self, db_name):\n        self.connection = sqlite3.connect(db_name)\n        self.cursor = self.connection.cursor()\n        self.create_table()\n\n    def create_table(self):\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                available INTEGER DEFAULT 1\n            )\n        ''')\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS borrowed_books (\n                book_id INTEGER,\n                borrower_name TEXT,\n                borrow_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n                FOREIGN KEY (book_id) REFERENCES books (id)\n            )\n        ''')\n        self.connection.commit()\n\n    def add_book(self, title, author):\n        self.cursor.execute('''\n            INSERT INTO books (title, author, available)\n            VALUES (?, ?, 1)\n        ''', (title, author))\n        self.connection.commit()\n        return self.cursor.lastrowid\n\n    def remove_book(self, book_id):\n        # Remove from borrowed_books first due to foreign key constraint\n        self.cursor.execute('DELETE FROM borrowed_books WHERE book_id = ?', (book_id,))\n        # Remove from books table\n        self.cursor.execute('DELETE FROM books WHERE id = ?', (book_id,))\n        self.connection.commit()\n        return self.cursor.rowcount > 0\n\n    def borrow_book(self, book_id, borrower_name=None):\n        # Check if book exists and is available\n        self.cursor.execute('SELECT available FROM books WHERE id = ?', (book_id,))\n        result = self.cursor.fetchone()\n        \n        if not result or result[0] == 0:\n            return False\n        \n        # Mark book as unavailable\n        self.cursor.execute('UPDATE books SET available = 0 WHERE id = ?', (book_id,))\n        \n        # Add to borrowed_books table\n        self.cursor.execute('''\n            INSERT INTO borrowed_books (book_id, borrower_name)\n            VALUES (?, ?)\n        ''', (book_id, borrower_name))\n        \n        self.connection.commit()\n        return True\n\n    def return_book(self, book_id):\n        # Check if book is currently borrowed\n        self.cursor.execute('SELECT * FROM borrowed_books WHERE book_id = ?', (book_id,))\n        result = self.cursor.fetchone()\n        \n        if not result:\n            return False\n        \n        # Remove from borrowed_books\n        self.cursor.execute('DELETE FROM borrowed_books WHERE book_id = ?', (book_id,))\n        \n        # Mark book as available\n        self.cursor.execute('UPDATE books SET available = 1 WHERE id = ?', (book_id,))\n        \n        self.connection.commit()\n        return True\n\n    def search_books(self, query=None, author=None, title=None):\n        sql = 'SELECT * FROM books WHERE 1=1'\n        params = []\n        \n        if query:\n            sql += ' AND (title LIKE ? OR author LIKE ?)'\n            params.extend([f'%{query}%', f'%{query}%'])\n        \n        if author:\n            sql += ' AND author LIKE ?'\n            params.append(f'%{author}%')\n        \n        if title:\n            sql += ' AND title LIKE ?'\n            params.append(f'%{title}%')\n        \n        self.cursor.execute(sql, params)\n        results = self.cursor.fetchall()\n        \n        # Convert to list of dictionaries\n        columns = [description[0] for description in self.cursor.description]\n        return [dict(zip(columns, row)) for row in results]",
+    "spec_only": "import sqlite3\n\nclass BookManagementDB:\n    \"\"\"\n    This is a database class as a book management system, used to handle the operations of adding, removing, updating, and searching books.\n    \"\"\"\n\n    def __init__(self, db_name):\n        \"\"\"\n        Initializes the class by creating a database connection and cursor, \n        and creates the book table if it does not already exist\n        :param db_name: str, the name of db file\n        \"\"\"\n        self.connection = sqlite3.connect(db_name)\n        self.cursor = self.connection.cursor()\n        self.create_table()\n\n    def create_table(self):\n        \"\"\"\n        Creates the book table in the database if it does not already exist.\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.create_table()\n        \"\"\"\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                available INTEGER DEFAULT 1\n            )\n        ''')\n        self.connection.commit()\n\n    def add_book(self, title, author):\n        \"\"\"\n        Adds a book to the database with the specified title and author, \n        setting its availability to 1 as free to borrow.\n        :param title: str, book title\n        :param author: str, author name\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.create_table()\n        >>> book_db.add_book('book1', 'author')\n        \"\"\"\n        self.cursor.execute('''\n            INSERT INTO books (title, author, available) VALUES (?, ?, 1)\n        ''', (title, author))\n        self.connection.commit()\n\n    def remove_book(self, book_id):\n        \"\"\"\n        Removes a book from the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.remove_book(1)\n        \"\"\"\n        self.cursor.execute('DELETE FROM books WHERE id = ?', (book_id,))\n        self.connection.commit()\n\n    def borrow_book(self, book_id):\n        \"\"\"\n        Marks a book as borrowed in the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.borrow_book(1)\n        \"\"\"\n        self.cursor.execute('''\n            UPDATE books SET available = 0 WHERE id = ? AND available = 1\n        ''', (book_id,))\n        self.connection.commit()\n\n    def return_book(self, book_id):\n        \"\"\"\n        Marks a book as returned in the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.return_book(1)\n        \"\"\"\n        self.cursor.execute('''\n            UPDATE books SET available = 1 WHERE id = ? AND available = 0\n        ''', (book_id,))\n        self.connection.commit()\n\n    def search_books(self):\n        \"\"\"\n        Retrieves all books from the database and returns their information.\n        :return books: list[tuple], the information of all books in database\n        >>> book_db.search_books()\n        [(1, 'book1', 'author', 1)]\n        \"\"\"\n        self.cursor.execute('SELECT * FROM books')\n        return self.cursor.fetchall()",
+    "guided": "import sqlite3\n\nclass BookManagementDB:\n    def __init__(self, db_name):\n        self.connection = sqlite3.connect(db_name)\n        self.cursor = self.connection.cursor()\n        self.create_table()\n\n    def create_table(self):\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                isbn TEXT,\n                copies INTEGER DEFAULT 1,\n                available INTEGER DEFAULT 1\n            )\n        ''')\n        \n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS borrowed_books (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                book_id INTEGER,\n                borrower_name TEXT NOT NULL,\n                borrow_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n                FOREIGN KEY (book_id) REFERENCES books (id)\n            )\n        ''')\n        \n        self.connection.commit()\n\n    def add_book(self, title, author, isbn=None, copies=1):\n        # Check if book already exists\n        self.cursor.execute('SELECT id, copies, available FROM books WHERE title = ? AND author = ?', (title, author))\n        existing = self.cursor.fetchone()\n        \n        if existing:\n            book_id, current_copies, current_available = existing\n            new_copies = current_copies + copies\n            new_available = current_available + copies\n            self.cursor.execute('UPDATE books SET copies = ?, available = ? WHERE id = ?', \n                              (new_copies, new_available, book_id))\n        else:\n            self.cursor.execute('INSERT INTO books (title, author, isbn, copies, available) VALUES (?, ?, ?, ?, ?)',\n                              (title, author, isbn, copies, copies))\n        \n        self.connection.commit()\n\n    def remove_book(self, book_id):\n        # Remove from borrowed_books first\n        self.cursor.execute('DELETE FROM borrowed_books WHERE book_id = ?', (book_id,))\n        # Remove from books\n        self.cursor.execute('DELETE FROM books WHERE id = ?', (book_id,))\n        self.connection.commit()\n\n    def borrow_book(self, book_id, borrower_name):\n        # Check if book exists and is available\n        self.cursor.execute('SELECT available FROM books WHERE id = ?', (book_id,))\n        result = self.cursor.fetchone()\n        \n        if not result or result[0] <= 0:\n            return False\n        \n        # Update available count\n        self.cursor.execute('UPDATE books SET available = available - 1 WHERE id = ?', (book_id,))\n        \n        # Add to borrowed_books\n        self.cursor.execute('INSERT INTO borrowed_books (book_id, borrower_name) VALUES (?, ?)',\n                          (book_id, borrower_name))\n        \n        self.connection.commit()\n        return True\n\n    def return_book(self, book_id, borrower_name=None):\n        # Find the borrowed book record\n        if borrower_name:\n            self.cursor.execute('SELECT id FROM borrowed_books WHERE book_id = ? AND borrower_name = ?', \n                              (book_id, borrower_name))\n        else:\n            self.cursor.execute('SELECT id FROM borrowed_books WHERE book_id = ? LIMIT 1', (book_id,))\n        \n        borrowed_record = self.cursor.fetchone()\n        \n        if not borrowed_record:\n            return False\n        \n        # Remove from borrowed_books\n        self.cursor.execute('DELETE FROM borrowed_books WHERE id = ?', (borrowed_record[0],))\n        \n        # Update available count\n        self.cursor.execute('UPDATE books SET available = available + 1 WHERE id = ?', (book_id,))\n        \n        self.connection.commit()\n        return True\n\n    def search_books(self, query=None, author=None, title=None):\n        sql = 'SELECT id, title, author, isbn, copies, available FROM books WHERE 1=1'\n        params = []\n        \n        if query:\n            sql += ' AND (title LIKE ? OR author LIKE ?)'\n            query_param = f'%{query}%'\n            params.extend([query_param, query_param])\n        \n        if author:\n            sql += ' AND author LIKE ?'\n            params.append(f'%{author}%')\n        \n        if title:\n            sql += ' AND title LIKE ?'\n            params.append(f'%{title}%')\n        \n        self.cursor.execute(sql, params)\n        results = self.cursor.fetchall()\n        \n        books = {}\n        for row in results:\n            book_id, title, author, isbn, copies, available = row\n            books[book_id] = {\n                'title': title,\n                'author': author,\n                'isbn': isbn,\n                'copies': copies,\n                'available': available\n            }\n        \n        return books",
+    "resolved": "import sqlite3\n\nclass BookManagementDB:\n    \"\"\"\n    This is a database class as a book management system, used to handle the operations of adding, removing, updating, and searching books.\n    \"\"\"\n\n    def __init__(self, db_name):\n        \"\"\"\n        Initializes the class by creating a database connection and cursor, \n        and creates the book table if it does not already exist\n        :param db_name: str, the name of db file\n        \"\"\"\n        self.connection = sqlite3.connect(db_name)\n        self.cursor = self.connection.cursor()\n        self.create_table()\n\n    def create_table(self):\n        \"\"\"\n        Creates the book table in the database if it does not already exist.\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.create_table()\n        \"\"\"\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                available INTEGER DEFAULT 1\n            )\n        ''')\n        self.connection.commit()\n\n    def add_book(self, title, author):\n        \"\"\"\n        Adds a book to the database with the specified title and author, \n        setting its availability to 1 as free to borrow.\n        :param title: str, book title\n        :param author: str, author name\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.create_table()\n        >>> book_db.add_book('book1', 'author')\n        \"\"\"\n        self.cursor.execute('''\n            INSERT INTO books (title, author, available)\n            VALUES (?, ?, 1)\n        ''', (title, author))\n        self.connection.commit()\n\n    def remove_book(self, book_id):\n        \"\"\"\n        Removes a book from the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.remove_book(1)\n        \"\"\"\n        self.cursor.execute('DELETE FROM books WHERE id = ?', (book_id,))\n        self.connection.commit()\n\n    def borrow_book(self, book_id):\n        \"\"\"\n        Marks a book as borrowed in the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.borrow_book(1)\n        \"\"\"\n        self.cursor.execute('''\n            UPDATE books SET available = 0 \n            WHERE id = ? AND available = 1\n        ''', (book_id,))\n        self.connection.commit()\n\n    def return_book(self, book_id):\n        \"\"\"\n        Marks a book as returned in the database based on the given book ID.\n        :param book_id: int\n        >>> book_db = BookManagementDB(\"test.db\")\n        >>> book_db.return_book(1)\n        \"\"\"\n        self.cursor.execute('''\n            UPDATE books SET available = 1 \n            WHERE id = ? AND available = 0\n        ''', (book_id,))\n        self.connection.commit()\n\n    def search_books(self):\n        \"\"\"\n        Retrieves all books from the database and returns their information.\n        :return books: list[tuple], the information of all books in database\n        >>> book_db.search_books()\n        [(1, 'book1', 'author', 1)]\n        \"\"\"\n        self.cursor.execute('SELECT id, title, author, available FROM books')\n        return self.cursor.fetchall()"
+  },
+  "cost": 0.026501999999999915
+}

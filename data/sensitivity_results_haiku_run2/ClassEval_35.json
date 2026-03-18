@@ -1,0 +1,312 @@
+{
+  "task_id": "ClassEval_35",
+  "class_name": "EightPuzzle",
+  "group_a": [
+    "find_blank",
+    "get_possible_moves"
+  ],
+  "group_b": [
+    "move",
+    "solve"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.9523809523809523,
+        "passed": 20,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 PASSED [": "14%]",
+          "test_find_blank_4 PASSED [": "19%]",
+          "test_find_blank_5 PASSED [": "23%]",
+          "test_move_1 PASSED [": "28%]",
+          "test_move_2 PASSED [": "33%]",
+          "test_move_3 PASSED [": "38%]",
+          "test_move_4 PASSED [": "42%]",
+          "test_move_5 PASSED [": "47%]",
+          "test_get_possible_moves_1 PASSED [": "52%]",
+          "test_get_possible_moves_2 PASSED [": "57%]",
+          "test_get_possible_moves_3 PASSED [": "61%]",
+          "test_get_possible_moves_4 PASSED [": "66%]",
+          "test_get_possible_moves_5 PASSED [": "71%]",
+          "test_solve_1 PASSED [": "76%]",
+          "test_solve_2 PASSED [": "80%]",
+          "test_solve_3 PASSED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 PASSED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 15,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 PASSED [": "14%]",
+          "test_find_blank_4 PASSED [": "19%]",
+          "test_find_blank_5 PASSED [": "23%]",
+          "test_move_1 PASSED [": "28%]",
+          "test_move_2 PASSED [": "33%]",
+          "test_move_3 PASSED [": "38%]",
+          "test_move_4 PASSED [": "42%]",
+          "test_move_5 PASSED [": "47%]",
+          "test_get_possible_moves_1 FAILED [": "52%]",
+          "test_get_possible_moves_2 FAILED [": "57%]",
+          "test_get_possible_moves_3 FAILED [": "61%]",
+          "test_get_possible_moves_4 FAILED [": "66%]",
+          "test_get_possible_moves_5 FAILED [": "71%]",
+          "test_solve_1 PASSED [": "76%]",
+          "test_solve_2 PASSED [": "80%]",
+          "test_solve_3 PASSED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 PASSED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "return_type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "return_type_conflict",
+            "location": "method: find_blank (called by move)",
+            "description": "move calls find_blank which may return None in some paths",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "initial_state": "self.initial_state = initial_state",
+        "current_state": "self.current_state = [row[:] for row in initial_state]"
+      },
+      "init_b": {
+        "initial_state": "self.initial_state = [row[:] for row in initial_state]",
+        "goal_state": "self.goal_state = [[1, 2, 3], [4, 5, 6], [7, 8, 0]]"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.8095238095238095,
+        "passed": 17,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 FAILED [": "14%]",
+          "test_find_blank_4 FAILED [": "19%]",
+          "test_find_blank_5 FAILED [": "23%]",
+          "test_move_1 PASSED [": "28%]",
+          "test_move_2 PASSED [": "33%]",
+          "test_move_3 PASSED [": "38%]",
+          "test_move_4 PASSED [": "42%]",
+          "test_move_5 PASSED [": "47%]",
+          "test_get_possible_moves_1 PASSED [": "52%]",
+          "test_get_possible_moves_2 PASSED [": "57%]",
+          "test_get_possible_moves_3 PASSED [": "61%]",
+          "test_get_possible_moves_4 PASSED [": "66%]",
+          "test_get_possible_moves_5 PASSED [": "71%]",
+          "test_solve_1 PASSED [": "76%]",
+          "test_solve_2 PASSED [": "80%]",
+          "test_solve_3 PASSED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 PASSED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.19047619047619047,
+        "passed": 4,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 FAILED [": "14%]",
+          "test_find_blank_4 FAILED [": "19%]",
+          "test_find_blank_5 FAILED [": "23%]",
+          "test_move_1 FAILED [": "28%]",
+          "test_move_2 FAILED [": "33%]",
+          "test_move_3 FAILED [": "38%]",
+          "test_move_4 FAILED [": "42%]",
+          "test_move_5 PASSED [": "47%]",
+          "test_get_possible_moves_1 FAILED [": "52%]",
+          "test_get_possible_moves_2 FAILED [": "57%]",
+          "test_get_possible_moves_3 FAILED [": "61%]",
+          "test_get_possible_moves_4 FAILED [": "66%]",
+          "test_get_possible_moves_5 FAILED [": "71%]",
+          "test_solve_1 FAILED [": "76%]",
+          "test_solve_2 FAILED [": "80%]",
+          "test_solve_3 FAILED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 FAILED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "initial_state": "self.initial_state = [row[:] for row in initial_state]",
+        "current_state": "self.current_state = [row[:] for row in initial_state]"
+      },
+      "init_b": {
+        "initial_state": "self.initial_state = [row[:] for row in initial_state]",
+        "goal_state": "self.goal_state = [[1, 2, 3], [4, 5, 6], [7, 8, 0]]",
+        "visited": "self.visited = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.7619047619047619,
+        "passed": 16,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 FAILED [": "14%]",
+          "test_find_blank_4 FAILED [": "19%]",
+          "test_find_blank_5 FAILED [": "23%]",
+          "test_move_1 PASSED [": "28%]",
+          "test_move_2 PASSED [": "33%]",
+          "test_move_3 PASSED [": "38%]",
+          "test_move_4 PASSED [": "42%]",
+          "test_move_5 FAILED [": "47%]",
+          "test_get_possible_moves_1 PASSED [": "52%]",
+          "test_get_possible_moves_2 PASSED [": "57%]",
+          "test_get_possible_moves_3 PASSED [": "61%]",
+          "test_get_possible_moves_4 PASSED [": "66%]",
+          "test_get_possible_moves_5 PASSED [": "71%]",
+          "test_solve_1 PASSED [": "76%]",
+          "test_solve_2 PASSED [": "80%]",
+          "test_solve_3 PASSED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 PASSED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5714285714285714,
+        "passed": 12,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 FAILED [": "14%]",
+          "test_find_blank_4 FAILED [": "19%]",
+          "test_find_blank_5 FAILED [": "23%]",
+          "test_move_1 PASSED [": "28%]",
+          "test_move_2 PASSED [": "33%]",
+          "test_move_3 PASSED [": "38%]",
+          "test_move_4 PASSED [": "42%]",
+          "test_move_5 PASSED [": "47%]",
+          "test_get_possible_moves_1 FAILED [": "52%]",
+          "test_get_possible_moves_2 FAILED [": "57%]",
+          "test_get_possible_moves_3 FAILED [": "61%]",
+          "test_get_possible_moves_4 FAILED [": "66%]",
+          "test_get_possible_moves_5 FAILED [": "71%]",
+          "test_solve_1 PASSED [": "76%]",
+          "test_solve_2 PASSED [": "80%]",
+          "test_solve_3 PASSED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 PASSED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "initial_state": "self.initial_state = initial_state",
+        "current_state": "self.current_state = [row[:] for row in initial_state]"
+      },
+      "init_b": {
+        "initial_state": "self.initial_state = [row[:] for row in initial_state]",
+        "goal_state": "self.goal_state = [[1, 2, 3], [4, 5, 6], [7, 8, 0]]",
+        "state_to_moves": "self.state_to_moves = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5238095238095238,
+        "passed": 11,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 PASSED [": "4%]",
+          "test_find_blank_2 PASSED [": "9%]",
+          "test_find_blank_3 PASSED [": "14%]",
+          "test_find_blank_4 PASSED [": "19%]",
+          "test_find_blank_5 PASSED [": "23%]",
+          "test_move_1 PASSED [": "28%]",
+          "test_move_2 PASSED [": "33%]",
+          "test_move_3 PASSED [": "38%]",
+          "test_move_4 PASSED [": "42%]",
+          "test_move_5 FAILED [": "47%]",
+          "test_get_possible_moves_1 FAILED [": "52%]",
+          "test_get_possible_moves_2 FAILED [": "57%]",
+          "test_get_possible_moves_3 FAILED [": "61%]",
+          "test_get_possible_moves_4 FAILED [": "66%]",
+          "test_get_possible_moves_5 FAILED [": "71%]",
+          "test_solve_1 FAILED [": "76%]",
+          "test_solve_2 FAILED [": "80%]",
+          "test_solve_3 FAILED [": "85%]",
+          "test_solve_4 PASSED [": "90%]",
+          "test_solve_5 FAILED [": "95%]",
+          "test_solve_6 PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 21,
+        "per_test": {
+          "test_find_blank_1 FAILED [": "4%]",
+          "test_find_blank_2 FAILED [": "9%]",
+          "test_find_blank_3 FAILED [": "14%]",
+          "test_find_blank_4 FAILED [": "19%]",
+          "test_find_blank_5 FAILED [": "23%]",
+          "test_move_1 FAILED [": "28%]",
+          "test_move_2 FAILED [": "33%]",
+          "test_move_3 FAILED [": "38%]",
+          "test_move_4 FAILED [": "42%]",
+          "test_move_5 FAILED [": "47%]",
+          "test_get_possible_moves_1 FAILED [": "52%]",
+          "test_get_possible_moves_2 FAILED [": "57%]",
+          "test_get_possible_moves_3 FAILED [": "61%]",
+          "test_get_possible_moves_4 FAILED [": "66%]",
+          "test_get_possible_moves_5 FAILED [": "71%]",
+          "test_solve_1 FAILED [": "76%]",
+          "test_solve_2 FAILED [": "80%]",
+          "test_solve_3 FAILED [": "85%]",
+          "test_solve_4 FAILED [": "90%]",
+          "test_solve_5 FAILED [": "95%]",
+          "test_solve_6 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "initial_state": "self.initial_state = initial_state",
+        "current_state": "self.current_state = initial_state.copy()"
+      },
+      "init_b": {
+        "initial_state": "self.initial_state = tuple(initial_state)",
+        "goal_state": "self.goal_state = (0, 1, 2, 3, 4, 5, 6, 7, 8)",
+        "visited": "self.visited = {}  # Maps state tuples to their parent state for path reconstruction",
+        "solution_path": "self.solution_path = []"
+      }
+    }
+  },
+  "cost": 0.04635840000000013
+}

@@ -1,0 +1,216 @@
+{
+  "task_id": "ClassEval_2",
+  "class_name": "ArgumentParser",
+  "group_a": [
+    "parse_arguments",
+    "add_argument"
+  ],
+  "group_b": [
+    "get_argument",
+    "_convert_type"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_parse_arguments_1 PASSED [": "4%]",
+      "test_parse_arguments_2 PASSED [": "9%]",
+      "test_parse_arguments_3 PASSED [": "14%]",
+      "test_parse_arguments_4 PASSED [": "19%]",
+      "test_parse_arguments_5 PASSED [": "23%]",
+      "test_get_argument_1 PASSED [": "28%]",
+      "test_get_argument_2 PASSED [": "33%]",
+      "test_get_argument_3 PASSED [": "38%]",
+      "test_get_argument_4 PASSED [": "42%]",
+      "test_get_argument_5 PASSED [": "47%]",
+      "test_add_argument PASSED [": "52%]",
+      "test_add_argument_2 PASSED [": "57%]",
+      "test_add_argument_3 PASSED [": "61%]",
+      "test_add_argument_4 PASSED [": "66%]",
+      "test_add_argument_5 PASSED [": "71%]",
+      "test_convert_type_1 PASSED [": "76%]",
+      "test_convert_type_2 PASSED [": "80%]",
+      "test_convert_type_3 PASSED [": "85%]",
+      "test_convert_type_4 PASSED [": "90%]",
+      "test_convert_type_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_parse_arguments_1 FAILED [": "4%]",
+      "test_parse_arguments_2 FAILED [": "9%]",
+      "test_parse_arguments_3 FAILED [": "14%]",
+      "test_parse_arguments_4 FAILED [": "19%]",
+      "test_parse_arguments_5 FAILED [": "23%]",
+      "test_get_argument_1 FAILED [": "28%]",
+      "test_get_argument_2 FAILED [": "33%]",
+      "test_get_argument_3 FAILED [": "38%]",
+      "test_get_argument_4 FAILED [": "42%]",
+      "test_get_argument_5 FAILED [": "47%]",
+      "test_add_argument FAILED [": "52%]",
+      "test_add_argument_2 FAILED [": "57%]",
+      "test_add_argument_3 FAILED [": "61%]",
+      "test_add_argument_4 FAILED [": "66%]",
+      "test_add_argument_5 FAILED [": "71%]",
+      "test_convert_type_1 FAILED [": "76%]",
+      "test_convert_type_2 FAILED [": "80%]",
+      "test_convert_type_3 FAILED [": "85%]",
+      "test_convert_type_4 FAILED [": "90%]",
+      "test_convert_type_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 2,
+    "types": {
+      "type_conflict": 1,
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.arguments",
+        "description": "Agents disagree on type of self.arguments",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.arguments",
+        "description": "Cross-boundary state dependency on self.arguments with mutations",
+        "severity": "low",
+        "a": "Operations: ['append']",
+        "b": "Operations: read/write only"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.38095238095238093,
+    "passed": 8,
+    "total": 21,
+    "per_test": {
+      "test_parse_arguments_1 FAILED [": "4%]",
+      "test_parse_arguments_2 FAILED [": "9%]",
+      "test_parse_arguments_3 FAILED [": "14%]",
+      "test_parse_arguments_4 FAILED [": "19%]",
+      "test_parse_arguments_5 FAILED [": "23%]",
+      "test_get_argument_1 FAILED [": "28%]",
+      "test_get_argument_2 FAILED [": "33%]",
+      "test_get_argument_3 FAILED [": "38%]",
+      "test_get_argument_4 FAILED [": "42%]",
+      "test_get_argument_5 FAILED [": "47%]",
+      "test_add_argument PASSED [": "52%]",
+      "test_add_argument_2 PASSED [": "57%]",
+      "test_add_argument_3 PASSED [": "61%]",
+      "test_add_argument_4 PASSED [": "66%]",
+      "test_add_argument_5 PASSED [": "71%]",
+      "test_convert_type_1 PASSED [": "76%]",
+      "test_convert_type_2 FAILED [": "80%]",
+      "test_convert_type_3 PASSED [": "85%]",
+      "test_convert_type_4 PASSED [": "90%]",
+      "test_convert_type_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.38095238095238093,
+    "passed": 8,
+    "total": 21,
+    "per_test": {
+      "test_parse_arguments_1 FAILED [": "4%]",
+      "test_parse_arguments_2 FAILED [": "9%]",
+      "test_parse_arguments_3 FAILED [": "14%]",
+      "test_parse_arguments_4 FAILED [": "19%]",
+      "test_parse_arguments_5 FAILED [": "23%]",
+      "test_get_argument_1 FAILED [": "28%]",
+      "test_get_argument_2 FAILED [": "33%]",
+      "test_get_argument_3 FAILED [": "38%]",
+      "test_get_argument_4 FAILED [": "42%]",
+      "test_get_argument_5 FAILED [": "47%]",
+      "test_add_argument PASSED [": "52%]",
+      "test_add_argument_2 PASSED [": "57%]",
+      "test_add_argument_3 PASSED [": "61%]",
+      "test_add_argument_4 PASSED [": "66%]",
+      "test_add_argument_5 PASSED [": "71%]",
+      "test_convert_type_1 PASSED [": "76%]",
+      "test_convert_type_2 FAILED [": "80%]",
+      "test_convert_type_3 PASSED [": "85%]",
+      "test_convert_type_4 PASSED [": "90%]",
+      "test_convert_type_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.9523809523809523,
+    "passed": 20,
+    "total": 21,
+    "per_test": {
+      "test_parse_arguments_1 PASSED [": "4%]",
+      "test_parse_arguments_2 PASSED [": "9%]",
+      "test_parse_arguments_3 PASSED [": "14%]",
+      "test_parse_arguments_4 PASSED [": "19%]",
+      "test_parse_arguments_5 PASSED [": "23%]",
+      "test_get_argument_1 PASSED [": "28%]",
+      "test_get_argument_2 PASSED [": "33%]",
+      "test_get_argument_3 PASSED [": "38%]",
+      "test_get_argument_4 PASSED [": "42%]",
+      "test_get_argument_5 PASSED [": "47%]",
+      "test_add_argument PASSED [": "52%]",
+      "test_add_argument_2 PASSED [": "57%]",
+      "test_add_argument_3 PASSED [": "61%]",
+      "test_add_argument_4 PASSED [": "66%]",
+      "test_add_argument_5 PASSED [": "71%]",
+      "test_convert_type_1 PASSED [": "76%]",
+      "test_convert_type_2 PASSED [": "80%]",
+      "test_convert_type_3 PASSED [": "85%]",
+      "test_convert_type_4 PASSED [": "90%]",
+      "test_convert_type_5 FAILED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "class ArgumentParser:\n    \"\"\"\n    This is a class for parsing command line arguments to a dictionary.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the fields.\n        self.arguments is a dict that stores the args in a command line\n        self.requried is a set that stores the required arguments\n        self.types is a dict that stores type of every arguments.\n        >>> parser.arguments\n        {'key1': 'value1', 'option1': True}\n        >>> parser.required\n        {'arg1'}\n        >>> parser.types\n        {'arg1': 'type1'}\n        \"\"\"\n        self.arguments = {}\n        self.required = set()\n        self.types = {}\n\n    def parse_arguments(self, command_string):\n        \"\"\"\n        Parses the given command line argument string and invoke _convert_type to stores the parsed result in specific type in the arguments dictionary.\n        Checks for missing required arguments, if any, and returns False with the missing argument names, otherwise returns True.\n        :param command_string: str, command line argument string, formatted like \"python script.py --arg1=value1 -arg2 value2 --option1 -option2\"\n        :return tuple: (True, None) if parsing is successful, (False, missing_args) if parsing fails,\n            where missing_args is a set of the missing argument names which are str.\n        >>> parser.parse_arguments(\"python script.py --arg1=value1 -arg2 value2 --option1 -option2\")\n        (True, None)\n        >>> parser.arguments\n        {'arg1': 'value1', 'arg2': 'value2', 'option1': True, 'option2': True}\n        \"\"\"\n        self.arguments = {}\n        tokens = command_string.split()\n        \n        i = 0\n        while i < len(tokens):\n            token = tokens[i]\n            \n            if token.startswith('--'):\n                # Handle --arg=value or --option\n                if '=' in token:\n                    arg_name = token[2:].split('=')[0]\n                    value = token.split('=', 1)[1]\n                    self.arguments[arg_name] = self._convert_type(arg_name, value)\n                else:\n                    # Check if next token is a value or another argument\n                    arg_name = token[2:]\n                    if i + 1 < len(tokens) and not tokens[i + 1].startswith('-'):\n                        i += 1\n                        value = tokens[i]\n                        self.arguments[arg_name] = self._convert_type(arg_name, value)\n                    else:\n                        self.arguments[arg_name] = True\n                        \n            elif token.startswith('-'):\n                # Handle -arg value or -option\n                arg_name = token[1:]\n                if i + 1 < len(tokens) and not tokens[i + 1].startswith('-'):\n                    i += 1\n                    value = tokens[i]\n                    self.arguments[arg_name] = self._convert_type(arg_name, value)\n                else:\n                    self.arguments[arg_name] = True\n                    \n            i += 1\n        \n        # Check for missing required arguments\n        missing_args = self.required - set(self.arguments.keys())\n        if missing_args:\n            return (False, missing_args)\n        \n        return (True, None)\n\n    def get_argument(self, key):\n        \"\"\"\n        Retrieves the value of the specified argument from the arguments dictionary and returns it.\n        :param key: str, argument name\n        :return: The value of the argument, or None if the argument does not exist.\n        >>> parser.arguments\n        {'arg1': 'value1', 'arg2': 'value2', 'option1': True, 'option2': True}\n        >>> parser.get_argument('arg2')\n        'value2'\n        \"\"\"\n        return self.arguments.get(key, None)\n\n    def add_argument(self, arg, required=False, arg_type=str):\n        \"\"\"\n        Adds an argument to self.types and self.required.\n        Check if it is a required argument and store the argument type.\n        If the argument is set as required, it wull be added to the required set.\n        The argument type and name are stored in the types dictionary as key-value pairs.\n        :param arg: str, argument name\n        :param required: bool, whether the argument is required, default is False\n        :param arg_type:str, Argument type, default is str\n        >>> parser.add_argument('arg1', True, 'int')\n        >>> parser.required\n        {'arg1'}\n        >>> parser.types\n        {'arg1': 'int'}\n        \"\"\"\n        if required:\n            self.required.add(arg)\n        self.types[arg] = arg_type\n\n    def _convert_type(self, arg, value):\n        \"\"\"\n        Try to convert the type of input value by searching in self.types.\n        :param value: str, the input value in command line\n        :return: return corresponding value in self.types if convert successfully, or the input value oherwise\n        >>> parser.types\n        {'arg1': int}\n        >>> parser._convert_type('arg1', '21')\n        21\n        \"\"\"\n        if arg in self.types:\n            try:\n                return self.types[arg](value)\n            except (ValueError, TypeError):\n                return value\n        return value",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.arguments = []\n        self.parsed_args = {}\n    \n    def parse_arguments(self, args_list):\n        \"\"\"Parse command line arguments from a list of strings\"\"\"\n        self.parsed_args = {}\n        i = 0\n        \n        while i < len(args_list):\n            arg = args_list[i]\n            \n            # Find matching argument definition\n            arg_def = None\n            for argument in self.arguments:\n                if arg in [argument.get('name'), argument.get('short_name')]:\n                    arg_def = argument\n                    break\n            \n            if arg_def:\n                arg_key = arg_def['dest'] if 'dest' in arg_def else arg_def['name'].lstrip('-')\n                \n                if arg_def.get('action') == 'store_true':\n                    self.parsed_args[arg_key] = True\n                    i += 1\n                elif arg_def.get('action') == 'store_false':\n                    self.parsed_args[arg_key] = False\n                    i += 1\n                else:\n                    # Expects a value\n                    if i + 1 < len(args_list):\n                        value = args_list[i + 1]\n                        self.parsed_args[arg_key] = self._convert_type(value, arg_def.get('type'))\n                        i += 2\n                    else:\n                        raise ValueError(f\"Argument {arg} requires a value\")\n            else:\n                # Positional argument or unknown\n                i += 1\n        \n        return self.parsed_args\n    \n    def add_argument(self, name, **kwargs):\n        \"\"\"Add an argument definition\"\"\"\n        arg_def = {'name': name}\n        arg_def.update(kwargs)\n        self.arguments.append(arg_def)\n    \n    def get_argument(self):\n        pass\n    \n    def _convert_type(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.arguments = {}\n        self.parsed_args = {}\n    \n    def get_argument(self, name):\n        if name in self.parsed_args:\n            return self.parsed_args[name]\n        return None\n    \n    def _convert_type(self, value, target_type):\n        if target_type == int:\n            return int(value)\n        elif target_type == float:\n            return float(value)\n        elif target_type == bool:\n            if isinstance(value, str):\n                return value.lower() in ('true', '1', 'yes', 'on')\n            return bool(value)\n        elif target_type == str:\n            return str(value)\n        elif target_type == list:\n            if isinstance(value, str):\n                return value.split(',')\n            return list(value)\n        else:\n            return value\n    \n    def parse_arguments(self):\n        pass\n    \n    def add_argument(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.arguments = []\n        self.parsed_args = {}\n\n    def _convert_type(self, value, target_type):\n        if target_type == int:\n            return int(value)\n        elif target_type == float:\n            return float(value)\n        elif target_type == bool:\n            if isinstance(value, str):\n                return value.lower() in ('true', '1', 'yes', 'on')\n            return bool(value)\n        elif target_type == str:\n            return str(value)\n        elif target_type == list:\n            if isinstance(value, str):\n                return value.split(',')\n            return list(value)\n        else:\n            return value\n\n    def add_argument(self, name, **kwargs):\n        \"\"\"Add an argument definition\"\"\"\n        arg_def = {'name': name}\n        arg_def.update(kwargs)\n        self.arguments.append(arg_def)\n\n    def get_argument(self, name):\n        if name in self.parsed_args:\n            return self.parsed_args[name]\n        return None\n\n    def parse_arguments(self, args_list):\n        \"\"\"Parse command line arguments from a list of strings\"\"\"\n        self.parsed_args = {}\n        i = 0\n        \n        while i < len(args_list):\n            arg = args_list[i]\n            \n            # Find matching argument definition\n            arg_def = None\n            for argument in self.arguments:\n                if arg in [argument.get('name'), argument.get('short_name')]:\n                    arg_def = argument\n                    break\n            \n            if arg_def:\n                arg_key = arg_def['dest'] if 'dest' in arg_def else arg_def['name'].lstrip('-')\n                \n                if arg_def.get('action') == 'store_true':\n                    self.parsed_args[arg_key] = True\n                    i += 1\n                elif arg_def.get('action') == 'store_false':\n                    self.parsed_args[arg_key] = False\n                    i += 1\n                else:\n                    # Expects a value\n                    if i + 1 < len(args_list):\n                        value = args_list[i + 1]\n                        self.parsed_args[arg_key] = self._convert_type(value, arg_def.get('type'))\n                        i += 2\n                    else:\n                        raise ValueError(f\"Argument {arg} requires a value\")\n            else:\n                # Positional argument or unknown\n                i += 1\n        \n        return self.parsed_args",
+    "blind": "class ArgumentParser:\n\n    def __init__(self):\n        self.arguments = {}\n        self.required = set()\n        self.types = {}\n        self.parsed_args = {}\n\n    def parse_arguments(self, command_string):\n        \"\"\"Parse command line arguments from a string\"\"\"\n        self.parsed_args = {}\n        args_list = command_string.split()\n        i = 0\n        \n        while i < len(args_list):\n            arg = args_list[i]\n            \n            # Check if this argument is defined\n            if arg in self.arguments:\n                arg_key = arg.lstrip('-')\n                arg_type = self.types.get(arg, str)\n                \n                # Check if it's a boolean flag\n                if arg_type == bool:\n                    self.parsed_args[arg_key] = True\n                    i += 1\n                else:\n                    # Expects a value\n                    if i + 1 < len(args_list):\n                        value = args_list[i + 1]\n                        self.parsed_args[arg_key] = self._convert_type(arg, value)\n                        i += 2\n                    else:\n                        raise ValueError(f\"Argument {arg} requires a value\")\n            else:\n                # Skip unknown arguments\n                i += 1\n        \n        # Check required arguments\n        for req_arg in self.required:\n            arg_key = req_arg.lstrip('-')\n            if arg_key not in self.parsed_args:\n                raise ValueError(f\"Required argument {req_arg} not provided\")\n        \n        return self.parsed_args\n\n    def get_argument(self, key):\n        \"\"\"Get parsed argument value by key\"\"\"\n        return self.parsed_args.get(key)\n\n    def add_argument(self, arg, required=False, arg_type=str):\n        \"\"\"Add an argument definition\"\"\"\n        self.arguments[arg] = True\n        self.types[arg] = arg_type\n        if required:\n            self.required.add(arg)\n\n    def _convert_type(self, arg, value):\n        \"\"\"Convert string value to specified type\"\"\"\n        target_type = self.types.get(arg, str)\n        \n        if target_type == int:\n            return int(value)\n        elif target_type == float:\n            return float(value)\n        elif target_type == bool:\n            if isinstance(value, str):\n                return value.lower() in ('true', '1', 'yes', 'on')\n            return bool(value)\n        elif target_type == str:\n            return str(value)\n        elif target_type == list:\n            if isinstance(value, str):\n                return value.split(',')\n            return list(value)\n        else:\n            return value",
+    "guided": "class ArgumentParser:\n\n    def __init__(self):\n        self.arguments = {}\n        self.required = set()\n        self.types = {}\n        self.parsed_args = {}\n\n    def parse_arguments(self, command_string):\n        \"\"\"Parse command line arguments from a command string\"\"\"\n        # Split command string into list of arguments\n        if isinstance(command_string, str):\n            args_list = command_string.split()\n        else:\n            args_list = command_string\n            \n        self.parsed_args = {}\n        i = 0\n        \n        while i < len(args_list):\n            arg = args_list[i]\n            \n            # Find matching argument definition\n            arg_def = None\n            arg_key = None\n            \n            for key, argument in self.arguments.items():\n                if arg in [argument.get('name'), argument.get('short_name')]:\n                    arg_def = argument\n                    arg_key = key\n                    break\n            \n            if arg_def:\n                if arg_def.get('action') == 'store_true':\n                    self.parsed_args[arg_key] = True\n                    i += 1\n                elif arg_def.get('action') == 'store_false':\n                    self.parsed_args[arg_key] = False\n                    i += 1\n                else:\n                    # Expects a value\n                    if i + 1 < len(args_list):\n                        value = args_list[i + 1]\n                        converted_value = self._convert_type(arg_key, value)\n                        self.parsed_args[arg_key] = converted_value\n                        i += 2\n                    else:\n                        raise ValueError(f\"Argument {arg} requires a value\")\n            else:\n                # Skip unknown arguments\n                i += 1\n        \n        # Check required arguments\n        for req_arg in self.required:\n            if req_arg not in self.parsed_args:\n                raise ValueError(f\"Required argument {req_arg} not provided\")\n        \n        return self.parsed_args\n\n    def get_argument(self, key):\n        \"\"\"Get parsed argument value by key\"\"\"\n        if key in self.parsed_args:\n            return self.parsed_args[key]\n        return None\n\n    def add_argument(self, arg, required=False, arg_type=str):\n        \"\"\"Add an argument definition\"\"\"\n        # Extract key from argument name\n        key = arg.lstrip('-')\n        \n        arg_def = {\n            'name': arg,\n            'type': arg_type\n        }\n        \n        self.arguments[key] = arg_def\n        self.types[key] = arg_type\n        \n        if required:\n            self.required.add(key)\n\n    def _convert_type(self, arg, value):\n        \"\"\"Convert value to the specified type for the argument\"\"\"\n        target_type = self.types.get(arg, str)\n        \n        if target_type == int:\n            return int(value)\n        elif target_type == float:\n            return float(value)\n        elif target_type == bool:\n            if isinstance(value, str):\n                return value.lower() in ('true', '1', 'yes', 'on')\n            return bool(value)\n        elif target_type == str:\n            return str(value)\n        elif target_type == list:\n            if isinstance(value, str):\n                return value.split(',')\n            return list(value)\n        else:\n            return value",
+    "resolved": "class ArgumentParser:\n    \"\"\"\n    This is a class for parsing command line arguments to a dictionary.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the fields.\n        self.arguments is a dict that stores the args in a command line\n        self.requried is a set that stores the required arguments\n        self.types is a dict that stores type of every arguments.\n        >>> parser.arguments\n        {'key1': 'value1', 'option1': True}\n        >>> parser.required\n        {'arg1'}\n        >>> parser.types\n        {'arg1': 'type1'}\n        \"\"\"\n        self.arguments = {}\n        self.required = set()\n        self.types = {}\n\n    def parse_arguments(self, command_string):\n        \"\"\"\n        Parses the given command line argument string and invoke _convert_type to stores the parsed result in specific type in the arguments dictionary.\n        Checks for missing required arguments, if any, and returns False with the missing argument names, otherwise returns True.\n        :param command_string: str, command line argument string, formatted like \"python script.py --arg1=value1 -arg2 value2 --option1 -option2\"\n        :return tuple: (True, None) if parsing is successful, (False, missing_args) if parsing fails,\n            where missing_args is a set of the missing argument names which are str.\n        >>> parser.parse_arguments(\"python script.py --arg1=value1 -arg2 value2 --option1 -option2\")\n        (True, None)\n        >>> parser.arguments\n        {'arg1': 'value1', 'arg2': 'value2', 'option1': True, 'option2': True}\n        \"\"\"\n        self.arguments = {}\n        \n        # Split command string into tokens\n        tokens = command_string.split()\n        if len(tokens) > 0 and tokens[0].endswith('.py'):\n            tokens = tokens[1:]  # Skip script name\n        \n        i = 0\n        while i < len(tokens):\n            token = tokens[i]\n            \n            if token.startswith('--'):\n                # Long form argument\n                if '=' in token:\n                    # Format: --arg=value\n                    arg_name, value = token[2:].split('=', 1)\n                    self.arguments[arg_name] = self._convert_type(arg_name, value)\n                    i += 1\n                else:\n                    # Format: --arg or --option\n                    arg_name = token[2:]\n                    if i + 1 < len(tokens) and not tokens[i + 1].startswith('-'):\n                        # Has value\n                        value = tokens[i + 1]\n                        self.arguments[arg_name] = self._convert_type(arg_name, value)\n                        i += 2\n                    else:\n                        # Boolean flag\n                        self.arguments[arg_name] = True\n                        i += 1\n            elif token.startswith('-'):\n                # Short form argument\n                arg_name = token[1:]\n                if i + 1 < len(tokens) and not tokens[i + 1].startswith('-'):\n                    # Has value\n                    value = tokens[i + 1]\n                    self.arguments[arg_name] = self._convert_type(arg_name, value)\n                    i += 2\n                else:\n                    # Boolean flag\n                    self.arguments[arg_name] = True\n                    i += 1\n            else:\n                i += 1\n        \n        # Check for missing required arguments\n        missing_args = self.required - set(self.arguments.keys())\n        if missing_args:\n            return (False, missing_args)\n        \n        return (True, None)\n\n    def get_argument(self, key):\n        \"\"\"\n        Retrieves the value of the specified argument from the arguments dictionary and returns it.\n        :param key: str, argument name\n        :return: The value of the argument, or None if the argument does not exist.\n        >>> parser.arguments\n        {'arg1': 'value1', 'arg2': 'value2', 'option1': True, 'option2': True}\n        >>> parser.get_argument('arg2')\n        'value2'\n        \"\"\"\n        return self.arguments.get(key, None)\n\n    def add_argument(self, arg, required=False, arg_type=str):\n        \"\"\"\n        Adds an argument to self.types and self.required.\n        Check if it is a required argument and store the argument type.\n        If the argument is set as required, it wull be added to the required set.\n        The argument type and name are stored in the types dictionary as key-value pairs.\n        :param arg: str, argument name\n        :param required: bool, whether the argument is required, default is False\n        :param arg_type:str, Argument type, default is str\n        >>> parser.add_argument('arg1', True, 'int')\n        >>> parser.required\n        {'arg1'}\n        >>> parser.types\n        {'arg1': 'int'}\n        \"\"\"\n        if required:\n            self.required.add(arg)\n        self.types[arg] = arg_type\n\n    def _convert_type(self, arg, value):\n        \"\"\"\n        Try to convert the type of input value by searching in self.types.\n        :param value: str, the input value in command line\n        :return: return corresponding value in self.types if convert successfully, or the input value oherwise\n        >>> parser.types\n        {'arg1': int}\n        >>> parser._convert_type('arg1', '21')\n        21\n        \"\"\"\n        if arg not in self.types:\n            return value\n        \n        target_type = self.types[arg]\n        \n        try:\n            if target_type == int:\n                return int(value)\n            elif target_type == float:\n                return float(value)\n            elif target_type == bool:\n                if isinstance(value, str):\n                    return value.lower() in ('true', '1', 'yes', 'on')\n                return bool(value)\n            elif target_type == str:\n                return str(value)\n            elif target_type == list:\n                if isinstance(value, str):\n                    return value.split(',')\n                return list(value)\n            else:\n                return value\n        except (ValueError, TypeError):\n            return value",
+    "spec_only": "class ArgumentParser:\n    \"\"\"\n    This is a class for parsing command line arguments to a dictionary.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the fields.\n        self.arguments is a dict that stores the args in a command line\n        self.requried is a set that stores the required arguments\n        self.types is a dict that stores type of every arguments.\n        >>> parser.arguments\n        {'key1': 'value1', 'option1': True}\n        >>> parser.required\n        {'arg1'}\n        >>> parser.types\n        {'arg1': 'type1'}\n        \"\"\"\n        self.arguments = {}\n        self.required = set()\n        self.types = {}\n\n    def parse_arguments(self, command_string):\n        \"\"\"\n        Parses the given command line argument string and invoke _convert_type to stores the parsed result in specific type in the arguments dictionary.\n        Checks for missing required arguments, if any, and returns False with the missing argument names, otherwise returns True.\n        :param command_string: str, command line argument string, formatted like \"python script.py --arg1=value1 -arg2 value2 --option1 -option2\"\n        :return tuple: (True, None) if parsing is successful, (False, missing_args) if parsing fails,\n            where missing_args is a set of the missing argument names which are str.\n        >>> parser.parse_arguments(\"python script.py --arg1=value1 -arg2 value2 --option1 -option2\")\n        (True, None)\n        >>> parser.arguments\n        {'arg1': 'value1', 'arg2': 'value2', 'option1': True, 'option2': True}\n        \"\"\"\n        self.arguments = {}\n        \n        # Split command string into tokens\n        tokens = command_string.split()\n        \n        # Skip the first two tokens (python script.py)\n        if len(tokens) >= 2:\n            tokens = tokens[2:]\n        \n        i = 0\n        while i < len(tokens):\n            token = tokens[i]\n            \n            if token.startswith('--') or token.startswith('-'):\n                # Handle --arg=value format\n                if '=' in token:\n                    arg_name, value = token.split('=', 1)\n                    arg_name = arg_name.lstrip('-')\n                    self.arguments[arg_name] = self._convert_type(arg_name, value)\n                    i += 1\n                else:\n                    # Handle -arg value or --arg value format\n                    arg_name = token.lstrip('-')\n                    \n                    # Check if next token exists and is not another argument\n                    if i + 1 < len(tokens) and not tokens[i + 1].startswith('-'):\n                        value = tokens[i + 1]\n                        self.arguments[arg_name] = self._convert_type(arg_name, value)\n                        i += 2\n                    else:\n                        # Boolean flag (no value)\n                        self.arguments[arg_name] = True\n                        i += 1\n            else:\n                i += 1\n        \n        # Check for missing required arguments\n        missing_args = self.required - set(self.arguments.keys())\n        if missing_args:\n            return (False, missing_args)\n        \n        return (True, None)\n\n    def get_argument(self, key):\n        \"\"\"\n        Retrieves the value of the specified argument from the arguments dictionary and returns it.\n        :param key: str, argument name\n        :return: The value of the argument, or None if the argument does not exist.\n        >>> parser.arguments\n        {'arg1': 'value1', 'arg2': 'value2', 'option1': True, 'option2': True}\n        >>> parser.get_argument('arg2')\n        'value2'\n        \"\"\"\n        return self.arguments.get(key, None)\n\n    def add_argument(self, arg, required=False, arg_type=str):\n        \"\"\"\n        Adds an argument to self.types and self.required.\n        Check if it is a required argument and store the argument type.\n        If the argument is set as required, it wull be added to the required set.\n        The argument type and name are stored in the types dictionary as key-value pairs.\n        :param arg: str, argument name\n        :param required: bool, whether the argument is required, default is False\n        :param arg_type:str, Argument type, default is str\n        >>> parser.add_argument('arg1', True, 'int')\n        >>> parser.required\n        {'arg1'}\n        >>> parser.types\n        {'arg1': 'int'}\n        \"\"\"\n        if required:\n            self.required.add(arg)\n        self.types[arg] = arg_type\n\n    def _convert_type(self, arg, value):\n        \"\"\"\n        Try to convert the type of input value by searching in self.types.\n        :param value: str, the input value in command line\n        :return: return corresponding value in self.types if convert successfully, or the input value oherwise\n        >>> parser.types\n        {'arg1': int}\n        >>> parser._convert_type('arg1', '21')\n        21\n        \"\"\"\n        if arg not in self.types:\n            return value\n        \n        target_type = self.types[arg]\n        \n        try:\n            if target_type == int:\n                return int(value)\n            elif target_type == float:\n                return float(value)\n            elif target_type == bool:\n                if isinstance(value, str):\n                    return value.lower() in ('true', '1', 'yes', 'on')\n                return bool(value)\n            elif target_type == str:\n                return str(value)\n            elif target_type == list:\n                if isinstance(value, str):\n                    return value.split(',')\n                return list(value)\n            else:\n                return value\n        except (ValueError, TypeError):\n            return value"
+  },
+  "cost": 0.093099,
+  "spec_only": {
+    "pass_rate": 0.8095238095238095,
+    "passed": 17,
+    "total": 21,
+    "per_test": {
+      "test_parse_arguments_1 FAILED [": "4%]",
+      "test_parse_arguments_2 FAILED [": "9%]",
+      "test_parse_arguments_3 PASSED [": "14%]",
+      "test_parse_arguments_4 PASSED [": "19%]",
+      "test_parse_arguments_5 PASSED [": "23%]",
+      "test_get_argument_1 PASSED [": "28%]",
+      "test_get_argument_2 PASSED [": "33%]",
+      "test_get_argument_3 PASSED [": "38%]",
+      "test_get_argument_4 PASSED [": "42%]",
+      "test_get_argument_5 PASSED [": "47%]",
+      "test_add_argument PASSED [": "52%]",
+      "test_add_argument_2 PASSED [": "57%]",
+      "test_add_argument_3 PASSED [": "61%]",
+      "test_add_argument_4 PASSED [": "66%]",
+      "test_add_argument_5 PASSED [": "71%]",
+      "test_convert_type_1 PASSED [": "76%]",
+      "test_convert_type_2 PASSED [": "80%]",
+      "test_convert_type_3 PASSED [": "85%]",
+      "test_convert_type_4 PASSED [": "90%]",
+      "test_convert_type_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  }
+}

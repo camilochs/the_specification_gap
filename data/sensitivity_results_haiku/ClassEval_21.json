@@ -1,0 +1,411 @@
+{
+  "task_id": "ClassEval_21",
+  "class_name": "Classroom",
+  "group_a": [
+    "add_course",
+    "is_free_at"
+  ],
+  "group_b": [
+    "remove_course",
+    "check_course_conflict"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.9583333333333334,
+        "passed": 23,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 PASSED [": "29%]",
+          "test_remove_course_2 PASSED [": "33%]",
+          "test_remove_course_3 PASSED [": "37%]",
+          "test_remove_course_4 PASSED [": "41%]",
+          "test_remove_course_5 PASSED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 PASSED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 PASSED [": "70%]",
+          "test_check_course_conflict_1 PASSED [": "75%]",
+          "test_check_course_conflict_2 PASSED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 PASSED [": "87%]",
+          "test_check_course_conflict_5 PASSED [": "91%]",
+          "test_check_course_conflict_6 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5,
+        "passed": 12,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 FAILED [": "29%]",
+          "test_remove_course_2 FAILED [": "33%]",
+          "test_remove_course_3 FAILED [": "37%]",
+          "test_remove_course_4 FAILED [": "41%]",
+          "test_remove_course_5 FAILED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 PASSED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 PASSED [": "70%]",
+          "test_check_course_conflict_1 FAILED [": "75%]",
+          "test_check_course_conflict_2 FAILED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 FAILED [": "87%]",
+          "test_check_course_conflict_5 FAILED [": "91%]",
+          "test_check_course_conflict_6 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents disagree on type of self.courses",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents use self.courses as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.courses",
+            "description": "Cross-boundary state mutation: self.courses is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "id": "self.id = id",
+        "courses": "self.courses = []"
+      },
+      "init_b": {
+        "id": "self.id = id",
+        "courses": "self.courses = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.9583333333333334,
+        "passed": 23,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 PASSED [": "29%]",
+          "test_remove_course_2 PASSED [": "33%]",
+          "test_remove_course_3 PASSED [": "37%]",
+          "test_remove_course_4 PASSED [": "41%]",
+          "test_remove_course_5 PASSED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 PASSED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 PASSED [": "70%]",
+          "test_check_course_conflict_1 PASSED [": "75%]",
+          "test_check_course_conflict_2 PASSED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 PASSED [": "87%]",
+          "test_check_course_conflict_5 PASSED [": "91%]",
+          "test_check_course_conflict_6 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5,
+        "passed": 12,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 FAILED [": "29%]",
+          "test_remove_course_2 FAILED [": "33%]",
+          "test_remove_course_3 FAILED [": "37%]",
+          "test_remove_course_4 FAILED [": "41%]",
+          "test_remove_course_5 FAILED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 PASSED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 PASSED [": "70%]",
+          "test_check_course_conflict_1 FAILED [": "75%]",
+          "test_check_course_conflict_2 FAILED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 FAILED [": "87%]",
+          "test_check_course_conflict_5 FAILED [": "91%]",
+          "test_check_course_conflict_6 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents disagree on type of self.courses",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents use self.courses as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.courses",
+            "description": "Cross-boundary state mutation: self.courses is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "id": "self.id = id",
+        "courses": "self.courses = []"
+      },
+      "init_b": {
+        "id": "self.id = id",
+        "courses": "self.courses = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5,
+        "passed": 12,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 PASSED [": "29%]",
+          "test_remove_course_2 PASSED [": "33%]",
+          "test_remove_course_3 PASSED [": "37%]",
+          "test_remove_course_4 PASSED [": "41%]",
+          "test_remove_course_5 PASSED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 FAILED [": "54%]",
+          "test_is_free_at_2 FAILED [": "58%]",
+          "test_is_free_at_3 FAILED [": "62%]",
+          "test_is_free_at_4 FAILED [": "66%]",
+          "test_is_free_at_5 FAILED [": "70%]",
+          "test_check_course_conflict_1 FAILED [": "75%]",
+          "test_check_course_conflict_2 FAILED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 FAILED [": "87%]",
+          "test_check_course_conflict_5 FAILED [": "91%]",
+          "test_check_course_conflict_6 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5,
+        "passed": 12,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 FAILED [": "29%]",
+          "test_remove_course_2 FAILED [": "33%]",
+          "test_remove_course_3 FAILED [": "37%]",
+          "test_remove_course_4 FAILED [": "41%]",
+          "test_remove_course_5 FAILED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 PASSED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 PASSED [": "70%]",
+          "test_check_course_conflict_1 FAILED [": "75%]",
+          "test_check_course_conflict_2 FAILED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 FAILED [": "87%]",
+          "test_check_course_conflict_5 FAILED [": "91%]",
+          "test_check_course_conflict_6 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents disagree on type of self.courses",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents use self.courses as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.courses",
+            "description": "Cross-boundary state mutation: self.courses is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "id": "self.id = id",
+        "courses": "self.courses = []"
+      },
+      "init_b": {
+        "id": "self.id = id",
+        "courses": "self.courses = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.7916666666666666,
+        "passed": 19,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 PASSED [": "29%]",
+          "test_remove_course_2 PASSED [": "33%]",
+          "test_remove_course_3 PASSED [": "37%]",
+          "test_remove_course_4 PASSED [": "41%]",
+          "test_remove_course_5 PASSED [": "45%]",
+          "test_remove_course_6 PASSED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 FAILED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 FAILED [": "70%]",
+          "test_check_course_conflict_1 FAILED [": "75%]",
+          "test_check_course_conflict_2 PASSED [": "79%]",
+          "test_check_course_conflict_3 PASSED [": "83%]",
+          "test_check_course_conflict_4 PASSED [": "87%]",
+          "test_check_course_conflict_5 FAILED [": "91%]",
+          "test_check_course_conflict_6 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.4583333333333333,
+        "passed": 11,
+        "total": 24,
+        "per_test": {
+          "test_add_course_1 PASSED [": "4%]",
+          "test_add_course_2 PASSED [": "8%]",
+          "test_add_course_3 PASSED [": "12%]",
+          "test_add_course_4 PASSED [": "16%]",
+          "test_add_course_5 PASSED [": "20%]",
+          "test_add_course_6 PASSED [": "25%]",
+          "test_remove_course_1 FAILED [": "29%]",
+          "test_remove_course_2 FAILED [": "33%]",
+          "test_remove_course_3 FAILED [": "37%]",
+          "test_remove_course_4 FAILED [": "41%]",
+          "test_remove_course_5 FAILED [": "45%]",
+          "test_remove_course_6 FAILED [": "50%]",
+          "test_is_free_at_1 PASSED [": "54%]",
+          "test_is_free_at_2 PASSED [": "58%]",
+          "test_is_free_at_3 PASSED [": "62%]",
+          "test_is_free_at_4 PASSED [": "66%]",
+          "test_is_free_at_5 PASSED [": "70%]",
+          "test_check_course_conflict_1 FAILED [": "75%]",
+          "test_check_course_conflict_2 FAILED [": "79%]",
+          "test_check_course_conflict_3 FAILED [": "83%]",
+          "test_check_course_conflict_4 FAILED [": "87%]",
+          "test_check_course_conflict_5 FAILED [": "91%]",
+          "test_check_course_conflict_6 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents disagree on type of self.courses",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.courses",
+            "description": "Agents use self.courses as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.courses",
+            "description": "Cross-boundary state mutation: self.courses is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "id": "self.id = id",
+        "courses": "self.courses = []"
+      },
+      "init_b": {
+        "id": "self.id = id",
+        "courses": "self.courses = {}  # Dictionary mapping course identifiers to course objects"
+      }
+    }
+  },
+  "cost": 0.02568080000000006
+}

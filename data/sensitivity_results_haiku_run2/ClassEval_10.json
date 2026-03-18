@@ -1,0 +1,308 @@
+{
+  "task_id": "ClassEval_10",
+  "class_name": "BinaryDataProcessor",
+  "group_a": [
+    "clean_non_binary_chars",
+    "convert_to_ascii"
+  ],
+  "group_b": [
+    "calculate_binary_info",
+    "convert_to_utf8"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.8571428571428571,
+        "passed": 18,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars PASSED [": "4%]",
+          "test_clean_non_binary_chars_2 PASSED [": "9%]",
+          "test_clean_non_binary_chars_3 PASSED [": "14%]",
+          "test_clean_non_binary_chars_4 PASSED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info PASSED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 PASSED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.6190476190476191,
+        "passed": 13,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars FAILED [": "4%]",
+          "test_clean_non_binary_chars_2 FAILED [": "9%]",
+          "test_clean_non_binary_chars_3 FAILED [": "14%]",
+          "test_clean_non_binary_chars_4 FAILED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info PASSED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 PASSED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "binary_string": "self.binary_string = binary_string"
+      },
+      "init_b": {
+        "binary_string": "self.binary_string = binary_string"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 15,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars PASSED [": "4%]",
+          "test_clean_non_binary_chars_2 PASSED [": "9%]",
+          "test_clean_non_binary_chars_3 PASSED [": "14%]",
+          "test_clean_non_binary_chars_4 PASSED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info FAILED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 FAILED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5238095238095238,
+        "passed": 11,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars FAILED [": "4%]",
+          "test_clean_non_binary_chars_2 FAILED [": "9%]",
+          "test_clean_non_binary_chars_3 FAILED [": "14%]",
+          "test_clean_non_binary_chars_4 FAILED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info FAILED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 FAILED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "protocol_conflict",
+            "location": "method: clean_non_binary_chars",
+            "description": "Agent B calls clean_non_binary_chars but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "binary_string": "self.binary_string = binary_string",
+        "cleaned_binary": "self.cleaned_binary = None"
+      },
+      "init_b": {
+        "binary_string": "self.binary_string = binary_string",
+        "binary_info": "self.binary_info = {}",
+        "cleaned_binary": "self.cleaned_binary = None"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 15,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars PASSED [": "4%]",
+          "test_clean_non_binary_chars_2 PASSED [": "9%]",
+          "test_clean_non_binary_chars_3 PASSED [": "14%]",
+          "test_clean_non_binary_chars_4 PASSED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info FAILED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 FAILED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5238095238095238,
+        "passed": 11,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars FAILED [": "4%]",
+          "test_clean_non_binary_chars_2 FAILED [": "9%]",
+          "test_clean_non_binary_chars_3 FAILED [": "14%]",
+          "test_clean_non_binary_chars_4 FAILED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info FAILED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 FAILED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "binary_string": "self.binary_string = binary_string",
+        "cleaned_binary": "self.cleaned_binary = None"
+      },
+      "init_b": {
+        "binary_string": "self.binary_string = binary_string",
+        "cleaned_data": "self.cleaned_data = {}",
+        "binary_info": "self.binary_info = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 15,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars PASSED [": "4%]",
+          "test_clean_non_binary_chars_2 PASSED [": "9%]",
+          "test_clean_non_binary_chars_3 PASSED [": "14%]",
+          "test_clean_non_binary_chars_4 PASSED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info FAILED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 FAILED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5238095238095238,
+        "passed": 11,
+        "total": 21,
+        "per_test": {
+          "test_clean_non_binary_chars FAILED [": "4%]",
+          "test_clean_non_binary_chars_2 FAILED [": "9%]",
+          "test_clean_non_binary_chars_3 FAILED [": "14%]",
+          "test_clean_non_binary_chars_4 FAILED [": "19%]",
+          "test_clean_non_binary_chars_5 PASSED [": "23%]",
+          "test_calculate_binary_info FAILED [": "28%]",
+          "test_calculate_binary_info_2 FAILED [": "33%]",
+          "test_calculate_binary_info_3 FAILED [": "38%]",
+          "test_calculate_binary_info_4 FAILED [": "42%]",
+          "test_calculate_binary_info_5 FAILED [": "47%]",
+          "test_convert_to_ascii PASSED [": "52%]",
+          "test_convert_to_ascii_2 PASSED [": "57%]",
+          "test_convert_to_ascii_3 PASSED [": "61%]",
+          "test_convert_to_ascii_4 PASSED [": "66%]",
+          "test_convert_to_ascii_5 PASSED [": "71%]",
+          "test_convert_to_utf8 PASSED [": "76%]",
+          "test_convert_to_utf8_2 PASSED [": "80%]",
+          "test_convert_to_utf8_3 PASSED [": "85%]",
+          "test_convert_to_utf8_4 PASSED [": "90%]",
+          "test_convert_to_utf8_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "binary_string": "self.binary_string = binary_string"
+      },
+      "init_b": {
+        "binary_string": "self.binary_string = binary_string",
+        "binary_info": "self.binary_info = {}",
+        "utf8_result": "self.utf8_result = None"
+      }
+    }
+  },
+  "cost": 0.039486400000000144
+}

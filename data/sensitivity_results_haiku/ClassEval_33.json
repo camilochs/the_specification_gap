@@ -1,0 +1,348 @@
+{
+  "task_id": "ClassEval_33",
+  "class_name": "DiscountStrategy",
+  "group_a": [
+    "total",
+    "FidelityPromo",
+    "LargeOrderPromo"
+  ],
+  "group_b": [
+    "due",
+    "BulkItemPromo"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 PASSED [": "23%]",
+          "test_due_2 PASSED [": "26%]",
+          "test_due_3 PASSED [": "30%]",
+          "test_due_4 PASSED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 PASSED [": "53%]",
+          "test_fidelity_promo_5 PASSED [": "57%]",
+          "test_bulk_item_promo_1 PASSED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 PASSED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 PASSED [": "76%]",
+          "test_large_order_promo_1 PASSED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.8846153846153846,
+        "passed": 23,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 FAILED [": "23%]",
+          "test_due_2 PASSED [": "26%]",
+          "test_due_3 PASSED [": "30%]",
+          "test_due_4 PASSED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 PASSED [": "53%]",
+          "test_fidelity_promo_5 PASSED [": "57%]",
+          "test_bulk_item_promo_1 PASSED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 PASSED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 PASSED [": "76%]",
+          "test_large_order_promo_1 PASSED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      },
+      "init_b": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.8076923076923077,
+        "passed": 21,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 PASSED [": "23%]",
+          "test_due_2 FAILED [": "26%]",
+          "test_due_3 PASSED [": "30%]",
+          "test_due_4 PASSED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 FAILED [": "53%]",
+          "test_fidelity_promo_5 FAILED [": "57%]",
+          "test_bulk_item_promo_1 PASSED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 PASSED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 PASSED [": "76%]",
+          "test_large_order_promo_1 PASSED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5384615384615384,
+        "passed": 14,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 PASSED [": "23%]",
+          "test_due_2 FAILED [": "26%]",
+          "test_due_3 FAILED [": "30%]",
+          "test_due_4 FAILED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 FAILED [": "53%]",
+          "test_fidelity_promo_5 FAILED [": "57%]",
+          "test_bulk_item_promo_1 FAILED [": "61%]",
+          "test_bulk_item_promo_2 FAILED [": "65%]",
+          "test_bulk_item_promo_3 FAILED [": "69%]",
+          "test_bulk_item_promo_4 FAILED [": "73%]",
+          "test_bulk_item_promo_5 FAILED [": "76%]",
+          "test_large_order_promo_1 PASSED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      },
+      "init_b": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.8076923076923077,
+        "passed": 21,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 PASSED [": "23%]",
+          "test_due_2 FAILED [": "26%]",
+          "test_due_3 PASSED [": "30%]",
+          "test_due_4 PASSED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 FAILED [": "53%]",
+          "test_fidelity_promo_5 FAILED [": "57%]",
+          "test_bulk_item_promo_1 PASSED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 PASSED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 PASSED [": "76%]",
+          "test_large_order_promo_1 PASSED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5769230769230769,
+        "passed": 15,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 FAILED [": "23%]",
+          "test_due_2 FAILED [": "26%]",
+          "test_due_3 PASSED [": "30%]",
+          "test_due_4 FAILED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 FAILED [": "53%]",
+          "test_fidelity_promo_5 FAILED [": "57%]",
+          "test_bulk_item_promo_1 PASSED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 PASSED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 PASSED [": "76%]",
+          "test_large_order_promo_1 FAILED [": "80%]",
+          "test_large_order_promo_2 FAILED [": "84%]",
+          "test_large_order_promo_3 FAILED [": "88%]",
+          "test_large_order_promo_4 FAILED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      },
+      "init_b": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.7307692307692307,
+        "passed": 19,
+        "total": 26,
+        "per_test": {
+          "test_total_1 PASSED [": "3%]",
+          "test_total_2 PASSED [": "7%]",
+          "test_total_3 PASSED [": "11%]",
+          "test_total_4 PASSED [": "15%]",
+          "test_total_5 PASSED [": "19%]",
+          "test_due_1 PASSED [": "23%]",
+          "test_due_2 FAILED [": "26%]",
+          "test_due_3 PASSED [": "30%]",
+          "test_due_4 FAILED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 FAILED [": "53%]",
+          "test_fidelity_promo_5 FAILED [": "57%]",
+          "test_bulk_item_promo_1 PASSED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 PASSED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 PASSED [": "76%]",
+          "test_large_order_promo_1 FAILED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.38461538461538464,
+        "passed": 10,
+        "total": 26,
+        "per_test": {
+          "test_total_1 FAILED [": "3%]",
+          "test_total_2 FAILED [": "7%]",
+          "test_total_3 FAILED [": "11%]",
+          "test_total_4 FAILED [": "15%]",
+          "test_total_5 FAILED [": "19%]",
+          "test_due_1 FAILED [": "23%]",
+          "test_due_2 FAILED [": "26%]",
+          "test_due_3 FAILED [": "30%]",
+          "test_due_4 FAILED [": "34%]",
+          "test_due_5 PASSED [": "38%]",
+          "test_fidelity_promo_1 FAILED [": "42%]",
+          "test_fidelity_promo_2 PASSED [": "46%]",
+          "test_fidelity_promo_3 PASSED [": "50%]",
+          "test_fidelity_promo_4 FAILED [": "53%]",
+          "test_fidelity_promo_5 FAILED [": "57%]",
+          "test_bulk_item_promo_1 FAILED [": "61%]",
+          "test_bulk_item_promo_2 PASSED [": "65%]",
+          "test_bulk_item_promo_3 FAILED [": "69%]",
+          "test_bulk_item_promo_4 PASSED [": "73%]",
+          "test_bulk_item_promo_5 FAILED [": "76%]",
+          "test_large_order_promo_1 PASSED [": "80%]",
+          "test_large_order_promo_2 PASSED [": "84%]",
+          "test_large_order_promo_3 PASSED [": "88%]",
+          "test_large_order_promo_4 PASSED [": "92%]",
+          "test_large_order_promo_5 PASSED [": "96%]",
+          "test_DiscountStrategy FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart",
+        "promotion": "self.promotion = promotion"
+      },
+      "init_b": {
+        "customer": "self.customer = customer",
+        "cart": "self.cart = cart  # Store as dictionary mapping item_id to item_data",
+        "promotion": "self.promotion = promotion"
+      }
+    }
+  },
+  "cost": 0.030165600000000015
+}

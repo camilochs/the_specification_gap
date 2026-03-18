@@ -1,0 +1,7 @@
+baseline: "b1_single_direct"
+
+protocol:
+  max_rounds: 1
+  enable_contracts: false
+  enable_symbolic_verification: false
+  enable_neural_verification: false

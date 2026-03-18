@@ -1,0 +1,467 @@
+{
+  "task_id": "ClassEval_4",
+  "class_name": "AssessmentSystem",
+  "group_a": [
+    "add_student",
+    "get_gpa",
+    "get_course_average"
+  ],
+  "group_b": [
+    "add_course_score",
+    "get_all_students_with_fail_course",
+    "get_top_student"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.967741935483871,
+        "passed": 30,
+        "total": 31,
+        "per_test": {
+          "test_add_student PASSED [": "3%]",
+          "test_add_student_2 PASSED [": "6%]",
+          "test_add_student_3 PASSED [": "9%]",
+          "test_add_student_4 PASSED [": "12%]",
+          "test_add_student_5 PASSED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 PASSED [": "22%]",
+          "test_add_course_score_3 PASSED [": "25%]",
+          "test_add_course_score_4 PASSED [": "29%]",
+          "test_add_course_score_5 PASSED [": "32%]",
+          "test_get_gpa_1 PASSED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 PASSED [": "41%]",
+          "test_get_gpa_4 PASSED [": "45%]",
+          "test_get_gpa_5 PASSED [": "48%]",
+          "test_get_all_students_with_fail_course PASSED [": "51%]",
+          "test_get_all_students_with_fail_course_2 PASSED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 PASSED [": "61%]",
+          "test_get_all_students_with_fail_course_5 PASSED [": "64%]",
+          "test_get_course_average_1 PASSED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 PASSED [": "74%]",
+          "test_get_course_average_4 PASSED [": "77%]",
+          "test_get_course_average_5 PASSED [": "80%]",
+          "test_get_top_student PASSED [": "83%]",
+          "test_get_top_student_2 PASSED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 PASSED [": "93%]",
+          "test_get_top_student_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9354838709677419,
+        "passed": 29,
+        "total": 31,
+        "per_test": {
+          "test_add_student PASSED [": "3%]",
+          "test_add_student_2 PASSED [": "6%]",
+          "test_add_student_3 PASSED [": "9%]",
+          "test_add_student_4 PASSED [": "12%]",
+          "test_add_student_5 PASSED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 PASSED [": "22%]",
+          "test_add_course_score_3 PASSED [": "25%]",
+          "test_add_course_score_4 PASSED [": "29%]",
+          "test_add_course_score_5 PASSED [": "32%]",
+          "test_get_gpa_1 PASSED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 PASSED [": "41%]",
+          "test_get_gpa_4 PASSED [": "45%]",
+          "test_get_gpa_5 PASSED [": "48%]",
+          "test_get_all_students_with_fail_course PASSED [": "51%]",
+          "test_get_all_students_with_fail_course_2 PASSED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 PASSED [": "61%]",
+          "test_get_all_students_with_fail_course_5 PASSED [": "64%]",
+          "test_get_course_average_1 PASSED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 PASSED [": "74%]",
+          "test_get_course_average_4 PASSED [": "77%]",
+          "test_get_course_average_5 PASSED [": "80%]",
+          "test_get_top_student PASSED [": "83%]",
+          "test_get_top_student_2 FAILED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 PASSED [": "93%]",
+          "test_get_top_student_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "return_type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "return_type_conflict",
+            "location": "method: get_gpa (called by get_top_student)",
+            "description": "get_top_student calls get_gpa which may return None in some paths",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "students": "self.students = {}"
+      },
+      "init_b": {
+        "students": "self.students = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.7741935483870968,
+        "passed": 24,
+        "total": 31,
+        "per_test": {
+          "test_add_student FAILED [": "3%]",
+          "test_add_student_2 FAILED [": "6%]",
+          "test_add_student_3 FAILED [": "9%]",
+          "test_add_student_4 FAILED [": "12%]",
+          "test_add_student_5 FAILED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 PASSED [": "22%]",
+          "test_add_course_score_3 PASSED [": "25%]",
+          "test_add_course_score_4 PASSED [": "29%]",
+          "test_add_course_score_5 PASSED [": "32%]",
+          "test_get_gpa_1 PASSED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 PASSED [": "41%]",
+          "test_get_gpa_4 PASSED [": "45%]",
+          "test_get_gpa_5 PASSED [": "48%]",
+          "test_get_all_students_with_fail_course PASSED [": "51%]",
+          "test_get_all_students_with_fail_course_2 PASSED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 PASSED [": "61%]",
+          "test_get_all_students_with_fail_course_5 PASSED [": "64%]",
+          "test_get_course_average_1 PASSED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 PASSED [": "74%]",
+          "test_get_course_average_4 PASSED [": "77%]",
+          "test_get_course_average_5 PASSED [": "80%]",
+          "test_get_top_student PASSED [": "83%]",
+          "test_get_top_student_2 PASSED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 PASSED [": "93%]",
+          "test_get_top_student_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.16129032258064516,
+        "passed": 5,
+        "total": 31,
+        "per_test": {
+          "test_add_student FAILED [": "3%]",
+          "test_add_student_2 FAILED [": "6%]",
+          "test_add_student_3 FAILED [": "9%]",
+          "test_add_student_4 FAILED [": "12%]",
+          "test_add_student_5 FAILED [": "16%]",
+          "test_add_course_score FAILED [": "19%]",
+          "test_add_course_score_2 FAILED [": "22%]",
+          "test_add_course_score_3 FAILED [": "25%]",
+          "test_add_course_score_4 FAILED [": "29%]",
+          "test_add_course_score_5 FAILED [": "32%]",
+          "test_get_gpa_1 FAILED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 FAILED [": "41%]",
+          "test_get_gpa_4 FAILED [": "45%]",
+          "test_get_gpa_5 FAILED [": "48%]",
+          "test_get_all_students_with_fail_course FAILED [": "51%]",
+          "test_get_all_students_with_fail_course_2 FAILED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 FAILED [": "61%]",
+          "test_get_all_students_with_fail_course_5 FAILED [": "64%]",
+          "test_get_course_average_1 FAILED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 PASSED [": "74%]",
+          "test_get_course_average_4 PASSED [": "77%]",
+          "test_get_course_average_5 FAILED [": "80%]",
+          "test_get_top_student FAILED [": "83%]",
+          "test_get_top_student_2 FAILED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 FAILED [": "93%]",
+          "test_get_top_student_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1,
+          "return_type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents use self.students as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.students",
+            "description": "Cross-boundary state mutation: self.students is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "return_type_conflict",
+            "location": "method: get_gpa (called by get_top_student)",
+            "description": "get_top_student calls get_gpa which may return None in some paths",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "students": "self.students = []  # List of dicts: {'name': str, 'grade': int, 'major': str}",
+        "course_scores": "self.course_scores = []  # List of dicts: {'name': str, 'course': str, 'score': float}"
+      },
+      "init_b": {
+        "students": "self.students = {}  # Map: student_name -> {course_name -> score}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.7741935483870968,
+        "passed": 24,
+        "total": 31,
+        "per_test": {
+          "test_add_student FAILED [": "3%]",
+          "test_add_student_2 FAILED [": "6%]",
+          "test_add_student_3 FAILED [": "9%]",
+          "test_add_student_4 FAILED [": "12%]",
+          "test_add_student_5 FAILED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 PASSED [": "22%]",
+          "test_add_course_score_3 PASSED [": "25%]",
+          "test_add_course_score_4 PASSED [": "29%]",
+          "test_add_course_score_5 PASSED [": "32%]",
+          "test_get_gpa_1 PASSED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 PASSED [": "41%]",
+          "test_get_gpa_4 PASSED [": "45%]",
+          "test_get_gpa_5 PASSED [": "48%]",
+          "test_get_all_students_with_fail_course PASSED [": "51%]",
+          "test_get_all_students_with_fail_course_2 PASSED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 PASSED [": "61%]",
+          "test_get_all_students_with_fail_course_5 PASSED [": "64%]",
+          "test_get_course_average_1 PASSED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 PASSED [": "74%]",
+          "test_get_course_average_4 PASSED [": "77%]",
+          "test_get_course_average_5 PASSED [": "80%]",
+          "test_get_top_student PASSED [": "83%]",
+          "test_get_top_student_2 PASSED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 PASSED [": "93%]",
+          "test_get_top_student_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.3870967741935484,
+        "passed": 12,
+        "total": 31,
+        "per_test": {
+          "test_add_student FAILED [": "3%]",
+          "test_add_student_2 FAILED [": "6%]",
+          "test_add_student_3 FAILED [": "9%]",
+          "test_add_student_4 FAILED [": "12%]",
+          "test_add_student_5 FAILED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 FAILED [": "22%]",
+          "test_add_course_score_3 FAILED [": "25%]",
+          "test_add_course_score_4 FAILED [": "29%]",
+          "test_add_course_score_5 FAILED [": "32%]",
+          "test_get_gpa_1 FAILED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 PASSED [": "41%]",
+          "test_get_gpa_4 PASSED [": "45%]",
+          "test_get_gpa_5 FAILED [": "48%]",
+          "test_get_all_students_with_fail_course PASSED [": "51%]",
+          "test_get_all_students_with_fail_course_2 PASSED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 PASSED [": "61%]",
+          "test_get_all_students_with_fail_course_5 PASSED [": "64%]",
+          "test_get_course_average_1 FAILED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 PASSED [": "74%]",
+          "test_get_course_average_4 PASSED [": "77%]",
+          "test_get_course_average_5 FAILED [": "80%]",
+          "test_get_top_student FAILED [": "83%]",
+          "test_get_top_student_2 FAILED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 FAILED [": "93%]",
+          "test_get_top_student_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1,
+          "return_type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents use self.students as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.students",
+            "description": "Cross-boundary state mutation: self.students is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "return_type_conflict",
+            "location": "method: get_gpa (called by get_top_student)",
+            "description": "get_top_student calls get_gpa which may return None in some paths",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "students": "self.students = []",
+        "scores": "self.scores = []"
+      },
+      "init_b": {
+        "students": "self.students = {}  # {student_name: {'courses': {course_name: score, ...}}}",
+        "courses": "self.courses = {}   # {course_name: [scores, ...]}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.6774193548387096,
+        "passed": 21,
+        "total": 31,
+        "per_test": {
+          "test_add_student FAILED [": "3%]",
+          "test_add_student_2 FAILED [": "6%]",
+          "test_add_student_3 FAILED [": "9%]",
+          "test_add_student_4 FAILED [": "12%]",
+          "test_add_student_5 FAILED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 PASSED [": "22%]",
+          "test_add_course_score_3 PASSED [": "25%]",
+          "test_add_course_score_4 PASSED [": "29%]",
+          "test_add_course_score_5 PASSED [": "32%]",
+          "test_get_gpa_1 PASSED [": "35%]",
+          "test_get_gpa_2 PASSED [": "38%]",
+          "test_get_gpa_3 FAILED [": "41%]",
+          "test_get_gpa_4 PASSED [": "45%]",
+          "test_get_gpa_5 PASSED [": "48%]",
+          "test_get_all_students_with_fail_course PASSED [": "51%]",
+          "test_get_all_students_with_fail_course_2 PASSED [": "54%]",
+          "test_get_all_students_with_fail_course_3 PASSED [": "58%]",
+          "test_get_all_students_with_fail_course_4 PASSED [": "61%]",
+          "test_get_all_students_with_fail_course_5 PASSED [": "64%]",
+          "test_get_course_average_1 PASSED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 FAILED [": "74%]",
+          "test_get_course_average_4 FAILED [": "77%]",
+          "test_get_course_average_5 PASSED [": "80%]",
+          "test_get_top_student PASSED [": "83%]",
+          "test_get_top_student_2 PASSED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 PASSED [": "93%]",
+          "test_get_top_student_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0967741935483871,
+        "passed": 3,
+        "total": 31,
+        "per_test": {
+          "test_add_student FAILED [": "3%]",
+          "test_add_student_2 FAILED [": "6%]",
+          "test_add_student_3 FAILED [": "9%]",
+          "test_add_student_4 FAILED [": "12%]",
+          "test_add_student_5 FAILED [": "16%]",
+          "test_add_course_score PASSED [": "19%]",
+          "test_add_course_score_2 FAILED [": "22%]",
+          "test_add_course_score_3 FAILED [": "25%]",
+          "test_add_course_score_4 FAILED [": "29%]",
+          "test_add_course_score_5 FAILED [": "32%]",
+          "test_get_gpa_1 FAILED [": "35%]",
+          "test_get_gpa_2 FAILED [": "38%]",
+          "test_get_gpa_3 FAILED [": "41%]",
+          "test_get_gpa_4 FAILED [": "45%]",
+          "test_get_gpa_5 FAILED [": "48%]",
+          "test_get_all_students_with_fail_course FAILED [": "51%]",
+          "test_get_all_students_with_fail_course_2 FAILED [": "54%]",
+          "test_get_all_students_with_fail_course_3 FAILED [": "58%]",
+          "test_get_all_students_with_fail_course_4 FAILED [": "61%]",
+          "test_get_all_students_with_fail_course_5 FAILED [": "64%]",
+          "test_get_course_average_1 FAILED [": "67%]",
+          "test_get_course_average_2 FAILED [": "70%]",
+          "test_get_course_average_3 FAILED [": "74%]",
+          "test_get_course_average_4 FAILED [": "77%]",
+          "test_get_course_average_5 FAILED [": "80%]",
+          "test_get_top_student PASSED [": "83%]",
+          "test_get_top_student_2 FAILED [": "87%]",
+          "test_get_top_student_3 PASSED [": "90%]",
+          "test_get_top_student_4 FAILED [": "93%]",
+          "test_get_top_student_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents use self.students as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.students",
+            "description": "Cross-boundary state mutation: self.students is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "students": "self.students = []",
+        "course_scores": "self.course_scores = []"
+      },
+      "init_b": {
+        "students": "self.students = {}  # {name: {courses: {course: score}}}",
+        "courses": "self.courses = {}   # {course: [scores]}"
+      }
+    }
+  },
+  "cost": 0.03272799999999998
+}

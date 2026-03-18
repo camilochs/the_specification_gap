@@ -1,0 +1,392 @@
+{
+  "task_id": "ClassEval_71",
+  "class_name": "PushBoxGame",
+  "n_tests": 16,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "elapsed": 17.138824224472046
+      },
+      "majority": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "elapsed": 19.993533849716187,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 1,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 2,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 3,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 4,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "elapsed": 19.993533849716187,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "elapsed": 12.882300853729248
+      },
+      "majority": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "elapsed": 16.88576602935791,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 1,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 2,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 3,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          },
+          {
+            "id": 4,
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "elapsed": 16.88576602935791,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.1875,
+        "passed": 3,
+        "total": 16,
+        "elapsed": 14.012063264846802
+      },
+      "majority": {
+        "pass_rate": 0.1875,
+        "passed": 3,
+        "total": 16,
+        "elapsed": 17.076751232147217,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.1875,
+        "passed": 3,
+        "total": 16,
+        "elapsed": 17.076751232147217,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.25,
+        "passed": 4,
+        "total": 16,
+        "elapsed": 10.527408838272095
+      },
+      "majority": {
+        "pass_rate": 0.25,
+        "passed": 4,
+        "total": 16,
+        "elapsed": 14.188602924346924,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.25,
+        "passed": 4,
+        "total": 16,
+        "elapsed": 14.188602924346924,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "init_game": 0.0,
+            "check_win": 0.0,
+            "move": 0.0
+          },
+          "most_divergent": [
+            [
+              "init_game",
+              0.0
+            ],
+            [
+              "check_win",
+              0.0
+            ],
+            [
+              "move",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.082515
+}

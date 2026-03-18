@@ -1,0 +1,719 @@
+{
+  "task_id": "ClassEval_58",
+  "class_name": "MinesweeperGame",
+  "group_a": [
+    "generate_mine_sweeper_map",
+    "check_won"
+  ],
+  "group_b": [
+    "generate_playerMap",
+    "sweep"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 0.6363636363636364,
+        "passed": 14,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map PASSED [": "4%]",
+          "test_generate_mine_sweeper_map_2 PASSED [": "9%]",
+          "test_generate_mine_sweeper_map_3 PASSED [": "13%]",
+          "test_generate_mine_sweeper_map_4 PASSED [": "18%]",
+          "test_generate_mine_sweeper_map_5 PASSED [": "22%]",
+          "test_generate_playerMap PASSED [": "27%]",
+          "test_generate_playerMap_2 PASSED [": "31%]",
+          "test_generate_playerMap_3 PASSED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 PASSED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 PASSED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.5909090909090909,
+        "passed": 13,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map PASSED [": "4%]",
+          "test_generate_mine_sweeper_map_2 PASSED [": "9%]",
+          "test_generate_mine_sweeper_map_3 PASSED [": "13%]",
+          "test_generate_mine_sweeper_map_4 PASSED [": "18%]",
+          "test_generate_mine_sweeper_map_5 PASSED [": "22%]",
+          "test_generate_playerMap PASSED [": "27%]",
+          "test_generate_playerMap_2 PASSED [": "31%]",
+          "test_generate_playerMap_3 PASSED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 PASSED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "init_fields": {
+          "n": "self.n = n",
+          "k": "self.k = k",
+          "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+          "player_map": "self.player_map = self.generate_playerMap()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "protocol_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_vis_init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_hid": {
+        "pass_rate": 0.45454545454545453,
+        "passed": 10,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap PASSED [": "27%]",
+          "test_generate_playerMap_2 PASSED [": "31%]",
+          "test_generate_playerMap_3 PASSED [": "36%]",
+          "test_generate_playerMap_4 PASSED [": "40%]",
+          "test_generate_playerMap_5 PASSED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 PASSED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.minesweeper_map",
+            "description": "Agents disagree on type of self.minesweeper_map",
+            "severity": "high"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = []",
+        "player_map": "self.player_map = []"
+      },
+      "split_hid_init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = None",
+        "player_map": "self.player_map = None"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 0.8636363636363636,
+        "passed": 19,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map PASSED [": "4%]",
+          "test_generate_mine_sweeper_map_2 PASSED [": "9%]",
+          "test_generate_mine_sweeper_map_3 PASSED [": "13%]",
+          "test_generate_mine_sweeper_map_4 PASSED [": "18%]",
+          "test_generate_mine_sweeper_map_5 PASSED [": "22%]",
+          "test_generate_playerMap PASSED [": "27%]",
+          "test_generate_playerMap_2 PASSED [": "31%]",
+          "test_generate_playerMap_3 PASSED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 PASSED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep PASSED [": "72%]",
+          "test_sweep_2 PASSED [": "77%]",
+          "test_sweep_3 PASSED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 PASSED [": "90%]",
+          "test_minesweeper_main PASSED [": "95%]",
+          "test_minesweeper_main_2 PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.3181818181818182,
+        "passed": 7,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap PASSED [": "27%]",
+          "test_generate_playerMap_2 PASSED [": "31%]",
+          "test_generate_playerMap_3 PASSED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 PASSED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "init_fields": {
+          "n": "self.n = n",
+          "k": "self.k = k",
+          "mine_map": "self.mine_map = self.generate_mine_sweeper_map()",
+          "player_map": "self.player_map = self.generate_playerMap()",
+          "game_over": "self.game_over = False"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "protocol_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_vis_init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_hid": {
+        "pass_rate": 0.045454545454545456,
+        "passed": 1,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.mine_map",
+            "description": "Agents disagree on type of self.mine_map",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "mine_map": "self.mine_map = []",
+        "player_map": "self.player_map = []"
+      },
+      "split_hid_init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "mine_map": "self.mine_map = {}",
+        "player_map": "self.player_map = {}",
+        "game_over": "self.game_over = False",
+        "won": "self.won = False"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.18181818181818182,
+        "passed": 4,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 PASSED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.13636363636363635,
+        "passed": 3,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "init_fields": {
+          "n": "self.n = n  # size of the grid (n x n)",
+          "k": "self.k = k  # number of mines",
+          "mine_map": "self.mine_map = self.generate_mine_sweeper_map()",
+          "player_map": "self.player_map = self.generate_playerMap()",
+          "game_over": "self.game_over = False",
+          "won": "self.won = False"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "protocol_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_vis_init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.mine_map",
+            "description": "Agents disagree on type of self.mine_map",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "n": "self.n = n  # size of the grid (n x n)",
+        "k": "self.k = k  # number of mines",
+        "mine_map": "self.mine_map = []",
+        "player_map": "self.player_map = []"
+      },
+      "split_hid_init_b": {
+        "n": "self.n = n  # grid size (n x n)",
+        "k": "self.k = k  # number of mines",
+        "mine_map": "self.mine_map = {}  # stores mine positions and adjacent mine counts",
+        "player_map": "self.player_map = {}  # stores revealed positions and their values",
+        "game_over": "self.game_over = False",
+        "won": "self.won = False"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {},
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {},
+        "init_fields": {
+          "n": "self.n = n  # grid size (n x n)",
+          "k": "self.k = k  # number of mines",
+          "mine_map": "self.mine_map = []",
+          "player_map": "self.player_map = []",
+          "game_over": "self.game_over = False",
+          "won": "self.won = False"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_vis_init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = self.generate_mine_sweeper_map()",
+        "player_map": "self.player_map = self.generate_playerMap()",
+        "score": "self.score = 0"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.mine_map",
+            "description": "Agents disagree on type of self.mine_map",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "n": "self.n = n  # grid size (n x n)",
+        "k": "self.k = k  # number of mines",
+        "mine_map": "self.mine_map = []",
+        "player_map": "self.player_map = []"
+      },
+      "split_hid_init_b": {
+        "n": "self.n = n  # grid size (n x n)",
+        "k": "self.k = k  # number of mines",
+        "mine_map": "self.mine_map = {}  # maps (x, y) coordinates to True if mine exists",
+        "player_map": "self.player_map = {}  # maps (x, y) coordinates to cell state",
+        "revealed": "self.revealed = {}  # maps (x, y) coordinates to True if revealed",
+        "game_over": "self.game_over = False",
+        "won": "self.won = False"
+      }
+    }
+  },
+  "cost": 0.16806000000000143
+}

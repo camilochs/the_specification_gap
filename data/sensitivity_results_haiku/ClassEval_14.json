@@ -1,0 +1,285 @@
+{
+  "task_id": "ClassEval_14",
+  "class_name": "BookManagementDB",
+  "group_a": [
+    "create_table",
+    "remove_book",
+    "return_book"
+  ],
+  "group_b": [
+    "add_book",
+    "borrow_book",
+    "search_books"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.42857142857142855,
+        "passed": 3,
+        "total": 7,
+        "per_test": {
+          "test_create_table_1 PASSED [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_remove_book PASSED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 14,
+        "per_test": {
+          "test_create_table_1 FAILED [": "14%]",
+          "test_create_table_1 ERROR [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_create_table_2 ERROR [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_add_book ERROR [": "42%]",
+          "test_remove_book FAILED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books FAILED": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_1": "___",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_2": "___",
+          "________ ERROR at teardown of BookManagementDBTestAddBook.test_add_book": "________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.books",
+            "description": "Agents disagree on type of self.books",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.books",
+            "description": "Bidirectional state dependency: both agents read and write self.books across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = []"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = {}  # Dictionary to store books: {book_id: (title, author, availability)}",
+        "next_id": "self.next_id = 1  # Counter for generating unique book IDs"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.42857142857142855,
+        "passed": 3,
+        "total": 7,
+        "per_test": {
+          "test_create_table_1 PASSED [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_remove_book PASSED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 14,
+        "per_test": {
+          "test_create_table_1 FAILED [": "14%]",
+          "test_create_table_1 ERROR [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_create_table_2 ERROR [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_add_book ERROR [": "42%]",
+          "test_remove_book FAILED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books FAILED": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_1": "___",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_2": "___",
+          "________ ERROR at teardown of BookManagementDBTestAddBook.test_add_book": "________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.books",
+            "description": "Agents disagree on type of self.books",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.books",
+            "description": "Bidirectional state dependency: both agents read and write self.books across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = []"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = {}  # Dictionary to store books: {book_id: {title, author, availability}}",
+        "next_id": "self.next_id = 1  # Counter for generating unique book IDs"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.2857142857142857,
+        "passed": 2,
+        "total": 7,
+        "per_test": {
+          "test_create_table_1 PASSED [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_remove_book PASSED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 14,
+        "per_test": {
+          "test_create_table_1 FAILED [": "14%]",
+          "test_create_table_1 ERROR [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_create_table_2 ERROR [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_add_book ERROR [": "42%]",
+          "test_remove_book FAILED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books FAILED": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_1": "___",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_2": "___",
+          "________ ERROR at teardown of BookManagementDBTestAddBook.test_add_book": "________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.books",
+            "description": "Agents disagree on type of self.books",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.books",
+            "description": "Bidirectional state dependency: both agents read and write self.books across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = []"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = {}  # Dictionary to store books: {book_id: {title, author, borrowed}}",
+        "next_book_id": "self.next_book_id = 1  # Counter for generating unique book IDs"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.2857142857142857,
+        "passed": 2,
+        "total": 7,
+        "per_test": {
+          "test_create_table_1 PASSED [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_remove_book PASSED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 14,
+        "per_test": {
+          "test_create_table_1 FAILED [": "14%]",
+          "test_create_table_1 ERROR [": "14%]",
+          "test_create_table_2 FAILED [": "28%]",
+          "test_create_table_2 ERROR [": "28%]",
+          "test_add_book FAILED [": "42%]",
+          "test_add_book ERROR [": "42%]",
+          "test_remove_book FAILED [": "57%]",
+          "test_borrow_book FAILED [": "71%]",
+          "test_return_book FAILED [": "85%]",
+          "test_search_books FAILED": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_1": "___",
+          "___ ERROR at teardown of BookManagementDBTestCreateTable.test_create_table_2": "___",
+          "________ ERROR at teardown of BookManagementDBTestAddBook.test_add_book": "________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.books",
+            "description": "Agents disagree on type of self.books",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.books",
+            "description": "Bidirectional state dependency: both agents read and write self.books across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = []"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "books": "self.books = {}  # Dictionary to store books: {book_id: {title, author, borrowed}}",
+        "next_book_id": "self.next_book_id = 1"
+      }
+    }
+  },
+  "cost": 0.02685120000000002
+}

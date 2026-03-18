@@ -1,0 +1,690 @@
+{
+  "task_id": "ClassEval_75",
+  "class_name": "ShoppingCart",
+  "group_a": [
+    "add_item",
+    "view_items"
+  ],
+  "group_b": [
+    "remove_item",
+    "total_price"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "init_fields": {
+          "items": "self.items = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "items": "self.items = {}"
+      },
+      "split_vis_init_b": {
+        "items": "self.items = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.items",
+            "description": "Bidirectional state dependency: both agents read and write self.items across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "items": "self.items = {}"
+      },
+      "split_hid_init_b": {
+        "items": "self.items = {}"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "init_fields": {
+          "items": "self.items = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "items": "self.items = {}"
+      },
+      "split_vis_init_b": {
+        "items": "self.items = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.21739130434782608,
+        "passed": 5,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 FAILED [": "4%]",
+          "test_add_item_2 FAILED [": "8%]",
+          "test_add_item_3 FAILED [": "13%]",
+          "test_add_item_4 FAILED [": "17%]",
+          "test_add_item_5 FAILED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 FAILED [": "30%]",
+          "test_remove_item_2 FAILED [": "34%]",
+          "test_remove_item_3 FAILED [": "39%]",
+          "test_remove_item_4 FAILED [": "43%]",
+          "test_remove_item_5 FAILED [": "47%]",
+          "test_remove_item_6 FAILED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 FAILED [": "78%]",
+          "test_total_price_2 FAILED [": "82%]",
+          "test_total_price_3 FAILED [": "86%]",
+          "test_total_price_4 FAILED [": "91%]",
+          "test_total_price_5 FAILED [": "95%]",
+          "test_shoppingcart FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents disagree on type of self.items",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents use self.items as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.items",
+            "description": "Cross-boundary state mutation: self.items is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "items": "self.items = []"
+      },
+      "split_hid_init_b": {
+        "items": "self.items = {}  # Maps item names to {'price': float, 'quantity': int}"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "init_fields": {
+          "items": "self.items = {}  # {item_name: {'price': price, 'quantity': quantity}}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "items": "self.items = {}"
+      },
+      "split_vis_init_b": {
+        "items": "self.items = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.21739130434782608,
+        "passed": 5,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 FAILED [": "4%]",
+          "test_add_item_2 FAILED [": "8%]",
+          "test_add_item_3 FAILED [": "13%]",
+          "test_add_item_4 FAILED [": "17%]",
+          "test_add_item_5 FAILED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 FAILED [": "30%]",
+          "test_remove_item_2 FAILED [": "34%]",
+          "test_remove_item_3 FAILED [": "39%]",
+          "test_remove_item_4 FAILED [": "43%]",
+          "test_remove_item_5 FAILED [": "47%]",
+          "test_remove_item_6 FAILED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 FAILED [": "78%]",
+          "test_total_price_2 FAILED [": "82%]",
+          "test_total_price_3 FAILED [": "86%]",
+          "test_total_price_4 FAILED [": "91%]",
+          "test_total_price_5 FAILED [": "95%]",
+          "test_shoppingcart FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents disagree on type of self.items",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents use self.items as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.items",
+            "description": "Cross-boundary state mutation: self.items is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "items": "self.items = []"
+      },
+      "split_hid_init_b": {
+        "items": "self.items = {}  # Maps item names to {'price': float, 'quantity': int}"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        },
+        "init_fields": {
+          "items": "self.items = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9565217391304348,
+        "passed": 22,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 PASSED [": "4%]",
+          "test_add_item_2 PASSED [": "8%]",
+          "test_add_item_3 PASSED [": "13%]",
+          "test_add_item_4 PASSED [": "17%]",
+          "test_add_item_5 PASSED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 PASSED [": "30%]",
+          "test_remove_item_2 PASSED [": "34%]",
+          "test_remove_item_3 PASSED [": "39%]",
+          "test_remove_item_4 PASSED [": "43%]",
+          "test_remove_item_5 PASSED [": "47%]",
+          "test_remove_item_6 PASSED [": "52%]",
+          "test_view_items_1 PASSED [": "56%]",
+          "test_view_items_2 PASSED [": "60%]",
+          "test_view_items_3 PASSED [": "65%]",
+          "test_view_items_4 PASSED [": "69%]",
+          "test_view_items_5 PASSED [": "73%]",
+          "test_total_price_1 PASSED [": "78%]",
+          "test_total_price_2 PASSED [": "82%]",
+          "test_total_price_3 PASSED [": "86%]",
+          "test_total_price_4 PASSED [": "91%]",
+          "test_total_price_5 PASSED [": "95%]",
+          "test_shoppingcart PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "items": "self.items = {}"
+      },
+      "split_vis_init_b": {
+        "items": "self.items = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 23,
+        "per_test": {
+          "test_add_item_1 FAILED [": "4%]",
+          "test_add_item_2 FAILED [": "8%]",
+          "test_add_item_3 FAILED [": "13%]",
+          "test_add_item_4 FAILED [": "17%]",
+          "test_add_item_5 FAILED [": "21%]",
+          "test_add_item_6 FAILED [": "26%]",
+          "test_remove_item_1 FAILED [": "30%]",
+          "test_remove_item_2 FAILED [": "34%]",
+          "test_remove_item_3 FAILED [": "39%]",
+          "test_remove_item_4 FAILED [": "43%]",
+          "test_remove_item_5 FAILED [": "47%]",
+          "test_remove_item_6 FAILED [": "52%]",
+          "test_view_items_1 FAILED [": "56%]",
+          "test_view_items_2 FAILED [": "60%]",
+          "test_view_items_3 FAILED [": "65%]",
+          "test_view_items_4 FAILED [": "69%]",
+          "test_view_items_5 FAILED [": "73%]",
+          "test_total_price_1 FAILED [": "78%]",
+          "test_total_price_2 FAILED [": "82%]",
+          "test_total_price_3 FAILED [": "86%]",
+          "test_total_price_4 FAILED [": "91%]",
+          "test_total_price_5 FAILED [": "95%]",
+          "test_shoppingcart FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents disagree on type of self.items",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents use self.items as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.items",
+            "description": "Cross-boundary state mutation: self.items is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "items": "self.items = []"
+      },
+      "split_hid_init_b": {
+        "items": "self.items = {}  # Dictionary mapping item names to {'price': float, 'quantity': int}"
+      }
+    }
+  },
+  "cost": 0.07394100000000048
+}

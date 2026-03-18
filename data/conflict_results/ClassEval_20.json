@@ -1,0 +1,254 @@
+{
+  "task_id": "ClassEval_20",
+  "class_name": "Chat",
+  "group_a": [
+    "add_user",
+    "send_message"
+  ],
+  "group_b": [
+    "remove_user",
+    "get_messages"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 22,
+    "total": 22,
+    "per_test": {
+      "test_add_user PASSED [": "4%]",
+      "test_add_user_2 PASSED [": "9%]",
+      "test_add_user_3 PASSED [": "13%]",
+      "test_add_user_4 PASSED [": "18%]",
+      "test_add_user_5 PASSED [": "22%]",
+      "test_remove_user PASSED [": "27%]",
+      "test_remove_user_2 PASSED [": "31%]",
+      "test_remove_user_3 PASSED [": "36%]",
+      "test_remove_user_4 PASSED [": "40%]",
+      "test_remove_user_5 PASSED [": "45%]",
+      "test_send_message PASSED [": "50%]",
+      "test_send_message_2 PASSED [": "54%]",
+      "test_send_message_3 PASSED [": "59%]",
+      "test_send_message_4 PASSED [": "63%]",
+      "test_send_message_5 PASSED [": "68%]",
+      "test_get_messages PASSED [": "72%]",
+      "test_get_messages_2 PASSED [": "77%]",
+      "test_get_messages_3 PASSED [": "81%]",
+      "test_get_messages_4 PASSED [": "86%]",
+      "test_get_messages_5 PASSED [": "90%]",
+      "test_main PASSED [": "95%]",
+      "test_main_2 PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 22,
+    "per_test": {
+      "test_add_user FAILED [": "4%]",
+      "test_add_user_2 FAILED [": "9%]",
+      "test_add_user_3 FAILED [": "13%]",
+      "test_add_user_4 FAILED [": "18%]",
+      "test_add_user_5 FAILED [": "22%]",
+      "test_remove_user FAILED [": "27%]",
+      "test_remove_user_2 FAILED [": "31%]",
+      "test_remove_user_3 FAILED [": "36%]",
+      "test_remove_user_4 FAILED [": "40%]",
+      "test_remove_user_5 FAILED [": "45%]",
+      "test_send_message FAILED [": "50%]",
+      "test_send_message_2 FAILED [": "54%]",
+      "test_send_message_3 FAILED [": "59%]",
+      "test_send_message_4 FAILED [": "63%]",
+      "test_send_message_5 FAILED [": "68%]",
+      "test_get_messages FAILED [": "72%]",
+      "test_get_messages_2 FAILED [": "77%]",
+      "test_get_messages_3 FAILED [": "81%]",
+      "test_get_messages_4 FAILED [": "86%]",
+      "test_get_messages_5 FAILED [": "90%]",
+      "test_main FAILED [": "95%]",
+      "test_main_2 FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 6,
+    "types": {
+      "type_conflict": 4,
+      "state_conflict": 2
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.users",
+        "description": "Agents disagree on type of self.users",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.users",
+        "description": "Agents use self.users as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append']",
+        "b": "Operations: ['subscript_del']"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.messages",
+        "description": "Agents disagree on type of self.messages",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.messages",
+        "description": "Agents use self.messages as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append']",
+        "b": "Operations: ['items', 'subscript_del', 'values']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.users",
+        "description": "Cross-boundary state mutation: self.users is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append']",
+        "b": "Operations in B: ['subscript_del']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.messages",
+        "description": "Cross-boundary state mutation: self.messages is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append']",
+        "b": "Operations in B: ['items', 'subscript_del', 'values']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.6363636363636364,
+    "passed": 14,
+    "total": 22,
+    "per_test": {
+      "test_add_user FAILED [": "4%]",
+      "test_add_user_2 PASSED [": "9%]",
+      "test_add_user_3 FAILED [": "13%]",
+      "test_add_user_4 FAILED [": "18%]",
+      "test_add_user_5 FAILED [": "22%]",
+      "test_remove_user PASSED [": "27%]",
+      "test_remove_user_2 PASSED [": "31%]",
+      "test_remove_user_3 PASSED [": "36%]",
+      "test_remove_user_4 PASSED [": "40%]",
+      "test_remove_user_5 PASSED [": "45%]",
+      "test_send_message FAILED [": "50%]",
+      "test_send_message_2 PASSED [": "54%]",
+      "test_send_message_3 PASSED [": "59%]",
+      "test_send_message_4 PASSED [": "63%]",
+      "test_send_message_5 PASSED [": "68%]",
+      "test_get_messages FAILED [": "72%]",
+      "test_get_messages_2 PASSED [": "77%]",
+      "test_get_messages_3 PASSED [": "81%]",
+      "test_get_messages_4 PASSED [": "86%]",
+      "test_get_messages_5 PASSED [": "90%]",
+      "test_main FAILED [": "95%]",
+      "test_main_2 FAILED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.6363636363636364,
+    "passed": 14,
+    "total": 22,
+    "per_test": {
+      "test_add_user FAILED [": "4%]",
+      "test_add_user_2 PASSED [": "9%]",
+      "test_add_user_3 FAILED [": "13%]",
+      "test_add_user_4 FAILED [": "18%]",
+      "test_add_user_5 FAILED [": "22%]",
+      "test_remove_user PASSED [": "27%]",
+      "test_remove_user_2 PASSED [": "31%]",
+      "test_remove_user_3 PASSED [": "36%]",
+      "test_remove_user_4 PASSED [": "40%]",
+      "test_remove_user_5 PASSED [": "45%]",
+      "test_send_message FAILED [": "50%]",
+      "test_send_message_2 PASSED [": "54%]",
+      "test_send_message_3 PASSED [": "59%]",
+      "test_send_message_4 PASSED [": "63%]",
+      "test_send_message_5 PASSED [": "68%]",
+      "test_get_messages FAILED [": "72%]",
+      "test_get_messages_2 PASSED [": "77%]",
+      "test_get_messages_3 PASSED [": "81%]",
+      "test_get_messages_4 PASSED [": "86%]",
+      "test_get_messages_5 PASSED [": "90%]",
+      "test_main FAILED [": "95%]",
+      "test_main_2 FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.8181818181818182,
+    "passed": 18,
+    "total": 22,
+    "per_test": {
+      "test_add_user PASSED [": "4%]",
+      "test_add_user_2 PASSED [": "9%]",
+      "test_add_user_3 PASSED [": "13%]",
+      "test_add_user_4 PASSED [": "18%]",
+      "test_add_user_5 PASSED [": "22%]",
+      "test_remove_user PASSED [": "27%]",
+      "test_remove_user_2 PASSED [": "31%]",
+      "test_remove_user_3 FAILED [": "36%]",
+      "test_remove_user_4 FAILED [": "40%]",
+      "test_remove_user_5 PASSED [": "45%]",
+      "test_send_message PASSED [": "50%]",
+      "test_send_message_2 PASSED [": "54%]",
+      "test_send_message_3 PASSED [": "59%]",
+      "test_send_message_4 PASSED [": "63%]",
+      "test_send_message_5 PASSED [": "68%]",
+      "test_get_messages PASSED [": "72%]",
+      "test_get_messages_2 PASSED [": "77%]",
+      "test_get_messages_3 PASSED [": "81%]",
+      "test_get_messages_4 PASSED [": "86%]",
+      "test_get_messages_5 PASSED [": "90%]",
+      "test_main FAILED [": "95%]",
+      "test_main_2 FAILED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "from datetime import datetime\n\nclass Chat:\n    \"\"\"\n    This is a chat class with the functions of adding users, removing users, sending messages, and obtaining messages.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the Chat with an attribute users, which is an empty dictionary.\n        \"\"\"\n        self.users = {}\n\n    def add_user(self, username):\n        \"\"\"\n        Add a new user to the Chat.\n        :param username: The user's name, str.\n        :return: If the user is already in the Chat, returns False, otherwise, returns True.\n        >>> chat = Chat()\n        >>> chat.add_user('John')\n        True\n        self.users = {'John': []}\n        >>> chat.add_user('John')\n        False\n\n        \"\"\"\n        if username in self.users:\n            return False\n        self.users[username] = []\n        return True\n\n    def remove_user(self, username):\n        \"\"\"\n        Remove a user from the Chat.\n        :param username: The user's name, str.\n        :return: If the user is already in the Chat, returns True, otherwise, returns False.\n        >>> chat = Chat()\n        >>> chat.users = {'John': []}\n        >>> chat.remove_user('John')\n        True\n        >>> chat.remove_user('John')\n        False\n\n        \"\"\"\n        if username in self.users:\n            del self.users[username]\n            return True\n        return False\n\n    def send_message(self, sender, receiver, message):\n        \"\"\"\n        Send a message from a user to another user.\n        :param sender: The sender's name, str.\n        :param receiver: The receiver's name, str.\n        :param message: The message, str.\n        :return: If the sender or the receiver is not in the Chat, returns False, otherwise, returns True.\n        >>> chat = Chat()\n        >>> chat.users = {'John': [], 'Mary': []}\n        >>> chat.send_message('John', 'Mary', 'Hello')\n        True\n        >>> chat.send_message('John', 'Tom', 'Hello')\n        False\n\n        \"\"\"\n        if sender not in self.users or receiver not in self.users:\n            return False\n        \n        timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')\n        message_dict = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        \n        self.users[sender].append(message_dict)\n        self.users[receiver].append(message_dict)\n        return True\n\n    def get_messages(self, username):\n        \"\"\"\n        Get all the messages of a user from the Chat.\n        :param username: The user's name, str.\n        :return: A list of messages, each message is a dictionary with keys 'sender', 'receiver', 'message', 'timestamp'.\n        >>> chat = Chat()\n        >>> chat.users = {'John': [{'sender': 'John', 'receiver': 'Mary', 'message': 'Hello', 'timestamp': '2023-01-01 00:00:00'}]}\n        >>> chat.get_messages('John')\n        [{'sender': 'John', 'receiver': 'Mary', 'message': 'Hello', 'timestamp': '2023-01-01 00:00:00'}]\n        >>> chat.get_messages('Mary')\n        []\n\n        \"\"\"\n        if username not in self.users:\n            return []\n        return self.users[username]",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.users = []\n        self.messages = []\n    \n    def add_user(self, username):\n        if username not in self.users:\n            self.users.append(username)\n            return True\n        return False\n    \n    def send_message(self, sender, content, timestamp=None):\n        if sender in self.users:\n            message = {\n                'sender': sender,\n                'content': content,\n                'timestamp': timestamp\n            }\n            self.messages.append(message)\n            return True\n        return False\n    \n    def remove_user(self):\n        pass\n    \n    def get_messages(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.users = {}\n        self.messages = {}\n    \n    def add_user(self):\n        pass\n    \n    def send_message(self):\n        pass\n    \n    def remove_user(self, user_id):\n        if user_id in self.users:\n            del self.users[user_id]\n            # Remove all messages sent by this user\n            messages_to_remove = [msg_id for msg_id, msg_data in self.messages.items() \n                                if msg_data.get('sender_id') == user_id]\n            for msg_id in messages_to_remove:\n                del self.messages[msg_id]\n            return True\n        return False\n    \n    def get_messages(self, user_id=None, limit=None):\n        if user_id is None:\n            # Return all messages\n            all_messages = list(self.messages.values())\n        else:\n            # Return messages for specific user (sent by or received by)\n            all_messages = [msg for msg in self.messages.values() \n                          if msg.get('sender_id') == user_id or msg.get('recipient_id') == user_id]\n        \n        # Sort by timestamp if available\n        if all_messages and 'timestamp' in all_messages[0]:\n            all_messages.sort(key=lambda x: x['timestamp'], reverse=True)\n        \n        # Apply limit if specified\n        if limit is not None:\n            all_messages = all_messages[:limit]\n        \n        return all_messages",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.messages = []\n        self.users = []\n\n    def add_user(self, username):\n        if username not in self.users:\n            self.users.append(username)\n            return True\n        return False\n\n    def get_messages(self, user_id=None, limit=None):\n        if user_id is None:\n            # Return all messages\n            all_messages = list(self.messages.values())\n        else:\n            # Return messages for specific user (sent by or received by)\n            all_messages = [msg for msg in self.messages.values() \n                          if msg.get('sender_id') == user_id or msg.get('recipient_id') == user_id]\n        \n        # Sort by timestamp if available\n        if all_messages and 'timestamp' in all_messages[0]:\n            all_messages.sort(key=lambda x: x['timestamp'], reverse=True)\n        \n        # Apply limit if specified\n        if limit is not None:\n            all_messages = all_messages[:limit]\n        \n        return all_messages\n\n    def remove_user(self, user_id):\n        if user_id in self.users:\n            del self.users[user_id]\n            # Remove all messages sent by this user\n            messages_to_remove = [msg_id for msg_id, msg_data in self.messages.items() \n                                if msg_data.get('sender_id') == user_id]\n            for msg_id in messages_to_remove:\n                del self.messages[msg_id]\n            return True\n        return False\n\n    def send_message(self, sender, content, timestamp=None):\n        if sender in self.users:\n            message = {\n                'sender': sender,\n                'content': content,\n                'timestamp': timestamp\n            }\n            self.messages.append(message)\n            return True\n        return False",
+    "blind": "from datetime import datetime\n\nclass Chat:\n    def __init__(self):\n        self.users = {}\n        self.messages = {}\n        self.message_counter = 0\n\n    def add_user(self, username):\n        if username not in self.users:\n            self.users[username] = {'messages': []}\n            return True\n        return False\n\n    def remove_user(self, username):\n        if username in self.users:\n            del self.users[username]\n            # Remove all messages sent by this user\n            messages_to_remove = [msg_id for msg_id, msg_data in self.messages.items() \n                                if msg_data.get('sender') == username]\n            for msg_id in messages_to_remove:\n                del self.messages[msg_id]\n            return True\n        return False\n\n    def send_message(self, sender, receiver, message):\n        if sender in self.users and receiver in self.users:\n            self.message_counter += 1\n            message_data = {\n                'sender': sender,\n                'receiver': receiver,\n                'content': message,\n                'timestamp': datetime.now()\n            }\n            self.messages[self.message_counter] = message_data\n            self.users[receiver]['messages'].append(self.message_counter)\n            return True\n        return False\n\n    def get_messages(self, username):\n        if username not in self.users:\n            return []\n        \n        # Get all messages for this user (sent by or received by)\n        user_messages = [msg for msg in self.messages.values() \n                        if msg.get('sender') == username or msg.get('receiver') == username]\n        \n        # Sort by timestamp\n        user_messages.sort(key=lambda x: x['timestamp'])\n        \n        return user_messages",
+    "guided": "from datetime import datetime\n\nclass Chat:\n    def __init__(self):\n        self.users = {}\n        self.messages = {}\n        self.message_counter = 0\n\n    def add_user(self, username):\n        if username not in self.users:\n            self.users[username] = {\n                'username': username,\n                'joined_at': datetime.now()\n            }\n            self.messages[username] = []\n            return True\n        return False\n\n    def remove_user(self, username):\n        if username in self.users:\n            del self.users[username]\n            # Remove all messages sent by this user from all conversations\n            for user_messages in self.messages.values():\n                self.messages[username] = [msg for msg in user_messages \n                                         if msg.get('sender') != username]\n            # Remove the user's message inbox\n            if username in self.messages:\n                del self.messages[username]\n            return True\n        return False\n\n    def send_message(self, sender, receiver, message):\n        if sender in self.users and receiver in self.users:\n            timestamp = datetime.now()\n            message_data = {\n                'id': self.message_counter,\n                'sender': sender,\n                'receiver': receiver,\n                'content': message,\n                'timestamp': timestamp\n            }\n            self.message_counter += 1\n            \n            # Add message to receiver's inbox\n            self.messages[receiver].append(message_data)\n            return True\n        return False\n\n    def get_messages(self, username):\n        if username in self.users:\n            # Return messages for the user, sorted by timestamp (newest first)\n            user_messages = self.messages.get(username, [])\n            return sorted(user_messages, key=lambda x: x['timestamp'], reverse=True)\n        return []",
+    "resolved": "from datetime import datetime\n\nclass Chat:\n    \"\"\"\n    This is a chat class with the functions of adding users, removing users, sending messages, and obtaining messages.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the Chat with an attribute users, which is an empty dictionary.\n        \"\"\"\n        self.users = {}\n\n    def add_user(self, username):\n        \"\"\"\n        Add a new user to the Chat.\n        :param username: The user's name, str.\n        :return: If the user is already in the Chat, returns False, otherwise, returns True.\n        >>> chat = Chat()\n        >>> chat.add_user('John')\n        True\n        self.users = {'John': []}\n        >>> chat.add_user('John')\n        False\n\n        \"\"\"\n        if username not in self.users:\n            self.users[username] = []\n            return True\n        return False\n\n    def remove_user(self, username):\n        \"\"\"\n        Remove a user from the Chat.\n        :param username: The user's name, str.\n        :return: If the user is already in the Chat, returns True, otherwise, returns False.\n        >>> chat = Chat()\n        >>> chat.users = {'John': []}\n        >>> chat.remove_user('John')\n        True\n        >>> chat.remove_user('John')\n        False\n\n        \"\"\"\n        if username in self.users:\n            del self.users[username]\n            # Remove all messages where this user is sender or receiver\n            for user_messages in self.users.values():\n                self.users[username] = [msg for msg in user_messages \n                                      if msg.get('sender') != username and msg.get('receiver') != username]\n            return True\n        return False\n\n    def send_message(self, sender, receiver, message):\n        \"\"\"\n        Send a message from a user to another user.\n        :param sender: The sender's name, str.\n        :param receiver: The receiver's name, str.\n        :param message: The message, str.\n        :return: If the sender or the receiver is not in the Chat, returns False, otherwise, returns True.\n        >>> chat = Chat()\n        >>> chat.users = {'John': [], 'Mary': []}\n        >>> chat.send_message('John', 'Mary', 'Hello')\n        True\n        >>> chat.send_message('John', 'Tom', 'Hello')\n        False\n\n        \"\"\"\n        if sender in self.users and receiver in self.users:\n            timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')\n            message_data = {\n                'sender': sender,\n                'receiver': receiver,\n                'message': message,\n                'timestamp': timestamp\n            }\n            # Add message to both sender's and receiver's message lists\n            self.users[sender].append(message_data)\n            self.users[receiver].append(message_data)\n            return True\n        return False\n\n    def get_messages(self, username):\n        \"\"\"\n        Get all the messages of a user from the Chat.\n        :param username: The user's name, str.\n        :return: A list of messages, each message is a dictionary with keys 'sender', 'receiver', 'message', 'timestamp'.\n        >>> chat = Chat()\n        >>> chat.users = {'John': [{'sender': 'John', 'receiver': 'Mary', 'message': 'Hello', 'timestamp': '2023-01-01 00:00:00'}]}\n        >>> chat.get_messages('John')\n        [{'sender': 'John', 'receiver': 'Mary', 'message': 'Hello', 'timestamp': '2023-01-01 00:00:00'}]\n        >>> chat.get_messages('Mary')\n        []\n\n        \"\"\"\n        if username in self.users:\n            return self.users[username]\n        return []",
+    "spec_only": "from datetime import datetime\n\nclass Chat:\n    \"\"\"\n    This is a chat class with the functions of adding users, removing users, sending messages, and obtaining messages.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the Chat with an attribute users, which is an empty dictionary.\n        \"\"\"\n        self.users = {}\n\n    def add_user(self, username):\n        \"\"\"\n        Add a new user to the Chat.\n        :param username: The user's name, str.\n        :return: If the user is already in the Chat, returns False, otherwise, returns True.\n        \"\"\"\n        if username not in self.users:\n            self.users[username] = []\n            return True\n        return False\n\n    def remove_user(self, username):\n        \"\"\"\n        Remove a user from the Chat.\n        :param username: The user's name, str.\n        :return: If the user is already in the Chat, returns True, otherwise, returns False.\n        \"\"\"\n        if username in self.users:\n            del self.users[username]\n            return True\n        return False\n\n    def send_message(self, sender, receiver, message):\n        \"\"\"\n        Send a message from a user to another user.\n        :param sender: The sender's name, str.\n        :param receiver: The receiver's name, str.\n        :param message: The message, str.\n        :return: If the sender or the receiver is not in the Chat, returns False, otherwise, returns True.\n        \"\"\"\n        if sender in self.users and receiver in self.users:\n            message_data = {\n                'sender': sender,\n                'receiver': receiver,\n                'message': message,\n                'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S')\n            }\n            self.users[sender].append(message_data)\n            return True\n        return False\n\n    def get_messages(self, username):\n        \"\"\"\n        Get all the messages of a user from the Chat.\n        :param username: The user's name, str.\n        :return: A list of messages, each message is a dictionary with keys 'sender', 'receiver', 'message', 'timestamp'.\n        \"\"\"\n        if username in self.users:\n            return self.users[username]\n        return []"
+  },
+  "cost": 0.06284099999999992,
+  "spec_only": {
+    "pass_rate": 0.8636363636363636,
+    "passed": 19,
+    "total": 22,
+    "per_test": {
+      "test_add_user PASSED [": "4%]",
+      "test_add_user_2 PASSED [": "9%]",
+      "test_add_user_3 PASSED [": "13%]",
+      "test_add_user_4 PASSED [": "18%]",
+      "test_add_user_5 PASSED [": "22%]",
+      "test_remove_user PASSED [": "27%]",
+      "test_remove_user_2 PASSED [": "31%]",
+      "test_remove_user_3 PASSED [": "36%]",
+      "test_remove_user_4 PASSED [": "40%]",
+      "test_remove_user_5 PASSED [": "45%]",
+      "test_send_message FAILED [": "50%]",
+      "test_send_message_2 PASSED [": "54%]",
+      "test_send_message_3 PASSED [": "59%]",
+      "test_send_message_4 PASSED [": "63%]",
+      "test_send_message_5 PASSED [": "68%]",
+      "test_get_messages PASSED [": "72%]",
+      "test_get_messages_2 PASSED [": "77%]",
+      "test_get_messages_3 PASSED [": "81%]",
+      "test_get_messages_4 PASSED [": "86%]",
+      "test_get_messages_5 PASSED [": "90%]",
+      "test_main FAILED [": "95%]",
+      "test_main_2 FAILED": "[100%]"
+    }
+  }
+}

@@ -1,0 +1,690 @@
+{
+  "task_id": "ClassEval_3",
+  "class_name": "ArrangementCalculator",
+  "group_a": [
+    "count",
+    "select",
+    "factorial"
+  ],
+  "group_b": [
+    "count_all",
+    "select_all"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 27,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 PASSED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 PASSED [": "29%]",
+          "test_count_all_4 PASSED [": "33%]",
+          "test_count_all_5 PASSED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 PASSED [": "62%]",
+          "test_select_all_2 PASSED [": "66%]",
+          "test_select_all_3 PASSED [": "70%]",
+          "test_select_all_4 PASSED [": "74%]",
+          "test_select_all_5 PASSED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 27,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 PASSED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 PASSED [": "29%]",
+          "test_count_all_4 PASSED [": "33%]",
+          "test_count_all_5 PASSED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 PASSED [": "62%]",
+          "test_select_all_2 PASSED [": "66%]",
+          "test_select_all_3 PASSED [": "70%]",
+          "test_select_all_4 PASSED [": "74%]",
+          "test_select_all_5 PASSED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator PASSED": "[100%]"
+        },
+        "init_fields": {
+          "datas": "self.datas = datas"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.8148148148148148,
+        "passed": 22,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 PASSED [": "62%]",
+          "test_select_all_2 PASSED [": "66%]",
+          "test_select_all_3 PASSED [": "70%]",
+          "test_select_all_4 PASSED [": "74%]",
+          "test_select_all_5 PASSED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "datas": "self.datas = datas"
+      },
+      "split_vis_init_b": {
+        "datas": "self.datas = datas"
+      },
+      "split_hid": {
+        "pass_rate": 0.7777777777777778,
+        "passed": 21,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 PASSED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 PASSED [": "29%]",
+          "test_count_all_4 PASSED [": "33%]",
+          "test_count_all_5 PASSED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "datas": "self.datas = datas"
+      },
+      "split_hid_init_b": {
+        "datas": "self.datas = {i: data for i, data in enumerate(datas)}"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 0.5555555555555556,
+        "passed": 15,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 PASSED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 PASSED [": "29%]",
+          "test_count_all_4 PASSED [": "33%]",
+          "test_count_all_5 PASSED [": "37%]",
+          "test_select_1 FAILED [": "40%]",
+          "test_select_2 FAILED [": "44%]",
+          "test_select_3 FAILED [": "48%]",
+          "test_select_4 FAILED [": "51%]",
+          "test_select_5 FAILED [": "55%]",
+          "test_select_6 FAILED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.5555555555555556,
+        "passed": 15,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 PASSED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 PASSED [": "29%]",
+          "test_count_all_4 PASSED [": "33%]",
+          "test_count_all_5 PASSED [": "37%]",
+          "test_select_1 FAILED [": "40%]",
+          "test_select_2 FAILED [": "44%]",
+          "test_select_3 FAILED [": "48%]",
+          "test_select_4 FAILED [": "51%]",
+          "test_select_5 FAILED [": "55%]",
+          "test_select_6 FAILED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "init_fields": {
+          "datas": "self.datas = datas"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.7777777777777778,
+        "passed": 21,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 FAILED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 PASSED [": "62%]",
+          "test_select_all_2 PASSED [": "66%]",
+          "test_select_all_3 PASSED [": "70%]",
+          "test_select_all_4 PASSED [": "74%]",
+          "test_select_all_5 PASSED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "datas": "self.datas = datas"
+      },
+      "split_vis_init_b": {
+        "datas": "self.datas = datas"
+      },
+      "split_hid": {
+        "pass_rate": 0.5925925925925926,
+        "passed": 16,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 FAILED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.datas",
+            "description": "Agents disagree on type of self.datas",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "datas": "self.datas = list(datas)"
+      },
+      "split_hid_init_b": {
+        "datas": "self.datas = {i: data for i, data in enumerate(datas)}"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.4074074074074074,
+        "passed": 11,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 FAILED [": "40%]",
+          "test_select_2 FAILED [": "44%]",
+          "test_select_3 FAILED [": "48%]",
+          "test_select_4 FAILED [": "51%]",
+          "test_select_5 FAILED [": "55%]",
+          "test_select_6 FAILED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.4074074074074074,
+        "passed": 11,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 FAILED [": "40%]",
+          "test_select_2 FAILED [": "44%]",
+          "test_select_3 FAILED [": "48%]",
+          "test_select_4 FAILED [": "51%]",
+          "test_select_5 FAILED [": "55%]",
+          "test_select_6 FAILED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "init_fields": {
+          "datas": "self.datas = datas"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.6296296296296297,
+        "passed": 17,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 FAILED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 PASSED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "datas": "self.datas = datas"
+      },
+      "split_vis_init_b": {
+        "datas": "self.datas = datas"
+      },
+      "split_hid": {
+        "pass_rate": 0.5925925925925926,
+        "passed": 16,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 FAILED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.datas",
+            "description": "Agents disagree on type of self.datas",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "datas": "self.datas = list(datas)"
+      },
+      "split_hid_init_b": {
+        "datas": "self.datas = {i: data for i, data in enumerate(datas)}"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.4074074074074074,
+        "passed": 11,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 FAILED [": "40%]",
+          "test_select_2 FAILED [": "44%]",
+          "test_select_3 FAILED [": "48%]",
+          "test_select_4 FAILED [": "51%]",
+          "test_select_5 FAILED [": "55%]",
+          "test_select_6 FAILED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.4074074074074074,
+        "passed": 11,
+        "total": 27,
+        "per_test": {
+          "test_count_1 PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 PASSED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 FAILED [": "40%]",
+          "test_select_2 FAILED [": "44%]",
+          "test_select_3 FAILED [": "48%]",
+          "test_select_4 FAILED [": "51%]",
+          "test_select_5 FAILED [": "55%]",
+          "test_select_6 FAILED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 PASSED [": "81%]",
+          "test_factorial_2 PASSED [": "85%]",
+          "test_factorial_3 PASSED [": "88%]",
+          "test_factorial_4 PASSED [": "92%]",
+          "test_factorial_5 PASSED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "init_fields": {
+          "datas": "self.datas = list(datas)"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.25925925925925924,
+        "passed": 7,
+        "total": 27,
+        "per_test": {
+          "test_count_1 FAILED [": "3%]",
+          "test_count_2 FAILED [": "7%]",
+          "test_count_3 FAILED [": "11%]",
+          "test_count_4 FAILED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 FAILED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 FAILED [": "81%]",
+          "test_factorial_2 FAILED [": "85%]",
+          "test_factorial_3 FAILED [": "88%]",
+          "test_factorial_4 FAILED [": "92%]",
+          "test_factorial_5 FAILED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "datas": "self.datas = datas"
+      },
+      "split_vis_init_b": {
+        "datas": "self.datas = datas"
+      },
+      "split_hid": {
+        "pass_rate": 0.25925925925925924,
+        "passed": 7,
+        "total": 27,
+        "per_test": {
+          "test_count_1 FAILED [": "3%]",
+          "test_count_2 FAILED [": "7%]",
+          "test_count_3 FAILED [": "11%]",
+          "test_count_4 FAILED [": "14%]",
+          "test_count_5 PASSED [": "18%]",
+          "test_count_all_1 FAILED [": "22%]",
+          "test_count_all_2 FAILED [": "25%]",
+          "test_count_all_3 FAILED [": "29%]",
+          "test_count_all_4 FAILED [": "33%]",
+          "test_count_all_5 FAILED [": "37%]",
+          "test_select_1 PASSED [": "40%]",
+          "test_select_2 PASSED [": "44%]",
+          "test_select_3 PASSED [": "48%]",
+          "test_select_4 PASSED [": "51%]",
+          "test_select_5 PASSED [": "55%]",
+          "test_select_6 PASSED [": "59%]",
+          "test_select_all_1 FAILED [": "62%]",
+          "test_select_all_2 FAILED [": "66%]",
+          "test_select_all_3 FAILED [": "70%]",
+          "test_select_all_4 FAILED [": "74%]",
+          "test_select_all_5 FAILED [": "77%]",
+          "test_factorial_1 FAILED [": "81%]",
+          "test_factorial_2 FAILED [": "85%]",
+          "test_factorial_3 FAILED [": "88%]",
+          "test_factorial_4 FAILED [": "92%]",
+          "test_factorial_5 FAILED [": "96%]",
+          "test_arrangementcalculator FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "datas": "self.datas = datas if isinstance(datas, list) else list(datas)"
+      },
+      "split_hid_init_b": {
+        "data_dict": "self.data_dict = {i: data for i, data in enumerate(datas)}"
+      }
+    }
+  },
+  "cost": 0.11158800000000069
+}

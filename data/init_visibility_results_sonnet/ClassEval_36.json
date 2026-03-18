@@ -1,0 +1,722 @@
+{
+  "task_id": "ClassEval_36",
+  "class_name": "EmailClient",
+  "group_a": [
+    "send_to",
+    "is_full_with_one_more_email",
+    "clear_inbox"
+  ],
+  "group_b": [
+    "fetch",
+    "get_occupied_size"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 0.9615384615384616,
+        "passed": 25,
+        "total": 26,
+        "per_test": {
+          "test_send_to PASSED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 PASSED [": "15%]",
+          "test_send_to_5 PASSED [": "19%]",
+          "test_fetch PASSED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 PASSED [": "34%]",
+          "test_fetch_5 PASSED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.9615384615384616,
+        "passed": 25,
+        "total": 26,
+        "per_test": {
+          "test_send_to PASSED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 PASSED [": "15%]",
+          "test_send_to_5 PASSED [": "19%]",
+          "test_fetch PASSED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 PASSED [": "34%]",
+          "test_fetch_5 PASSED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "addr": "self.addr = addr",
+          "capacity": "self.capacity = capacity",
+          "inbox": "self.inbox = []"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9615384615384616,
+        "passed": 25,
+        "total": 26,
+        "per_test": {
+          "test_send_to PASSED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 PASSED [": "15%]",
+          "test_send_to_5 PASSED [": "19%]",
+          "test_fetch PASSED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 PASSED [": "34%]",
+          "test_fetch_5 PASSED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_vis_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_hid": {
+        "pass_rate": 0.9615384615384616,
+        "passed": 25,
+        "total": 26,
+        "per_test": {
+          "test_send_to PASSED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 PASSED [": "15%]",
+          "test_send_to_5 PASSED [": "19%]",
+          "test_fetch PASSED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 PASSED [": "34%]",
+          "test_fetch_5 PASSED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_hid_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.46153846153846156,
+        "passed": 12,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size FAILED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 FAILED [": "69%]",
+          "test_get_occupied_size_4 FAILED [": "73%]",
+          "test_get_occupied_size_5 FAILED [": "76%]",
+          "test_clear_inbox FAILED [": "80%]",
+          "test_clear_inbox_2 PASSED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 FAILED [": "92%]",
+          "test_clear_inbox_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "init_fields": {
+          "addr": "self.addr = addr",
+          "capacity": "self.capacity = capacity",
+          "emails": "self.emails = []",
+          "clients": "self.clients = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_vis_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_hid": {
+        "pass_rate": 0.4230769230769231,
+        "passed": 11,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size FAILED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 FAILED [": "69%]",
+          "test_get_occupied_size_4 FAILED [": "73%]",
+          "test_get_occupied_size_5 FAILED [": "76%]",
+          "test_clear_inbox FAILED [": "80%]",
+          "test_clear_inbox_2 PASSED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 FAILED [": "92%]",
+          "test_clear_inbox_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_hid_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "emails": "self.emails = {}  # email_id -> email_dict mapping",
+        "next_email_id": "self.next_email_id = 1",
+        "unread_order": "self.unread_order = []  # list to maintain order of unread emails"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.5769230769230769,
+        "passed": 15,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 FAILED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.5,
+        "passed": 13,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 FAILED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 FAILED [": "92%]",
+          "test_clear_inbox_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "init_fields": {
+          "addr": "self.addr = addr",
+          "capacity": "self.capacity = capacity",
+          "inbox": "self.inbox = []",
+          "sent_emails": "self.sent_emails = []"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.5769230769230769,
+        "passed": 15,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 FAILED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_vis_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_hid": {
+        "pass_rate": 0.46153846153846156,
+        "passed": 12,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 FAILED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 PASSED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size FAILED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 FAILED [": "69%]",
+          "test_get_occupied_size_4 FAILED [": "73%]",
+          "test_get_occupied_size_5 FAILED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 PASSED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []",
+        "sent": "self.sent = []"
+      },
+      "split_hid_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "emails": "self.emails = {}  # Dictionary mapping email_id to email data",
+        "unread_emails": "self.unread_emails = {}  # Dictionary mapping email_id to email data for unread emails",
+        "next_email_id": "self.next_email_id = 1"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.5384615384615384,
+        "passed": 14,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 PASSED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size PASSED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 PASSED [": "69%]",
+          "test_get_occupied_size_4 PASSED [": "73%]",
+          "test_get_occupied_size_5 PASSED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 FAILED [": "88%]",
+          "test_clear_inbox_4 FAILED [": "92%]",
+          "test_clear_inbox_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.38461538461538464,
+        "passed": 10,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 FAILED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size FAILED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 FAILED [": "69%]",
+          "test_get_occupied_size_4 FAILED [": "73%]",
+          "test_get_occupied_size_5 FAILED [": "76%]",
+          "test_clear_inbox PASSED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 FAILED [": "88%]",
+          "test_clear_inbox_4 PASSED [": "92%]",
+          "test_clear_inbox_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "init_fields": {
+          "addr": "self.addr = addr",
+          "capacity": "self.capacity = capacity",
+          "inbox": "self.inbox = []",
+          "occupied_size": "self.occupied_size = 0"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.2692307692307692,
+        "passed": 7,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 FAILED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 FAILED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size FAILED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 FAILED [": "69%]",
+          "test_get_occupied_size_4 FAILED [": "73%]",
+          "test_get_occupied_size_5 FAILED [": "76%]",
+          "test_clear_inbox FAILED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 FAILED [": "88%]",
+          "test_clear_inbox_4 FAILED [": "92%]",
+          "test_clear_inbox_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_vis_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []"
+      },
+      "split_hid": {
+        "pass_rate": 0.3076923076923077,
+        "passed": 8,
+        "total": 26,
+        "per_test": {
+          "test_send_to FAILED [": "3%]",
+          "test_send_to_2 PASSED [": "7%]",
+          "test_send_to_3 PASSED [": "11%]",
+          "test_send_to_4 FAILED [": "15%]",
+          "test_send_to_5 FAILED [": "19%]",
+          "test_fetch FAILED [": "23%]",
+          "test_fetch_2 FAILED [": "26%]",
+          "test_fetch_3 FAILED [": "30%]",
+          "test_fetch_4 FAILED [": "34%]",
+          "test_fetch_5 FAILED [": "38%]",
+          "test_is_full_with_one_more_email PASSED [": "42%]",
+          "test_is_full_with_one_more_email_2 PASSED [": "46%]",
+          "test_is_full_with_one_more_email_3 PASSED [": "50%]",
+          "test_is_full_with_one_more_email_4 PASSED [": "53%]",
+          "test_is_full_with_one_more_email_5 PASSED [": "57%]",
+          "test_get_occupied_size FAILED [": "61%]",
+          "test_get_occupied_size_2 PASSED [": "65%]",
+          "test_get_occupied_size_3 FAILED [": "69%]",
+          "test_get_occupied_size_4 FAILED [": "73%]",
+          "test_get_occupied_size_5 FAILED [": "76%]",
+          "test_clear_inbox FAILED [": "80%]",
+          "test_clear_inbox_2 FAILED [": "84%]",
+          "test_clear_inbox_3 FAILED [": "88%]",
+          "test_clear_inbox_4 FAILED [": "92%]",
+          "test_clear_inbox_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.inbox",
+            "description": "Agents disagree on type of self.inbox",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.sent",
+            "description": "Agents disagree on type of self.sent",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = []",
+        "sent": "self.sent = []"
+      },
+      "split_hid_init_b": {
+        "addr": "self.addr = addr",
+        "capacity": "self.capacity = capacity",
+        "inbox": "self.inbox = {}",
+        "sent": "self.sent = {}",
+        "email_counter": "self.email_counter = 0"
+      }
+    }
+  },
+  "cost": 0.10865999999999998
+}

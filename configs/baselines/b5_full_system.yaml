@@ -1,0 +1,7 @@
+baseline: "b5_full_system"
+
+protocol:
+  max_rounds: 3
+  enable_contracts: true
+  enable_symbolic_verification: true
+  enable_neural_verification: true

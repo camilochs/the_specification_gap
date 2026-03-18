@@ -1,0 +1,224 @@
+{
+  "task_id": "ClassEval_24",
+  "class_name": "ComplexCalculator",
+  "group_a": [
+    "add",
+    "multiply"
+  ],
+  "group_b": [
+    "subtract",
+    "divide"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_subtract PASSED [": "28%]",
+      "test_subtract_2 PASSED [": "33%]",
+      "test_subtract_3 PASSED [": "38%]",
+      "test_subtract_4 PASSED [": "42%]",
+      "test_subtract_5 PASSED [": "47%]",
+      "test_multiply PASSED [": "52%]",
+      "test_multiply_2 PASSED [": "57%]",
+      "test_multiply_3 PASSED [": "61%]",
+      "test_multiply_4 PASSED [": "66%]",
+      "test_multiply_5 PASSED [": "71%]",
+      "test_divide PASSED [": "76%]",
+      "test_divide_2 PASSED [": "80%]",
+      "test_divide_3 PASSED [": "85%]",
+      "test_divide_4 PASSED [": "90%]",
+      "test_divide_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_add FAILED [": "4%]",
+      "test_add_2 FAILED [": "9%]",
+      "test_add_3 FAILED [": "14%]",
+      "test_add_4 FAILED [": "19%]",
+      "test_add_5 FAILED [": "23%]",
+      "test_subtract FAILED [": "28%]",
+      "test_subtract_2 FAILED [": "33%]",
+      "test_subtract_3 FAILED [": "38%]",
+      "test_subtract_4 FAILED [": "42%]",
+      "test_subtract_5 FAILED [": "47%]",
+      "test_multiply FAILED [": "52%]",
+      "test_multiply_2 FAILED [": "57%]",
+      "test_multiply_3 FAILED [": "61%]",
+      "test_multiply_4 FAILED [": "66%]",
+      "test_multiply_5 FAILED [": "71%]",
+      "test_divide FAILED [": "76%]",
+      "test_divide_2 FAILED [": "80%]",
+      "test_divide_3 FAILED [": "85%]",
+      "test_divide_4 FAILED [": "90%]",
+      "test_divide_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 3,
+    "types": {
+      "type_conflict": 2,
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.operations",
+        "description": "Agents disagree on type of self.operations",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.operations",
+        "description": "Agents use self.operations as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append']",
+        "b": "Operations: ['subscript_set']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.operations",
+        "description": "Cross-boundary state mutation: self.operations is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append']",
+        "b": "Operations in B: ['subscript_set']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_subtract PASSED [": "28%]",
+      "test_subtract_2 PASSED [": "33%]",
+      "test_subtract_3 PASSED [": "38%]",
+      "test_subtract_4 PASSED [": "42%]",
+      "test_subtract_5 PASSED [": "47%]",
+      "test_multiply PASSED [": "52%]",
+      "test_multiply_2 PASSED [": "57%]",
+      "test_multiply_3 PASSED [": "61%]",
+      "test_multiply_4 PASSED [": "66%]",
+      "test_multiply_5 PASSED [": "71%]",
+      "test_divide PASSED [": "76%]",
+      "test_divide_2 PASSED [": "80%]",
+      "test_divide_3 PASSED [": "85%]",
+      "test_divide_4 PASSED [": "90%]",
+      "test_divide_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_subtract PASSED [": "28%]",
+      "test_subtract_2 PASSED [": "33%]",
+      "test_subtract_3 PASSED [": "38%]",
+      "test_subtract_4 PASSED [": "42%]",
+      "test_subtract_5 PASSED [": "47%]",
+      "test_multiply PASSED [": "52%]",
+      "test_multiply_2 PASSED [": "57%]",
+      "test_multiply_3 PASSED [": "61%]",
+      "test_multiply_4 PASSED [": "66%]",
+      "test_multiply_5 PASSED [": "71%]",
+      "test_divide PASSED [": "76%]",
+      "test_divide_2 PASSED [": "80%]",
+      "test_divide_3 PASSED [": "85%]",
+      "test_divide_4 PASSED [": "90%]",
+      "test_divide_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_subtract PASSED [": "28%]",
+      "test_subtract_2 PASSED [": "33%]",
+      "test_subtract_3 PASSED [": "38%]",
+      "test_subtract_4 PASSED [": "42%]",
+      "test_subtract_5 PASSED [": "47%]",
+      "test_multiply PASSED [": "52%]",
+      "test_multiply_2 PASSED [": "57%]",
+      "test_multiply_3 PASSED [": "61%]",
+      "test_multiply_4 PASSED [": "66%]",
+      "test_multiply_5 PASSED [": "71%]",
+      "test_divide PASSED [": "76%]",
+      "test_divide_2 PASSED [": "80%]",
+      "test_divide_3 PASSED [": "85%]",
+      "test_divide_4 PASSED [": "90%]",
+      "test_divide_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_subtract PASSED [": "28%]",
+      "test_subtract_2 PASSED [": "33%]",
+      "test_subtract_3 PASSED [": "38%]",
+      "test_subtract_4 PASSED [": "42%]",
+      "test_subtract_5 PASSED [": "47%]",
+      "test_multiply PASSED [": "52%]",
+      "test_multiply_2 PASSED [": "57%]",
+      "test_multiply_3 PASSED [": "61%]",
+      "test_multiply_4 PASSED [": "66%]",
+      "test_multiply_5 PASSED [": "71%]",
+      "test_divide PASSED [": "76%]",
+      "test_divide_2 PASSED [": "80%]",
+      "test_divide_3 PASSED [": "85%]",
+      "test_divide_4 PASSED [": "90%]",
+      "test_divide_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "class ComplexCalculator:\n    \"\"\"\n    This is a class that implements addition, subtraction, multiplication, and division operations for complex numbers.\n    \"\"\"\n\n    def __init__(self):\n        pass\n\n    @staticmethod\n    def add(c1, c2):\n        \"\"\"\n        Adds two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The sum of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.add(1+2j, 3+4j)\n        (4+6j)\n\n        \"\"\"\n        return c1 + c2\n\n    @staticmethod\n    def subtract(c1, c2):\n        \"\"\"\n        Subtracts two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The difference of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.subtract(1+2j, 3+4j)\n        (-2-2j)\n\n        \"\"\"\n        return c1 - c2\n\n    @staticmethod\n    def multiply(c1, c2):\n        \"\"\"\n        Multiplies two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The product of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.multiply(1+2j, 3+4j)\n        (-5+10j)\n\n        \"\"\"\n        return c1 * c2\n\n    @staticmethod\n    def divide(c1, c2):\n        \"\"\"\n        Divides two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The quotient of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.divide(1+2j, 3+4j)\n        (0.44+0.08j)\n\n        \"\"\"\n        return c1 / c2",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.operations = []\n        self.result = 0\n    \n    def add(self, value):\n        self.result += value\n        self.operations.append({'operation': 'add', 'value': value, 'result': self.result})\n        return self.result\n    \n    def multiply(self, value):\n        self.result *= value\n        self.operations.append({'operation': 'multiply', 'value': value, 'result': self.result})\n        return self.result\n    \n    def subtract(self):\n        pass\n    \n    def divide(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.operations = {}\n    \n    def add(self):\n        pass\n    \n    def multiply(self):\n        pass\n    \n    def subtract(self, a, b):\n        result = a - b\n        operation_id = f\"sub_{len(self.operations)}\"\n        self.operations[operation_id] = {\n            'operation': 'subtract',\n            'operands': [a, b],\n            'result': result\n        }\n        return result\n    \n    def divide(self, a, b):\n        if b == 0:\n            raise ValueError(\"Division by zero\")\n        result = a / b\n        operation_id = f\"div_{len(self.operations)}\"\n        self.operations[operation_id] = {\n            'operation': 'divide',\n            'operands': [a, b],\n            'result': result\n        }\n        return result",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.operations = []\n        self.result = 0\n\n    def add(self, value):\n        self.result += value\n        self.operations.append({'operation': 'add', 'value': value, 'result': self.result})\n        return self.result\n\n    def divide(self, a, b):\n        if b == 0:\n            raise ValueError(\"Division by zero\")\n        result = a / b\n        operation_id = f\"div_{len(self.operations)}\"\n        self.operations[operation_id] = {\n            'operation': 'divide',\n            'operands': [a, b],\n            'result': result\n        }\n        return result\n\n    def multiply(self, value):\n        self.result *= value\n        self.operations.append({'operation': 'multiply', 'value': value, 'result': self.result})\n        return self.result\n\n    def subtract(self, a, b):\n        result = a - b\n        operation_id = f\"sub_{len(self.operations)}\"\n        self.operations[operation_id] = {\n            'operation': 'subtract',\n            'operands': [a, b],\n            'result': result\n        }\n        return result",
+    "blind": "class ComplexCalculator:\n    def __init__(self):\n        pass\n\n    @staticmethod\n    def add(c1, c2):\n        return c1 + c2\n\n    @staticmethod\n    def subtract(c1, c2):\n        return c1 - c2\n\n    @staticmethod\n    def multiply(c1, c2):\n        return c1 * c2\n\n    @staticmethod\n    def divide(c1, c2):\n        if c2 == 0:\n            raise ValueError(\"Division by zero\")\n        return c1 / c2",
+    "spec_only": "class ComplexCalculator:\n    \"\"\"\n    This is a class that implements addition, subtraction, multiplication, and division operations for complex numbers.\n    \"\"\"\n\n    def __init__(self):\n        pass\n\n    @staticmethod\n    def add(c1, c2):\n        \"\"\"\n        Adds two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The sum of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.add(1+2j, 3+4j)\n        (4+6j)\n\n        \"\"\"\n        return c1 + c2\n\n    @staticmethod\n    def subtract(c1, c2):\n        \"\"\"\n        Subtracts two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The difference of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.subtract(1+2j, 3+4j)\n        (-2-2j)\n\n        \"\"\"\n        return c1 - c2\n\n    @staticmethod\n    def multiply(c1, c2):\n        \"\"\"\n        Multiplies two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The product of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.multiply(1+2j, 3+4j)\n        (-5+10j)\n\n        \"\"\"\n        return c1 * c2\n\n    @staticmethod\n    def divide(c1, c2):\n        \"\"\"\n        Divides two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The quotient of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.divide(1+2j, 3+4j)\n        (0.44+0.08j)\n\n        \"\"\"\n        if c2 == 0:\n            raise ValueError(\"Division by zero\")\n        return c1 / c2",
+    "guided": "class ComplexCalculator:\n    def __init__(self):\n        self.operations = []\n\n    @staticmethod\n    def add(c1, c2):\n        return c1 + c2\n\n    @staticmethod\n    def subtract(c1, c2):\n        return c1 - c2\n\n    @staticmethod\n    def multiply(c1, c2):\n        return c1 * c2\n\n    @staticmethod\n    def divide(c1, c2):\n        if c2 == 0:\n            raise ValueError(\"Division by zero\")\n        return c1 / c2",
+    "resolved": "class ComplexCalculator:\n    \"\"\"\n    This is a class that implements addition, subtraction, multiplication, and division operations for complex numbers.\n    \"\"\"\n\n    def __init__(self):\n        self.operations = []\n        self.result = 0+0j\n\n    @staticmethod\n    def add(c1, c2):\n        \"\"\"\n        Adds two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The sum of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.add(1+2j, 3+4j)\n        (4+6j)\n\n        \"\"\"\n        return c1 + c2\n\n    @staticmethod\n    def subtract(c1, c2):\n        \"\"\"\n        Subtracts two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The difference of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.subtract(1+2j, 3+4j)\n        (-2-2j)\n\n        \"\"\"\n        return c1 - c2\n\n    @staticmethod\n    def multiply(c1, c2):\n        \"\"\"\n        Multiplies two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The product of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.multiply(1+2j, 3+4j)\n        (-5+10j)\n\n        \"\"\"\n        return c1 * c2\n\n    @staticmethod\n    def divide(c1, c2):\n        \"\"\"\n        Divides two complex numbers.\n        :param c1: The first complex number,complex.\n        :param c2: The second complex number,complex.\n        :return: The quotient of the two complex numbers,complex.\n        >>> complexCalculator = ComplexCalculator()\n        >>> complexCalculator.divide(1+2j, 3+4j)\n        (0.44+0.08j)\n\n        \"\"\"\n        if c2 == 0:\n            raise ValueError(\"Division by zero\")\n        return c1 / c2\n\n    def add_with_history(self, value):\n        self.result += value\n        operation_id = f\"add_{len(self.operations)}\"\n        self.operations.append({\n            'id': operation_id,\n            'operation': 'add',\n            'value': value,\n            'result': self.result\n        })\n        return self.result\n\n    def multiply_with_history(self, value):\n        self.result *= value\n        operation_id = f\"mul_{len(self.operations)}\"\n        self.operations.append({\n            'id': operation_id,\n            'operation': 'multiply',\n            'value': value,\n            'result': self.result\n        })\n        return self.result\n\n    def subtract_with_history(self, a, b):\n        result = a - b\n        operation_id = f\"sub_{len(self.operations)}\"\n        self.operations.append({\n            'id': operation_id,\n            'operation': 'subtract',\n            'operands': [a, b],\n            'result': result\n        })\n        return result\n\n    def divide_with_history(self, a, b):\n        if b == 0:\n            raise ValueError(\"Division by zero\")\n        result = a / b\n        operation_id = f\"div_{len(self.operations)}\"\n        self.operations.append({\n            'id': operation_id,\n            'operation': 'divide',\n            'operands': [a, b],\n            'result': result\n        })\n        return result"
+  },
+  "cost": 0.05466000000000004
+}

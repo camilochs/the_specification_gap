@@ -1,0 +1,18 @@
+llm:
+  model: "claude-sonnet-4-20250514"
+  temperature: 0.0
+  max_tokens: 4096
+
+sandbox:
+  timeout_seconds: 120
+  max_output_size: 10000
+
+protocol:
+  max_rounds: 3
+  enable_symbolic_verification: true
+  enable_neural_verification: true
+  enable_contracts: true
+
+baseline: "b5_full_system"
+results_dir: "data/results"
+log_dir: "data/logs"

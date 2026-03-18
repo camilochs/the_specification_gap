@@ -1,0 +1,27 @@
+# Stage 1: Pilot — 20 tasks x B1, B5 (~$11)
+# Goal: Validate pipeline at scale, initial B1 vs B5 comparison.
+tasks:
+  - data-sa-001
+  - data-sa-004
+  - data-sa-026
+  - data-sa-028
+  - di-text-001
+  - di-text-002
+  - dm-csv-001
+  - dm-csv-007
+  - dm-csv-010
+  - dm-csv-011
+  - ml-binary-009
+  - ml-binary-013
+  - ml-cluster-009
+  - ml-cluster-010
+  - ml-competition-001
+  - ml-competition-003
+  - ml-multi-003
+  - ml-regression-002
+  - ml-regression-004
+  - ml-regression-011
+
+baselines:
+  - b1_single_direct
+  - b5_full_system

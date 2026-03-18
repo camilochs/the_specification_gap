@@ -1,0 +1,224 @@
+{
+  "task_id": "ClassEval_11",
+  "class_name": "BitStatusUtil",
+  "group_a": [
+    "add",
+    "remove"
+  ],
+  "group_b": [
+    "has",
+    "check"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_has PASSED [": "28%]",
+      "test_has_2 PASSED [": "33%]",
+      "test_has_3 PASSED [": "38%]",
+      "test_has_4 PASSED [": "42%]",
+      "test_has_5 PASSED [": "47%]",
+      "test_remove PASSED [": "52%]",
+      "test_remove_2 PASSED [": "57%]",
+      "test_remove_3 PASSED [": "61%]",
+      "test_remove_4 PASSED [": "66%]",
+      "test_remove_5 PASSED [": "71%]",
+      "test_check PASSED [": "76%]",
+      "test_check_2 PASSED [": "80%]",
+      "test_check_3 PASSED [": "85%]",
+      "test_check_4 PASSED [": "90%]",
+      "test_check_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_add FAILED [": "4%]",
+      "test_add_2 FAILED [": "9%]",
+      "test_add_3 FAILED [": "14%]",
+      "test_add_4 FAILED [": "19%]",
+      "test_add_5 FAILED [": "23%]",
+      "test_has FAILED [": "28%]",
+      "test_has_2 FAILED [": "33%]",
+      "test_has_3 FAILED [": "38%]",
+      "test_has_4 FAILED [": "42%]",
+      "test_has_5 FAILED [": "47%]",
+      "test_remove FAILED [": "52%]",
+      "test_remove_2 FAILED [": "57%]",
+      "test_remove_3 FAILED [": "61%]",
+      "test_remove_4 FAILED [": "66%]",
+      "test_remove_5 FAILED [": "71%]",
+      "test_check FAILED [": "76%]",
+      "test_check_2 FAILED [": "80%]",
+      "test_check_3 FAILED [": "85%]",
+      "test_check_4 FAILED [": "90%]",
+      "test_check_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 3,
+    "types": {
+      "type_conflict": 2,
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.items",
+        "description": "Agents disagree on type of self.items",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.items",
+        "description": "Agents use self.items as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append', 'remove']",
+        "b": "Operations: ['get']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.items",
+        "description": "Cross-boundary state mutation: self.items is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append', 'remove']",
+        "b": "Operations in B: ['get']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.047619047619047616,
+    "passed": 1,
+    "total": 21,
+    "per_test": {
+      "test_add FAILED [": "4%]",
+      "test_add_2 FAILED [": "9%]",
+      "test_add_3 FAILED [": "14%]",
+      "test_add_4 FAILED [": "19%]",
+      "test_add_5 FAILED [": "23%]",
+      "test_has FAILED [": "28%]",
+      "test_has_2 FAILED [": "33%]",
+      "test_has_3 FAILED [": "38%]",
+      "test_has_4 FAILED [": "42%]",
+      "test_has_5 FAILED [": "47%]",
+      "test_remove FAILED [": "52%]",
+      "test_remove_2 FAILED [": "57%]",
+      "test_remove_3 FAILED [": "61%]",
+      "test_remove_4 FAILED [": "66%]",
+      "test_remove_5 FAILED [": "71%]",
+      "test_check PASSED [": "76%]",
+      "test_check_2 FAILED [": "80%]",
+      "test_check_3 FAILED [": "85%]",
+      "test_check_4 FAILED [": "90%]",
+      "test_check_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_has PASSED [": "28%]",
+      "test_has_2 PASSED [": "33%]",
+      "test_has_3 PASSED [": "38%]",
+      "test_has_4 PASSED [": "42%]",
+      "test_has_5 PASSED [": "47%]",
+      "test_remove PASSED [": "52%]",
+      "test_remove_2 PASSED [": "57%]",
+      "test_remove_3 PASSED [": "61%]",
+      "test_remove_4 PASSED [": "66%]",
+      "test_remove_5 PASSED [": "71%]",
+      "test_check PASSED [": "76%]",
+      "test_check_2 PASSED [": "80%]",
+      "test_check_3 PASSED [": "85%]",
+      "test_check_4 PASSED [": "90%]",
+      "test_check_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.7619047619047619,
+    "passed": 16,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_has PASSED [": "28%]",
+      "test_has_2 PASSED [": "33%]",
+      "test_has_3 PASSED [": "38%]",
+      "test_has_4 PASSED [": "42%]",
+      "test_has_5 PASSED [": "47%]",
+      "test_remove PASSED [": "52%]",
+      "test_remove_2 PASSED [": "57%]",
+      "test_remove_3 PASSED [": "61%]",
+      "test_remove_4 PASSED [": "66%]",
+      "test_remove_5 PASSED [": "71%]",
+      "test_check PASSED [": "76%]",
+      "test_check_2 FAILED [": "80%]",
+      "test_check_3 FAILED [": "85%]",
+      "test_check_4 FAILED [": "90%]",
+      "test_check_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_add PASSED [": "4%]",
+      "test_add_2 PASSED [": "9%]",
+      "test_add_3 PASSED [": "14%]",
+      "test_add_4 PASSED [": "19%]",
+      "test_add_5 PASSED [": "23%]",
+      "test_has PASSED [": "28%]",
+      "test_has_2 PASSED [": "33%]",
+      "test_has_3 PASSED [": "38%]",
+      "test_has_4 PASSED [": "42%]",
+      "test_has_5 PASSED [": "47%]",
+      "test_remove PASSED [": "52%]",
+      "test_remove_2 PASSED [": "57%]",
+      "test_remove_3 PASSED [": "61%]",
+      "test_remove_4 PASSED [": "66%]",
+      "test_remove_5 PASSED [": "71%]",
+      "test_check PASSED [": "76%]",
+      "test_check_2 PASSED [": "80%]",
+      "test_check_3 PASSED [": "85%]",
+      "test_check_4 PASSED [": "90%]",
+      "test_check_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "class BitStatusUtil:\n    \"\"\"\n    This is a utility class that provides methods for manipulating and checking status using bitwise operations.\n    \"\"\"\n\n    @staticmethod\n    def add(states, stat):\n        \"\"\"\n        Add a status to the current status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Status to be added,int.\n        :return: The status after adding the status,int.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.add(2,4)\n        6\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return states | stat\n\n    @staticmethod\n    def has(states, stat):\n        \"\"\"\n        Check if the current status contains the specified status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Specified status,int.\n        :return: True if the current status contains the specified status,otherwise False,bool.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.has(6,2)\n        True\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return (states & stat) == stat\n\n    @staticmethod\n    def remove(states, stat):\n        \"\"\"\n        Remove the specified status from the current status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Specified status,int.\n        :return: The status after removing the specified status,int.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.remove(6,2)\n        4\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return states & ~stat\n\n    @staticmethod\n    def check(args):\n        \"\"\"\n        Check if the parameters are legal, args must be greater than or equal to 0 and must be even,if not,raise ValueError.\n        :param args: Parameters to be checked,list.\n        :return: None.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.check([2,3,4])\n        Traceback (most recent call last):\n        ...\n        ValueError: 3 not even\n        \"\"\"\n        for arg in args:\n            if arg < 0:\n                raise ValueError(f\"{arg} not greater than or equal to 0\")\n            if arg % 2 != 0:\n                raise ValueError(f\"{arg} not even\")",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.items = []\n    \n    def add(self, item):\n        if item not in self.items:\n            self.items.append(item)\n    \n    def remove(self, item):\n        if item in self.items:\n            self.items.remove(item)\n    \n    def has(self):\n        pass\n    \n    def check(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.items = {}\n    \n    def has(self, key):\n        return key in self.items\n    \n    def check(self, key):\n        return self.items.get(key)\n    \n    def add(self):\n        pass\n    \n    def remove(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.items = []\n\n    def add(self, item):\n        if item not in self.items:\n            self.items.append(item)\n\n    def check(self, key):\n        return self.items.get(key)\n\n    def has(self, key):\n        return key in self.items\n\n    def remove(self, item):\n        if item in self.items:\n            self.items.remove(item)",
+    "blind": "class BitStatusUtil:\n\n    @staticmethod\n    def add(states, stat):\n        if stat not in states:\n            states.append(stat)\n\n    @staticmethod\n    def has(states, stat):\n        return stat in states\n\n    @staticmethod\n    def remove(states, stat):\n        if stat in states:\n            states.remove(stat)\n\n    @staticmethod\n    def check(states):\n        return states",
+    "spec_only": "class BitStatusUtil:\n    \"\"\"\n    This is a utility class that provides methods for manipulating and checking status using bitwise operations.\n    \"\"\"\n\n    @staticmethod\n    def add(states, stat):\n        \"\"\"\n        Add a status to the current status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Status to be added,int.\n        :return: The status after adding the status,int.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.add(2,4)\n        6\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return states | stat\n\n    @staticmethod\n    def has(states, stat):\n        \"\"\"\n        Check if the current status contains the specified status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Specified status,int.\n        :return: True if the current status contains the specified status,otherwise False,bool.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.has(6,2)\n        True\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return (states & stat) == stat\n\n    @staticmethod\n    def remove(states, stat):\n        \"\"\"\n        Remove the specified status from the current status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Specified status,int.\n        :return: The status after removing the specified status,int.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.remove(6,2)\n        4\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return states & ~stat\n\n    @staticmethod\n    def check(args):\n        \"\"\"\n        Check if the parameters are legal, args must be greater than or equal to 0 and must be even,if not,raise ValueError.\n        :param args: Parameters to be checked,list.\n        :return: None.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.check([2,3,4])\n        Traceback (most recent call last):\n        ...\n        ValueError: 3 not even\n        \"\"\"\n        for arg in args:\n            if arg < 0:\n                raise ValueError(f\"{arg} not greater than or equal to 0\")\n            if arg % 2 != 0:\n                raise ValueError(f\"{arg} not even\")",
+    "guided": "class BitStatusUtil:\n\n    @staticmethod\n    def add(states, stat):\n        return states | stat\n\n    @staticmethod\n    def has(states, stat):\n        return (states & stat) == stat\n\n    @staticmethod\n    def remove(states, stat):\n        return states & ~stat\n\n    @staticmethod\n    def check(args):\n        return args != 0",
+    "resolved": "class BitStatusUtil:\n    \"\"\"\n    This is a utility class that provides methods for manipulating and checking status using bitwise operations.\n    \"\"\"\n\n    @staticmethod\n    def add(states, stat):\n        \"\"\"\n        Add a status to the current status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Status to be added,int.\n        :return: The status after adding the status,int.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.add(2,4)\n        6\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return states | stat\n\n    @staticmethod\n    def has(states, stat):\n        \"\"\"\n        Check if the current status contains the specified status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Specified status,int.\n        :return: True if the current status contains the specified status,otherwise False,bool.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.has(6,2)\n        True\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return (states & stat) == stat\n\n    @staticmethod\n    def remove(states, stat):\n        \"\"\"\n        Remove the specified status from the current status,and check the parameters wheather they are legal.\n        :param states: Current status,int.\n        :param stat: Specified status,int.\n        :return: The status after removing the specified status,int.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.remove(6,2)\n        4\n\n        \"\"\"\n        BitStatusUtil.check([states, stat])\n        return states & ~stat\n\n    @staticmethod\n    def check(args):\n        \"\"\"\n        Check if the parameters are legal, args must be greater than or equal to 0 and must be even,if not,raise ValueError.\n        :param args: Parameters to be checked,list.\n        :return: None.\n        >>> bit_status_util = BitStatusUtil()\n        >>> bit_status_util.check([2,3,4])\n        Traceback (most recent call last):\n        ...\n        ValueError: 3 not even\n        \"\"\"\n        for arg in args:\n            if arg < 0:\n                raise ValueError(f\"{arg} must be greater than or equal to 0\")\n            if arg % 2 != 0:\n                raise ValueError(f\"{arg} not even\")"
+  },
+  "cost": 0.04444500000000001
+}

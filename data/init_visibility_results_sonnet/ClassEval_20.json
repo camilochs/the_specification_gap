@@ -1,0 +1,738 @@
+{
+  "task_id": "ClassEval_20",
+  "class_name": "Chat",
+  "group_a": [
+    "add_user",
+    "send_message"
+  ],
+  "group_b": [
+    "remove_user",
+    "get_messages"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 22,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message PASSED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main PASSED [": "95%]",
+          "test_main_2 PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 22,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message PASSED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main PASSED [": "95%]",
+          "test_main_2 PASSED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.8636363636363636,
+        "passed": 19,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.8636363636363636,
+        "passed": 19,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.users",
+            "description": "Bidirectional state dependency: both agents read and write self.users across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = {}",
+        "messages": "self.messages = []"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 0.8636363636363636,
+        "passed": 19,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.45454545454545453,
+        "passed": 10,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user FAILED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 FAILED [": "36%]",
+          "test_remove_user_4 FAILED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = set()",
+          "messages": "self.messages = []"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.7727272727272727,
+        "passed": 17,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 FAILED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.5909090909090909,
+        "passed": 13,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 6,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents disagree on type of self.messages",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents use self.messages as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents use self.users as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.messages",
+            "description": "Cross-boundary state mutation: self.messages is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.users",
+            "description": "Cross-boundary state mutation: self.users is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []",
+        "messages": "self.messages = []"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}  # username -> user data",
+        "messages": "self.messages = {}  # username -> list of messages for that user"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.8636363636363636,
+        "passed": 19,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.4090909090909091,
+        "passed": 9,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user FAILED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 FAILED [": "36%]",
+          "test_remove_user_4 FAILED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 FAILED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = set()",
+          "messages": "self.messages = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.8636363636363636,
+        "passed": 19,
+        "total": 22,
+        "per_test": {
+          "test_add_user PASSED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 PASSED [": "13%]",
+          "test_add_user_4 PASSED [": "18%]",
+          "test_add_user_5 PASSED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 PASSED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.4090909090909091,
+        "passed": 9,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 PASSED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user PASSED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 PASSED [": "36%]",
+          "test_remove_user_4 PASSED [": "40%]",
+          "test_remove_user_5 PASSED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 PASSED [": "54%]",
+          "test_send_message_3 PASSED [": "59%]",
+          "test_send_message_4 PASSED [": "63%]",
+          "test_send_message_5 PASSED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 FAILED [": "77%]",
+          "test_get_messages_3 FAILED [": "81%]",
+          "test_get_messages_4 FAILED [": "86%]",
+          "test_get_messages_5 FAILED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 6,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents disagree on type of self.messages",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents use self.messages as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents use self.users as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.messages",
+            "description": "Cross-boundary state mutation: self.messages is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.users",
+            "description": "Cross-boundary state mutation: self.users is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []",
+        "messages": "self.messages = []"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}  # username -> user data",
+        "messages": "self.messages = {}  # username -> list of messages"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.22727272727272727,
+        "passed": 5,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 FAILED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user FAILED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 FAILED [": "36%]",
+          "test_remove_user_4 FAILED [": "40%]",
+          "test_remove_user_5 FAILED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 FAILED [": "54%]",
+          "test_send_message_3 FAILED [": "59%]",
+          "test_send_message_4 FAILED [": "63%]",
+          "test_send_message_5 FAILED [": "68%]",
+          "test_get_messages PASSED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.18181818181818182,
+        "passed": 4,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 FAILED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user FAILED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 FAILED [": "36%]",
+          "test_remove_user_4 FAILED [": "40%]",
+          "test_remove_user_5 FAILED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 FAILED [": "54%]",
+          "test_send_message_3 FAILED [": "59%]",
+          "test_send_message_4 FAILED [": "63%]",
+          "test_send_message_5 FAILED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 PASSED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = set()",
+          "messages": "self.messages = []"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.13636363636363635,
+        "passed": 3,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 FAILED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user FAILED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 FAILED [": "36%]",
+          "test_remove_user_4 FAILED [": "40%]",
+          "test_remove_user_5 FAILED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 FAILED [": "54%]",
+          "test_send_message_3 FAILED [": "59%]",
+          "test_send_message_4 FAILED [": "63%]",
+          "test_send_message_5 FAILED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 FAILED [": "77%]",
+          "test_get_messages_3 PASSED [": "81%]",
+          "test_get_messages_4 PASSED [": "86%]",
+          "test_get_messages_5 PASSED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_add_user FAILED [": "4%]",
+          "test_add_user_2 FAILED [": "9%]",
+          "test_add_user_3 FAILED [": "13%]",
+          "test_add_user_4 FAILED [": "18%]",
+          "test_add_user_5 FAILED [": "22%]",
+          "test_remove_user FAILED [": "27%]",
+          "test_remove_user_2 FAILED [": "31%]",
+          "test_remove_user_3 FAILED [": "36%]",
+          "test_remove_user_4 FAILED [": "40%]",
+          "test_remove_user_5 FAILED [": "45%]",
+          "test_send_message FAILED [": "50%]",
+          "test_send_message_2 FAILED [": "54%]",
+          "test_send_message_3 FAILED [": "59%]",
+          "test_send_message_4 FAILED [": "63%]",
+          "test_send_message_5 FAILED [": "68%]",
+          "test_get_messages FAILED [": "72%]",
+          "test_get_messages_2 FAILED [": "77%]",
+          "test_get_messages_3 FAILED [": "81%]",
+          "test_get_messages_4 FAILED [": "86%]",
+          "test_get_messages_5 FAILED [": "90%]",
+          "test_main FAILED [": "95%]",
+          "test_main_2 FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 6,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents disagree on type of self.messages",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents use self.messages as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents use self.users as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.messages",
+            "description": "Cross-boundary state mutation: self.messages is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.users",
+            "description": "Cross-boundary state mutation: self.users is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []",
+        "messages": "self.messages = []"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}",
+        "messages": "self.messages = {}"
+      }
+    }
+  },
+  "cost": 0.07962899999999884
+}

@@ -1,0 +1,552 @@
+{
+  "task_id": "ClassEval_85",
+  "class_name": "Thermostat",
+  "n_tests": 36,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "elapsed": 39.115493059158325
+      },
+      "majority": {
+        "pass_rate": 0.9166666666666666,
+        "passed": 33,
+        "total": 36,
+        "elapsed": 254.4746778011322,
+        "divergence": {
+          "overall_score": 0.028571428571428564,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.0,
+            "auto_check_conflict": 0.0,
+            "simulate_operation": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "simulate_operation",
+              0.19999999999999996
+            ],
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_set_mode",
+              0.0
+            ],
+            [
+              "auto_check_conflict",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 1,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.9166666666666666,
+            "passed": 33,
+            "total": 36
+          },
+          {
+            "id": 3,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 4,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.9166666666666666,
+        "passed": 33,
+        "total": 36,
+        "elapsed": 254.4746778011322,
+        "divergence": {
+          "overall_score": 0.028571428571428564,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.0,
+            "auto_check_conflict": 0.0,
+            "simulate_operation": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "simulate_operation",
+              0.19999999999999996
+            ],
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_set_mode",
+              0.0
+            ],
+            [
+              "auto_check_conflict",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "elapsed": 37.88117599487305
+      },
+      "majority": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "elapsed": 372.2925000190735,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.0,
+            "auto_check_conflict": 0.0,
+            "simulate_operation": 0.0
+          },
+          "most_divergent": [
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_set_mode",
+              0.0
+            ],
+            [
+              "auto_check_conflict",
+              0.0
+            ],
+            [
+              "simulate_operation",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 1,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 2,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 3,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          },
+          {
+            "id": 4,
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "elapsed": 372.2925000190735,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.0,
+            "auto_check_conflict": 0.0,
+            "simulate_operation": 0.0
+          },
+          "most_divergent": [
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_set_mode",
+              0.0
+            ],
+            [
+              "auto_check_conflict",
+              0.0
+            ],
+            [
+              "simulate_operation",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.6944444444444444,
+        "passed": 25,
+        "total": 36,
+        "elapsed": 6.50266695022583
+      },
+      "majority": {
+        "pass_rate": 0.6944444444444444,
+        "passed": 25,
+        "total": 36,
+        "elapsed": 12.32834506034851,
+        "divergence": {
+          "overall_score": 0.028571428571428564,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.0,
+            "auto_check_conflict": 0.19999999999999996,
+            "simulate_operation": 0.0
+          },
+          "most_divergent": [
+            [
+              "auto_check_conflict",
+              0.19999999999999996
+            ],
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_set_mode",
+              0.0
+            ],
+            [
+              "simulate_operation",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.6666666666666666,
+            "passed": 24,
+            "total": 36
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.6944444444444444,
+        "passed": 25,
+        "total": 36,
+        "elapsed": 12.32834506034851,
+        "divergence": {
+          "overall_score": 0.028571428571428564,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.0,
+            "auto_check_conflict": 0.19999999999999996,
+            "simulate_operation": 0.0
+          },
+          "most_divergent": [
+            [
+              "auto_check_conflict",
+              0.19999999999999996
+            ],
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_set_mode",
+              0.0
+            ],
+            [
+              "simulate_operation",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.6944444444444444,
+        "passed": 25,
+        "total": 36,
+        "elapsed": 9.59867811203003
+      },
+      "majority": {
+        "pass_rate": 0.6944444444444444,
+        "passed": 25,
+        "total": 36,
+        "elapsed": 62.78989386558533,
+        "divergence": {
+          "overall_score": 0.028571428571428564,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.19999999999999996,
+            "auto_check_conflict": 0.0,
+            "simulate_operation": 0.0
+          },
+          "most_divergent": [
+            [
+              "auto_set_mode",
+              0.19999999999999996
+            ],
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_check_conflict",
+              0.0
+            ],
+            [
+              "simulate_operation",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.5833333333333334,
+            "passed": 21,
+            "total": 36
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.6944444444444444,
+        "passed": 25,
+        "total": 36,
+        "elapsed": 62.78989386558533,
+        "divergence": {
+          "overall_score": 0.028571428571428564,
+          "per_method": {
+            "get_target_temperature": 0.0,
+            "set_target_temperature": 0.0,
+            "get_mode": 0.0,
+            "set_mode": 0.0,
+            "auto_set_mode": 0.19999999999999996,
+            "auto_check_conflict": 0.0,
+            "simulate_operation": 0.0
+          },
+          "most_divergent": [
+            [
+              "auto_set_mode",
+              0.19999999999999996
+            ],
+            [
+              "get_target_temperature",
+              0.0
+            ],
+            [
+              "set_target_temperature",
+              0.0
+            ],
+            [
+              "get_mode",
+              0.0
+            ],
+            [
+              "set_mode",
+              0.0
+            ],
+            [
+              "auto_check_conflict",
+              0.0
+            ],
+            [
+              "simulate_operation",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.048531
+}

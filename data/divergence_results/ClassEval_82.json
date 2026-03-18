@@ -1,0 +1,552 @@
+{
+  "task_id": "ClassEval_82",
+  "class_name": "StockPortfolioTracker",
+  "n_tests": 38,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.7631578947368421,
+        "passed": 29,
+        "total": 38,
+        "elapsed": 12.019933223724365
+      },
+      "majority": {
+        "pass_rate": 0.7631578947368421,
+        "passed": 29,
+        "total": 38,
+        "elapsed": 19.08857798576355,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.0,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.0,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "buy_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "calculate_portfolio_value",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.7631578947368421,
+        "passed": 29,
+        "total": 38,
+        "elapsed": 19.08857798576355,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.0,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.0,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "buy_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "calculate_portfolio_value",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "elapsed": 10.235543727874756
+      },
+      "majority": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "elapsed": 15.939270973205566,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.0,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.0,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "buy_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "calculate_portfolio_value",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "elapsed": 15.939270973205566,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.0,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.0,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "buy_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "calculate_portfolio_value",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "elapsed": 8.494599103927612
+      },
+      "majority": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "elapsed": 14.712400197982788,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.0,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.0,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "buy_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "calculate_portfolio_value",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "elapsed": 14.712400197982788,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.0,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.0,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "buy_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "calculate_portfolio_value",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.15789473684210525,
+        "passed": 6,
+        "total": 38,
+        "elapsed": 5.674930095672607
+      },
+      "majority": {
+        "pass_rate": 0.3157894736842105,
+        "passed": 12,
+        "total": 38,
+        "elapsed": 17.583155155181885,
+        "divergence": {
+          "overall_score": 0.1142857142857143,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.4,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.4,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "buy_stock",
+              0.4
+            ],
+            [
+              "calculate_portfolio_value",
+              0.4
+            ],
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.3157894736842105,
+            "passed": 12,
+            "total": 38
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.15789473684210525,
+            "passed": 6,
+            "total": 38
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.15789473684210525,
+            "passed": 6,
+            "total": 38
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.3157894736842105,
+            "passed": 12,
+            "total": 38
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.15789473684210525,
+            "passed": 6,
+            "total": 38
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.18421052631578946,
+        "passed": 7,
+        "total": 38,
+        "elapsed": 17.583155155181885,
+        "divergence": {
+          "overall_score": 0.1142857142857143,
+          "per_method": {
+            "add_stock": 0.0,
+            "remove_stock": 0.0,
+            "buy_stock": 0.4,
+            "sell_stock": 0.0,
+            "calculate_portfolio_value": 0.4,
+            "get_portfolio_summary": 0.0,
+            "get_stock_value": 0.0
+          },
+          "most_divergent": [
+            [
+              "buy_stock",
+              0.4
+            ],
+            [
+              "calculate_portfolio_value",
+              0.4
+            ],
+            [
+              "add_stock",
+              0.0
+            ],
+            [
+              "remove_stock",
+              0.0
+            ],
+            [
+              "sell_stock",
+              0.0
+            ],
+            [
+              "get_portfolio_summary",
+              0.0
+            ],
+            [
+              "get_stock_value",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.07392599999999999
+}

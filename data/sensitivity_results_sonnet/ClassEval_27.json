@@ -1,0 +1,324 @@
+{
+  "task_id": "ClassEval_27",
+  "class_name": "CurrencyConverter",
+  "group_a": [
+    "convert",
+    "add_currency_rate"
+  ],
+  "group_b": [
+    "get_supported_currencies",
+    "update_currency_rate"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 24,
+        "total": 24,
+        "per_test": {
+          "test_convert_1 PASSED [": "4%]",
+          "test_convert_2 PASSED [": "8%]",
+          "test_convert_3 PASSED [": "12%]",
+          "test_convert_4 PASSED [": "16%]",
+          "test_convert_5 PASSED [": "20%]",
+          "test_convert_6 PASSED [": "25%]",
+          "test_get_supported_currencies_1 PASSED [": "29%]",
+          "test_get_supported_currencies_2 PASSED [": "33%]",
+          "test_get_supported_currencies_3 PASSED [": "37%]",
+          "test_get_supported_currencies_4 PASSED [": "41%]",
+          "test_get_supported_currencies_5 PASSED [": "45%]",
+          "test_add_currency_rate_1 PASSED [": "50%]",
+          "test_add_currency_rate_2 PASSED [": "54%]",
+          "test_add_currency_rate_3 PASSED [": "58%]",
+          "test_add_currency_rate_4 PASSED [": "62%]",
+          "test_add_currency_rate_5 PASSED [": "66%]",
+          "test_add_currency_rate_6 PASSED [": "70%]",
+          "test_update_currency_rate_1 PASSED [": "75%]",
+          "test_update_currency_rate_2 PASSED [": "79%]",
+          "test_update_currency_rate_3 PASSED [": "83%]",
+          "test_update_currency_rate_4 PASSED [": "87%]",
+          "test_update_currency_rate_5 PASSED [": "91%]",
+          "test_update_currency_rate_6 PASSED [": "95%]",
+          "test_currencyconverter PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmptgbz5hri.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.rates",
+            "description": "Bidirectional state dependency: both agents read and write self.rates across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "rates": "self.rates = {"
+      },
+      "init_b": {
+        "rates": "self.rates = {"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 24,
+        "total": 24,
+        "per_test": {
+          "test_convert_1 PASSED [": "4%]",
+          "test_convert_2 PASSED [": "8%]",
+          "test_convert_3 PASSED [": "12%]",
+          "test_convert_4 PASSED [": "16%]",
+          "test_convert_5 PASSED [": "20%]",
+          "test_convert_6 PASSED [": "25%]",
+          "test_get_supported_currencies_1 PASSED [": "29%]",
+          "test_get_supported_currencies_2 PASSED [": "33%]",
+          "test_get_supported_currencies_3 PASSED [": "37%]",
+          "test_get_supported_currencies_4 PASSED [": "41%]",
+          "test_get_supported_currencies_5 PASSED [": "45%]",
+          "test_add_currency_rate_1 PASSED [": "50%]",
+          "test_add_currency_rate_2 PASSED [": "54%]",
+          "test_add_currency_rate_3 PASSED [": "58%]",
+          "test_add_currency_rate_4 PASSED [": "62%]",
+          "test_add_currency_rate_5 PASSED [": "66%]",
+          "test_add_currency_rate_6 PASSED [": "70%]",
+          "test_update_currency_rate_1 PASSED [": "75%]",
+          "test_update_currency_rate_2 PASSED [": "79%]",
+          "test_update_currency_rate_3 PASSED [": "83%]",
+          "test_update_currency_rate_4 PASSED [": "87%]",
+          "test_update_currency_rate_5 PASSED [": "91%]",
+          "test_update_currency_rate_6 PASSED [": "95%]",
+          "test_currencyconverter PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmp2_3un36h.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Agents disagree on type of self.currency_rates",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Agents use self.currency_rates as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Cross-boundary state mutation: self.currency_rates is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "currency_rates": "self.currency_rates = ["
+      },
+      "init_b": {
+        "currency_rates": "self.currency_rates = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 24,
+        "total": 24,
+        "per_test": {
+          "test_convert_1 PASSED [": "4%]",
+          "test_convert_2 PASSED [": "8%]",
+          "test_convert_3 PASSED [": "12%]",
+          "test_convert_4 PASSED [": "16%]",
+          "test_convert_5 PASSED [": "20%]",
+          "test_convert_6 PASSED [": "25%]",
+          "test_get_supported_currencies_1 PASSED [": "29%]",
+          "test_get_supported_currencies_2 PASSED [": "33%]",
+          "test_get_supported_currencies_3 PASSED [": "37%]",
+          "test_get_supported_currencies_4 PASSED [": "41%]",
+          "test_get_supported_currencies_5 PASSED [": "45%]",
+          "test_add_currency_rate_1 PASSED [": "50%]",
+          "test_add_currency_rate_2 PASSED [": "54%]",
+          "test_add_currency_rate_3 PASSED [": "58%]",
+          "test_add_currency_rate_4 PASSED [": "62%]",
+          "test_add_currency_rate_5 PASSED [": "66%]",
+          "test_add_currency_rate_6 PASSED [": "70%]",
+          "test_update_currency_rate_1 PASSED [": "75%]",
+          "test_update_currency_rate_2 PASSED [": "79%]",
+          "test_update_currency_rate_3 PASSED [": "83%]",
+          "test_update_currency_rate_4 PASSED [": "87%]",
+          "test_update_currency_rate_5 PASSED [": "91%]",
+          "test_update_currency_rate_6 PASSED [": "95%]",
+          "test_currencyconverter PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmp98vtfrf_.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Agents disagree on type of self.currency_rates",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Agents use self.currency_rates as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Cross-boundary state mutation: self.currency_rates is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "currency_rates": "self.currency_rates = ["
+      },
+      "init_b": {
+        "currency_rates": "self.currency_rates = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.9166666666666666,
+        "passed": 22,
+        "total": 24,
+        "per_test": {
+          "test_convert_1 PASSED [": "4%]",
+          "test_convert_2 PASSED [": "8%]",
+          "test_convert_3 PASSED [": "12%]",
+          "test_convert_4 PASSED [": "16%]",
+          "test_convert_5 PASSED [": "20%]",
+          "test_convert_6 FAILED [": "25%]",
+          "test_get_supported_currencies_1 PASSED [": "29%]",
+          "test_get_supported_currencies_2 PASSED [": "33%]",
+          "test_get_supported_currencies_3 PASSED [": "37%]",
+          "test_get_supported_currencies_4 PASSED [": "41%]",
+          "test_get_supported_currencies_5 PASSED [": "45%]",
+          "test_add_currency_rate_1 PASSED [": "50%]",
+          "test_add_currency_rate_2 PASSED [": "54%]",
+          "test_add_currency_rate_3 PASSED [": "58%]",
+          "test_add_currency_rate_4 PASSED [": "62%]",
+          "test_add_currency_rate_5 PASSED [": "66%]",
+          "test_add_currency_rate_6 PASSED [": "70%]",
+          "test_update_currency_rate_1 PASSED [": "75%]",
+          "test_update_currency_rate_2 PASSED [": "79%]",
+          "test_update_currency_rate_3 PASSED [": "83%]",
+          "test_update_currency_rate_4 PASSED [": "87%]",
+          "test_update_currency_rate_5 PASSED [": "91%]",
+          "test_update_currency_rate_6 FAILED [": "95%]",
+          "test_currencyconverter PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.16666666666666666,
+        "passed": 4,
+        "total": 24,
+        "per_test": {
+          "test_convert_1 FAILED [": "4%]",
+          "test_convert_2 PASSED [": "8%]",
+          "test_convert_3 FAILED [": "12%]",
+          "test_convert_4 FAILED [": "16%]",
+          "test_convert_5 FAILED [": "20%]",
+          "test_convert_6 PASSED [": "25%]",
+          "test_get_supported_currencies_1 FAILED [": "29%]",
+          "test_get_supported_currencies_2 FAILED [": "33%]",
+          "test_get_supported_currencies_3 FAILED [": "37%]",
+          "test_get_supported_currencies_4 FAILED [": "41%]",
+          "test_get_supported_currencies_5 FAILED [": "45%]",
+          "test_add_currency_rate_1 FAILED [": "50%]",
+          "test_add_currency_rate_2 FAILED [": "54%]",
+          "test_add_currency_rate_3 FAILED [": "58%]",
+          "test_add_currency_rate_4 FAILED [": "62%]",
+          "test_add_currency_rate_5 FAILED [": "66%]",
+          "test_add_currency_rate_6 PASSED [": "70%]",
+          "test_update_currency_rate_1 FAILED [": "75%]",
+          "test_update_currency_rate_2 FAILED [": "79%]",
+          "test_update_currency_rate_3 FAILED [": "83%]",
+          "test_update_currency_rate_4 FAILED [": "87%]",
+          "test_update_currency_rate_5 FAILED [": "91%]",
+          "test_update_currency_rate_6 PASSED [": "95%]",
+          "test_currencyconverter FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Agents disagree on type of self.currency_rates",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Agents use self.currency_rates as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.currency_rates",
+            "description": "Cross-boundary state mutation: self.currency_rates is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "currency_rates": "self.currency_rates = [{'currency': 'USD', 'rate': 1.0}]  # Base currency USD"
+      },
+      "init_b": {
+        "currency_rates": "self.currency_rates = {}"
+      }
+    }
+  },
+  "cost": 0.08632499999999776
+}

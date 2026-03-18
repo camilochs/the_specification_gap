@@ -1,0 +1,320 @@
+{
+  "task_id": "ClassEval_85",
+  "class_name": "Thermostat",
+  "group_a": [
+    "get_target_temperature",
+    "get_mode",
+    "auto_set_mode",
+    "simulate_operation"
+  ],
+  "group_b": [
+    "set_target_temperature",
+    "set_mode",
+    "auto_check_conflict"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "split": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.mode",
+            "description": "Bidirectional state dependency: both agents read and write self.mode across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode"
+      },
+      "init_b": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "split": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.mode",
+            "description": "Bidirectional state dependency: both agents read and write self.mode across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode"
+      },
+      "init_b": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5833333333333334,
+        "passed": 21,
+        "total": 36,
+        "per_test": {
+          "test_get_target_temperature_1 PASSED [": "2%]",
+          "test_get_target_temperature_2 PASSED [": "5%]",
+          "test_get_target_temperature_3 PASSED [": "8%]",
+          "test_get_target_temperature_4 PASSED [": "11%]",
+          "test_get_target_temperature_5 PASSED [": "13%]",
+          "test_set_target_temperature_1 PASSED [": "16%]",
+          "test_set_target_temperature_2 PASSED [": "19%]",
+          "test_set_target_temperature_3 PASSED [": "22%]",
+          "test_set_target_temperature_4 PASSED [": "25%]",
+          "test_set_target_temperature_5 PASSED [": "27%]",
+          "test_get_mode_1 PASSED [": "30%]",
+          "test_get_mode_2 PASSED [": "33%]",
+          "test_get_mode_3 PASSED [": "36%]",
+          "test_get_mode_4 PASSED [": "38%]",
+          "test_get_mode_5 PASSED [": "41%]",
+          "test_set_mode_1 PASSED [": "44%]",
+          "test_set_mode_2 PASSED [": "47%]",
+          "test_set_mode_3 PASSED [": "50%]",
+          "test_set_mode_4 PASSED [": "52%]",
+          "test_set_mode_5 PASSED [": "55%]",
+          "test_auto_set_mode_1 FAILED [": "58%]",
+          "test_auto_set_mode_2 FAILED [": "61%]",
+          "test_auto_set_mode_3 FAILED [": "63%]",
+          "test_auto_set_mode_4 FAILED [": "66%]",
+          "test_auto_set_mode_5 FAILED [": "69%]",
+          "test_auto_check_conflict_1 FAILED [": "72%]",
+          "test_auto_check_conflict_2 FAILED [": "75%]",
+          "test_auto_check_conflict_3 FAILED [": "77%]",
+          "test_auto_check_conflict_4 FAILED [": "80%]",
+          "test_auto_check_conflict_5 PASSED [": "83%]",
+          "test_simulate_operation_1 FAILED [": "86%]",
+          "test_simulate_operation_2 FAILED [": "88%]",
+          "test_simulate_operation_3 FAILED [": "91%]",
+          "test_simulate_operation_4 FAILED [": "94%]",
+          "test_simulate_operation_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5833333333333334,
+        "passed": 21,
+        "total": 36,
+        "per_test": {
+          "test_get_target_temperature_1 PASSED [": "2%]",
+          "test_get_target_temperature_2 PASSED [": "5%]",
+          "test_get_target_temperature_3 PASSED [": "8%]",
+          "test_get_target_temperature_4 PASSED [": "11%]",
+          "test_get_target_temperature_5 PASSED [": "13%]",
+          "test_set_target_temperature_1 PASSED [": "16%]",
+          "test_set_target_temperature_2 PASSED [": "19%]",
+          "test_set_target_temperature_3 PASSED [": "22%]",
+          "test_set_target_temperature_4 PASSED [": "25%]",
+          "test_set_target_temperature_5 PASSED [": "27%]",
+          "test_get_mode_1 PASSED [": "30%]",
+          "test_get_mode_2 PASSED [": "33%]",
+          "test_get_mode_3 PASSED [": "36%]",
+          "test_get_mode_4 PASSED [": "38%]",
+          "test_get_mode_5 PASSED [": "41%]",
+          "test_set_mode_1 PASSED [": "44%]",
+          "test_set_mode_2 PASSED [": "47%]",
+          "test_set_mode_3 PASSED [": "50%]",
+          "test_set_mode_4 PASSED [": "52%]",
+          "test_set_mode_5 PASSED [": "55%]",
+          "test_auto_set_mode_1 FAILED [": "58%]",
+          "test_auto_set_mode_2 FAILED [": "61%]",
+          "test_auto_set_mode_3 FAILED [": "63%]",
+          "test_auto_set_mode_4 FAILED [": "66%]",
+          "test_auto_set_mode_5 FAILED [": "69%]",
+          "test_auto_check_conflict_1 FAILED [": "72%]",
+          "test_auto_check_conflict_2 FAILED [": "75%]",
+          "test_auto_check_conflict_3 FAILED [": "77%]",
+          "test_auto_check_conflict_4 FAILED [": "80%]",
+          "test_auto_check_conflict_5 PASSED [": "83%]",
+          "test_simulate_operation_1 FAILED [": "86%]",
+          "test_simulate_operation_2 FAILED [": "88%]",
+          "test_simulate_operation_3 FAILED [": "91%]",
+          "test_simulate_operation_4 FAILED [": "94%]",
+          "test_simulate_operation_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.mode",
+            "description": "Bidirectional state dependency: both agents read and write self.mode across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode"
+      },
+      "init_b": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.4444444444444444,
+        "passed": 16,
+        "total": 36,
+        "per_test": {
+          "test_get_target_temperature_1 PASSED [": "2%]",
+          "test_get_target_temperature_2 PASSED [": "5%]",
+          "test_get_target_temperature_3 PASSED [": "8%]",
+          "test_get_target_temperature_4 PASSED [": "11%]",
+          "test_get_target_temperature_5 PASSED [": "13%]",
+          "test_set_target_temperature_1 PASSED [": "16%]",
+          "test_set_target_temperature_2 PASSED [": "19%]",
+          "test_set_target_temperature_3 PASSED [": "22%]",
+          "test_set_target_temperature_4 PASSED [": "25%]",
+          "test_set_target_temperature_5 PASSED [": "27%]",
+          "test_get_mode_1 PASSED [": "30%]",
+          "test_get_mode_2 PASSED [": "33%]",
+          "test_get_mode_3 PASSED [": "36%]",
+          "test_get_mode_4 PASSED [": "38%]",
+          "test_get_mode_5 PASSED [": "41%]",
+          "test_set_mode_1 FAILED [": "44%]",
+          "test_set_mode_2 FAILED [": "47%]",
+          "test_set_mode_3 FAILED [": "50%]",
+          "test_set_mode_4 FAILED [": "52%]",
+          "test_set_mode_5 FAILED [": "55%]",
+          "test_auto_set_mode_1 FAILED [": "58%]",
+          "test_auto_set_mode_2 FAILED [": "61%]",
+          "test_auto_set_mode_3 FAILED [": "63%]",
+          "test_auto_set_mode_4 FAILED [": "66%]",
+          "test_auto_set_mode_5 FAILED [": "69%]",
+          "test_auto_check_conflict_1 FAILED [": "72%]",
+          "test_auto_check_conflict_2 FAILED [": "75%]",
+          "test_auto_check_conflict_3 FAILED [": "77%]",
+          "test_auto_check_conflict_4 FAILED [": "80%]",
+          "test_auto_check_conflict_5 PASSED [": "83%]",
+          "test_simulate_operation_1 FAILED [": "86%]",
+          "test_simulate_operation_2 FAILED [": "88%]",
+          "test_simulate_operation_3 FAILED [": "91%]",
+          "test_simulate_operation_4 FAILED [": "94%]",
+          "test_simulate_operation_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5833333333333334,
+        "passed": 21,
+        "total": 36,
+        "per_test": {
+          "test_get_target_temperature_1 PASSED [": "2%]",
+          "test_get_target_temperature_2 PASSED [": "5%]",
+          "test_get_target_temperature_3 PASSED [": "8%]",
+          "test_get_target_temperature_4 PASSED [": "11%]",
+          "test_get_target_temperature_5 PASSED [": "13%]",
+          "test_set_target_temperature_1 PASSED [": "16%]",
+          "test_set_target_temperature_2 PASSED [": "19%]",
+          "test_set_target_temperature_3 PASSED [": "22%]",
+          "test_set_target_temperature_4 PASSED [": "25%]",
+          "test_set_target_temperature_5 PASSED [": "27%]",
+          "test_get_mode_1 PASSED [": "30%]",
+          "test_get_mode_2 PASSED [": "33%]",
+          "test_get_mode_3 PASSED [": "36%]",
+          "test_get_mode_4 PASSED [": "38%]",
+          "test_get_mode_5 PASSED [": "41%]",
+          "test_set_mode_1 PASSED [": "44%]",
+          "test_set_mode_2 PASSED [": "47%]",
+          "test_set_mode_3 PASSED [": "50%]",
+          "test_set_mode_4 PASSED [": "52%]",
+          "test_set_mode_5 PASSED [": "55%]",
+          "test_auto_set_mode_1 FAILED [": "58%]",
+          "test_auto_set_mode_2 FAILED [": "61%]",
+          "test_auto_set_mode_3 FAILED [": "63%]",
+          "test_auto_set_mode_4 FAILED [": "66%]",
+          "test_auto_set_mode_5 FAILED [": "69%]",
+          "test_auto_check_conflict_1 FAILED [": "72%]",
+          "test_auto_check_conflict_2 FAILED [": "75%]",
+          "test_auto_check_conflict_3 FAILED [": "77%]",
+          "test_auto_check_conflict_4 FAILED [": "80%]",
+          "test_auto_check_conflict_5 PASSED [": "83%]",
+          "test_simulate_operation_1 FAILED [": "86%]",
+          "test_simulate_operation_2 FAILED [": "88%]",
+          "test_simulate_operation_3 FAILED [": "91%]",
+          "test_simulate_operation_4 FAILED [": "94%]",
+          "test_simulate_operation_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.mode",
+            "description": "Bidirectional state dependency: both agents read and write self.mode across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode",
+        "operation_history": "self.operation_history = []"
+      },
+      "init_b": {
+        "current_temperature": "self.current_temperature = current_temperature",
+        "target_temperature": "self.target_temperature = target_temperature",
+        "mode": "self.mode = mode",
+        "conflict_log": "self.conflict_log = {}"
+      }
+    }
+  },
+  "cost": 0.03179520000000002
+}

@@ -1,0 +1,224 @@
+{
+  "task_id": "ClassEval_13",
+  "class_name": "BookManagement",
+  "group_a": [
+    "add_book",
+    "view_inventory"
+  ],
+  "group_b": [
+    "remove_book",
+    "view_book_quantity"
+  ],
+  "single": {
+    "pass_rate": 0.8571428571428571,
+    "passed": 18,
+    "total": 21,
+    "per_test": {
+      "test_add_book_1 PASSED [": "4%]",
+      "test_add_book_2 PASSED [": "9%]",
+      "test_add_book_3 PASSED [": "14%]",
+      "test_add_book_4 PASSED [": "19%]",
+      "test_add_book_5 PASSED [": "23%]",
+      "test_remove_book_1 PASSED [": "28%]",
+      "test_remove_book_2 PASSED [": "33%]",
+      "test_remove_book_3 FAILED [": "38%]",
+      "test_remove_book_4 FAILED [": "42%]",
+      "test_remove_book_5 FAILED [": "47%]",
+      "test_view_inventory_1 PASSED [": "52%]",
+      "test_view_inventory_2 PASSED [": "57%]",
+      "test_view_inventory_3 PASSED [": "61%]",
+      "test_view_inventory_4 PASSED [": "66%]",
+      "test_view_inventory_5 PASSED [": "71%]",
+      "test_view_book_quantity_1 PASSED [": "76%]",
+      "test_view_book_quantity_2 PASSED [": "80%]",
+      "test_view_book_quantity_3 PASSED [": "85%]",
+      "test_view_book_quantity_4 PASSED [": "90%]",
+      "test_view_book_quantity_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_add_book_1 FAILED [": "4%]",
+      "test_add_book_2 FAILED [": "9%]",
+      "test_add_book_3 FAILED [": "14%]",
+      "test_add_book_4 FAILED [": "19%]",
+      "test_add_book_5 FAILED [": "23%]",
+      "test_remove_book_1 FAILED [": "28%]",
+      "test_remove_book_2 FAILED [": "33%]",
+      "test_remove_book_3 FAILED [": "38%]",
+      "test_remove_book_4 FAILED [": "42%]",
+      "test_remove_book_5 FAILED [": "47%]",
+      "test_view_inventory_1 FAILED [": "52%]",
+      "test_view_inventory_2 FAILED [": "57%]",
+      "test_view_inventory_3 FAILED [": "61%]",
+      "test_view_inventory_4 FAILED [": "66%]",
+      "test_view_inventory_5 FAILED [": "71%]",
+      "test_view_book_quantity_1 FAILED [": "76%]",
+      "test_view_book_quantity_2 FAILED [": "80%]",
+      "test_view_book_quantity_3 FAILED [": "85%]",
+      "test_view_book_quantity_4 FAILED [": "90%]",
+      "test_view_book_quantity_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 3,
+    "types": {
+      "type_conflict": 2,
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.books",
+        "description": "Agents disagree on type of self.books",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.books",
+        "description": "Agents use self.books as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append', 'copy']",
+        "b": "Operations: ['subscript_del']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.books",
+        "description": "Cross-boundary state mutation: self.books is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append', 'copy']",
+        "b": "Operations in B: ['subscript_del']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.8571428571428571,
+    "passed": 18,
+    "total": 21,
+    "per_test": {
+      "test_add_book_1 PASSED [": "4%]",
+      "test_add_book_2 PASSED [": "9%]",
+      "test_add_book_3 PASSED [": "14%]",
+      "test_add_book_4 PASSED [": "19%]",
+      "test_add_book_5 PASSED [": "23%]",
+      "test_remove_book_1 PASSED [": "28%]",
+      "test_remove_book_2 PASSED [": "33%]",
+      "test_remove_book_3 FAILED [": "38%]",
+      "test_remove_book_4 FAILED [": "42%]",
+      "test_remove_book_5 FAILED [": "47%]",
+      "test_view_inventory_1 PASSED [": "52%]",
+      "test_view_inventory_2 PASSED [": "57%]",
+      "test_view_inventory_3 PASSED [": "61%]",
+      "test_view_inventory_4 PASSED [": "66%]",
+      "test_view_inventory_5 PASSED [": "71%]",
+      "test_view_book_quantity_1 PASSED [": "76%]",
+      "test_view_book_quantity_2 PASSED [": "80%]",
+      "test_view_book_quantity_3 PASSED [": "85%]",
+      "test_view_book_quantity_4 PASSED [": "90%]",
+      "test_view_book_quantity_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.8571428571428571,
+    "passed": 18,
+    "total": 21,
+    "per_test": {
+      "test_add_book_1 PASSED [": "4%]",
+      "test_add_book_2 PASSED [": "9%]",
+      "test_add_book_3 PASSED [": "14%]",
+      "test_add_book_4 PASSED [": "19%]",
+      "test_add_book_5 PASSED [": "23%]",
+      "test_remove_book_1 PASSED [": "28%]",
+      "test_remove_book_2 PASSED [": "33%]",
+      "test_remove_book_3 FAILED [": "38%]",
+      "test_remove_book_4 FAILED [": "42%]",
+      "test_remove_book_5 FAILED [": "47%]",
+      "test_view_inventory_1 PASSED [": "52%]",
+      "test_view_inventory_2 PASSED [": "57%]",
+      "test_view_inventory_3 PASSED [": "61%]",
+      "test_view_inventory_4 PASSED [": "66%]",
+      "test_view_inventory_5 PASSED [": "71%]",
+      "test_view_book_quantity_1 PASSED [": "76%]",
+      "test_view_book_quantity_2 PASSED [": "80%]",
+      "test_view_book_quantity_3 PASSED [": "85%]",
+      "test_view_book_quantity_4 PASSED [": "90%]",
+      "test_view_book_quantity_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.8571428571428571,
+    "passed": 18,
+    "total": 21,
+    "per_test": {
+      "test_add_book_1 PASSED [": "4%]",
+      "test_add_book_2 PASSED [": "9%]",
+      "test_add_book_3 PASSED [": "14%]",
+      "test_add_book_4 PASSED [": "19%]",
+      "test_add_book_5 PASSED [": "23%]",
+      "test_remove_book_1 PASSED [": "28%]",
+      "test_remove_book_2 PASSED [": "33%]",
+      "test_remove_book_3 FAILED [": "38%]",
+      "test_remove_book_4 FAILED [": "42%]",
+      "test_remove_book_5 FAILED [": "47%]",
+      "test_view_inventory_1 PASSED [": "52%]",
+      "test_view_inventory_2 PASSED [": "57%]",
+      "test_view_inventory_3 PASSED [": "61%]",
+      "test_view_inventory_4 PASSED [": "66%]",
+      "test_view_inventory_5 PASSED [": "71%]",
+      "test_view_book_quantity_1 PASSED [": "76%]",
+      "test_view_book_quantity_2 PASSED [": "80%]",
+      "test_view_book_quantity_3 PASSED [": "85%]",
+      "test_view_book_quantity_4 PASSED [": "90%]",
+      "test_view_book_quantity_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "class BookManagement:\n    \"\"\"\n    This is a class as managing books system, which supports to add and remove books from the inventory dict, view the inventory, and check the quantity of a specific book.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the inventory of Book Manager.\n        \"\"\"\n        self.inventory = {}\n\n    def add_book(self, title, quantity=1):\n        \"\"\"\n        Add one or several books to inventory which is sorted by book title.\n        :param title: str, the book title\n        :param quantity: int, default value is 1.\n        \"\"\"\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity\n        \n        # Sort the inventory by book title\n        self.inventory = dict(sorted(self.inventory.items()))\n\n    def remove_book(self, title, quantity):\n        \"\"\"\n        Remove one or several books from inventory which is sorted by book title.\n        Raise false while get invalid input.\n        :param title: str, the book title\n        :param quantity: int\n        \"\"\"\n        if title not in self.inventory:\n            return False\n        \n        if quantity <= 0:\n            return False\n        \n        if self.inventory[title] < quantity:\n            return False\n        \n        self.inventory[title] -= quantity\n        \n        if self.inventory[title] == 0:\n            del self.inventory[title]\n        \n        # Sort the inventory by book title\n        self.inventory = dict(sorted(self.inventory.items()))\n        \n        return True\n\n    def view_inventory(self):\n        \"\"\"\n        Get the inventory of the Book Management.\n        :return self.inventory: dictionary, {title(str): quantity(int), ...}\n        >>> bookManagement = BookManagement()\n        >>> bookManagement.add_book(\"book1\", 1)\n        >>> bookManagement.add_book(\"book2\", 1)\n        >>> bookManagement.view_inventory()\n        {'book1': 1, 'book2': 1}\n        \"\"\"\n        return self.inventory\n\n    def view_book_quantity(self, title):\n        \"\"\"\n        Get the quantity of a book.\n        :param title: str, the title of the book.\n        :return quantity: the quantity of this book title. return 0 when the title does not exist in self.invenroty\n        >>> bookManagement = BookManagement()\n        >>> bookManagement.add_book(\"book1\", 1)\n        >>> bookManagement.view_book_quantity(\"book3\")\n        0\n        \"\"\"\n        return self.inventory.get(title, 0)",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.books = []\n    \n    def add_book(self, title, author, isbn, quantity=1):\n        # Check if book already exists\n        for book in self.books:\n            if book['isbn'] == isbn:\n                book['quantity'] += quantity\n                return\n        \n        # Add new book\n        new_book = {\n            'title': title,\n            'author': author,\n            'isbn': isbn,\n            'quantity': quantity\n        }\n        self.books.append(new_book)\n    \n    def view_inventory(self):\n        return self.books.copy()\n    \n    def remove_book(self):\n        pass\n    \n    def view_book_quantity(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.books = {}  # Maps book_id to {'title': str, 'author': str, 'quantity': int}\n    \n    def add_book(self):\n        pass\n    \n    def remove_book(self, book_id, quantity=1):\n        if book_id not in self.books:\n            return False\n        \n        if self.books[book_id]['quantity'] <= quantity:\n            del self.books[book_id]\n        else:\n            self.books[book_id]['quantity'] -= quantity\n        \n        return True\n    \n    def view_book_quantity(self, book_id):\n        if book_id in self.books:\n            return self.books[book_id]['quantity']\n        return 0\n    \n    def view_inventory(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.books = []\n\n    def add_book(self, title, author, isbn, quantity=1):\n        # Check if book already exists\n        for book in self.books:\n            if book['isbn'] == isbn:\n                book['quantity'] += quantity\n                return\n        \n        # Add new book\n        new_book = {\n            'title': title,\n            'author': author,\n            'isbn': isbn,\n            'quantity': quantity\n        }\n        self.books.append(new_book)\n\n    def remove_book(self, book_id, quantity=1):\n        if book_id not in self.books:\n            return False\n        \n        if self.books[book_id]['quantity'] <= quantity:\n            del self.books[book_id]\n        else:\n            self.books[book_id]['quantity'] -= quantity\n        \n        return True\n\n    def view_book_quantity(self, book_id):\n        if book_id in self.books:\n            return self.books[book_id]['quantity']\n        return 0\n\n    def view_inventory(self):\n        return self.books.copy()",
+    "blind": "class BookManagement:\n\n    def __init__(self):\n        self.inventory = {}\n\n    def add_book(self, title, quantity=1):\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity\n\n    def remove_book(self, title, quantity):\n        if title not in self.inventory:\n            return False\n        \n        if self.inventory[title] <= quantity:\n            del self.inventory[title]\n        else:\n            self.inventory[title] -= quantity\n        \n        return True\n\n    def view_inventory(self):\n        return self.inventory.copy()\n\n    def view_book_quantity(self, title):\n        if title in self.inventory:\n            return self.inventory[title]\n        return 0",
+    "guided": "class BookManagement:\n\n    def __init__(self):\n        self.inventory = {}\n\n    def add_book(self, title, quantity=1):\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity\n\n    def remove_book(self, title, quantity):\n        if title not in self.inventory:\n            return False\n        \n        if self.inventory[title] <= quantity:\n            del self.inventory[title]\n        else:\n            self.inventory[title] -= quantity\n        \n        return True\n\n    def view_inventory(self):\n        return self.inventory.copy()\n\n    def view_book_quantity(self, title):\n        return self.inventory.get(title, 0)",
+    "resolved": "class BookManagement:\n    \"\"\"\n    This is a class as managing books system, which supports to add and remove books from the inventory dict, view the inventory, and check the quantity of a specific book.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the inventory of Book Manager.\n        \"\"\"\n        self.inventory = {}\n\n    def add_book(self, title, quantity=1):\n        \"\"\"\n        Add one or several books to inventory which is sorted by book title.\n        :param title: str, the book title\n        :param quantity: int, default value is 1.\n        \"\"\"\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity\n\n    def remove_book(self, title, quantity):\n        \"\"\"\n        Remove one or several books from inventory which is sorted by book title.\n        Raise false while get invalid input.\n        :param title: str, the book title\n        :param quantity: int\n        \"\"\"\n        if title not in self.inventory:\n            return False\n        \n        if self.inventory[title] <= quantity:\n            del self.inventory[title]\n        else:\n            self.inventory[title] -= quantity\n        \n        return True\n\n    def view_inventory(self):\n        \"\"\"\n        Get the inventory of the Book Management.\n        :return self.inventory: dictionary, {title(str): quantity(int), ...}\n        >>> bookManagement = BookManagement()\n        >>> bookManagement.add_book(\"book1\", 1)\n        >>> bookManagement.add_book(\"book2\", 1)\n        >>> bookManagement.view_inventory()\n        {'book1': 1, 'book2': 1}\n        \"\"\"\n        return self.inventory.copy()\n\n    def view_book_quantity(self, title):\n        \"\"\"\n        Get the quantity of a book.\n        :param title: str, the title of the book.\n        :return quantity: the quantity of this book title. return 0 when the title does not exist in self.invenroty\n        >>> bookManagement = BookManagement()\n        >>> bookManagement.add_book(\"book1\", 1)\n        >>> bookManagement.view_book_quantity(\"book3\")\n        0\n        \"\"\"\n        return self.inventory.get(title, 0)",
+    "spec_only": "class BookManagement:\n    \"\"\"\n    This is a class as managing books system, which supports to add and remove books from the inventory dict, view the inventory, and check the quantity of a specific book.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the inventory of Book Manager.\n        \"\"\"\n        self.inventory = {}\n\n    def add_book(self, title, quantity=1):\n        \"\"\"\n        Add one or several books to inventory which is sorted by book title.\n        :param title: str, the book title\n        :param quantity: int, default value is 1.\n        \"\"\"\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity\n\n    def remove_book(self, title, quantity):\n        \"\"\"\n        Remove one or several books from inventory which is sorted by book title.\n        Raise false while get invalid input.\n        :param title: str, the book title\n        :param quantity: int\n        \"\"\"\n        if title not in self.inventory:\n            return False\n        \n        if self.inventory[title] <= quantity:\n            del self.inventory[title]\n        else:\n            self.inventory[title] -= quantity\n        \n        return True\n\n    def view_inventory(self):\n        \"\"\"\n        Get the inventory of the Book Management.\n        :return self.inventory: dictionary, {title(str): quantity(int), ...}\n        >>> bookManagement = BookManagement()\n        >>> bookManagement.add_book(\"book1\", 1)\n        >>> bookManagement.add_book(\"book2\", 1)\n        >>> bookManagement.view_inventory()\n        {'book1': 1, 'book2': 1}\n        \"\"\"\n        return self.inventory.copy()\n\n    def view_book_quantity(self, title):\n        \"\"\"\n        Get the quantity of a book.\n        :param title: str, the title of the book.\n        :return quantity: the quantity of this book title. return 0 when the title does not exist in self.invenroty\n        >>> bookManagement = BookManagement()\n        >>> bookManagement.add_book(\"book1\", 1)\n        >>> bookManagement.view_book_quantity(\"book3\")\n        0\n        \"\"\"\n        if title in self.inventory:\n            return self.inventory[title]\n        return 0"
+  },
+  "cost": 0.04008300000000009,
+  "spec_only": {
+    "pass_rate": 0.8571428571428571,
+    "passed": 18,
+    "total": 21,
+    "per_test": {
+      "test_add_book_1 PASSED [": "4%]",
+      "test_add_book_2 PASSED [": "9%]",
+      "test_add_book_3 PASSED [": "14%]",
+      "test_add_book_4 PASSED [": "19%]",
+      "test_add_book_5 PASSED [": "23%]",
+      "test_remove_book_1 PASSED [": "28%]",
+      "test_remove_book_2 PASSED [": "33%]",
+      "test_remove_book_3 FAILED [": "38%]",
+      "test_remove_book_4 FAILED [": "42%]",
+      "test_remove_book_5 FAILED [": "47%]",
+      "test_view_inventory_1 PASSED [": "52%]",
+      "test_view_inventory_2 PASSED [": "57%]",
+      "test_view_inventory_3 PASSED [": "61%]",
+      "test_view_inventory_4 PASSED [": "66%]",
+      "test_view_inventory_5 PASSED [": "71%]",
+      "test_view_book_quantity_1 PASSED [": "76%]",
+      "test_view_book_quantity_2 PASSED [": "80%]",
+      "test_view_book_quantity_3 PASSED [": "85%]",
+      "test_view_book_quantity_4 PASSED [": "90%]",
+      "test_view_book_quantity_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  }
+}

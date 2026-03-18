@@ -1,0 +1,592 @@
+{
+  "task_id": "ClassEval_61",
+  "class_name": "MusicPlayer",
+  "n_tests": 42,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.7380952380952381,
+        "passed": 31,
+        "total": 42,
+        "elapsed": 11.728201866149902
+      },
+      "majority": {
+        "pass_rate": 0.7380952380952381,
+        "passed": 31,
+        "total": 42,
+        "elapsed": 18.274431943893433,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ],
+            [
+              "shuffle",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.7380952380952381,
+        "passed": 31,
+        "total": 42,
+        "elapsed": 18.274431943893433,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ],
+            [
+              "shuffle",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 30,
+        "total": 42,
+        "elapsed": 11.598918199539185
+      },
+      "majority": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 30,
+        "total": 42,
+        "elapsed": 18.062724113464355,
+        "divergence": {
+          "overall_score": 0.024999999999999994,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "shuffle",
+              0.19999999999999996
+            ],
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.6904761904761905,
+            "passed": 29,
+            "total": 42
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.7142857142857143,
+            "passed": 30,
+            "total": 42
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.6904761904761905,
+            "passed": 29,
+            "total": 42
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.6904761904761905,
+            "passed": 29,
+            "total": 42
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.6904761904761905,
+            "passed": 29,
+            "total": 42
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 30,
+        "total": 42,
+        "elapsed": 18.062724113464355,
+        "divergence": {
+          "overall_score": 0.024999999999999994,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "shuffle",
+              0.19999999999999996
+            ],
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.7380952380952381,
+        "passed": 31,
+        "total": 42,
+        "elapsed": 9.014729022979736
+      },
+      "majority": {
+        "pass_rate": 0.7619047619047619,
+        "passed": 32,
+        "total": 42,
+        "elapsed": 16.52089285850525,
+        "divergence": {
+          "overall_score": 0.024999999999999994,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "shuffle",
+              0.19999999999999996
+            ],
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.7142857142857143,
+            "passed": 30,
+            "total": 42
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.7142857142857143,
+            "passed": 30,
+            "total": 42
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.7619047619047619,
+            "passed": 32,
+            "total": 42
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.7619047619047619,
+        "passed": 32,
+        "total": 42,
+        "elapsed": 16.52089285850525,
+        "divergence": {
+          "overall_score": 0.024999999999999994,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "shuffle",
+              0.19999999999999996
+            ],
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.35714285714285715,
+        "passed": 15,
+        "total": 42,
+        "elapsed": 5.266292095184326
+      },
+      "majority": {
+        "pass_rate": 0.35714285714285715,
+        "passed": 15,
+        "total": 42,
+        "elapsed": 13.502126932144165,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ],
+            [
+              "shuffle",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.35714285714285715,
+        "passed": 15,
+        "total": 42,
+        "elapsed": 13.502126932144165,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "add_song": 0.0,
+            "remove_song": 0.0,
+            "play": 0.0,
+            "stop": 0.0,
+            "switch_song": 0.0,
+            "previous_song": 0.0,
+            "set_volume": 0.0,
+            "shuffle": 0.0
+          },
+          "most_divergent": [
+            [
+              "add_song",
+              0.0
+            ],
+            [
+              "remove_song",
+              0.0
+            ],
+            [
+              "play",
+              0.0
+            ],
+            [
+              "stop",
+              0.0
+            ],
+            [
+              "switch_song",
+              0.0
+            ],
+            [
+              "previous_song",
+              0.0
+            ],
+            [
+              "set_volume",
+              0.0
+            ],
+            [
+              "shuffle",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.06251999999999999
+}

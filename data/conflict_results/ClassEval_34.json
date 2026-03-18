@@ -1,0 +1,208 @@
+{
+  "task_id": "ClassEval_34",
+  "class_name": "DocFileHandler",
+  "group_a": [
+    "read_text",
+    "add_heading",
+    "_get_alignment_value"
+  ],
+  "group_b": [
+    "write_text",
+    "add_table"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_read_text_1 PASSED [": "4%]",
+      "test_read_text_2 PASSED [": "9%]",
+      "test_read_text_3 PASSED [": "14%]",
+      "test_read_text_4 PASSED [": "19%]",
+      "test_read_text_5 PASSED [": "23%]",
+      "test_write_text_1 PASSED [": "28%]",
+      "test_write_text_2 PASSED [": "33%]",
+      "test_write_text_3 PASSED [": "38%]",
+      "test_write_text_4 PASSED [": "42%]",
+      "test_write_text_5 PASSED [": "47%]",
+      "test_add_heading_1 PASSED [": "52%]",
+      "test_add_heading_2 PASSED [": "57%]",
+      "test_add_heading_3 PASSED [": "61%]",
+      "test_add_heading_4 PASSED [": "66%]",
+      "test_add_heading_5 PASSED [": "71%]",
+      "test_add_table_1 PASSED [": "76%]",
+      "test_add_table_2 PASSED [": "80%]",
+      "test_add_table_3 PASSED [": "85%]",
+      "test_add_table_4 PASSED [": "90%]",
+      "test_add_table_5 PASSED [": "95%]",
+      "test_DocFileHandler PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_read_text_1 FAILED [": "4%]",
+      "test_read_text_2 FAILED [": "9%]",
+      "test_read_text_3 FAILED [": "14%]",
+      "test_read_text_4 FAILED [": "19%]",
+      "test_read_text_5 FAILED [": "23%]",
+      "test_write_text_1 FAILED [": "28%]",
+      "test_write_text_2 FAILED [": "33%]",
+      "test_write_text_3 FAILED [": "38%]",
+      "test_write_text_4 FAILED [": "42%]",
+      "test_write_text_5 FAILED [": "47%]",
+      "test_add_heading_1 FAILED [": "52%]",
+      "test_add_heading_2 FAILED [": "57%]",
+      "test_add_heading_3 FAILED [": "61%]",
+      "test_add_heading_4 FAILED [": "66%]",
+      "test_add_heading_5 FAILED [": "71%]",
+      "test_add_table_1 FAILED [": "76%]",
+      "test_add_table_2 FAILED [": "80%]",
+      "test_add_table_3 FAILED [": "85%]",
+      "test_add_table_4 FAILED [": "90%]",
+      "test_add_table_5 FAILED [": "95%]",
+      "test_DocFileHandler FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 1,
+    "types": {
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "state_conflict",
+        "location": "field: self.content",
+        "description": "Bidirectional state dependency: both agents read and write self.content across boundary",
+        "severity": "high",
+        "a": "Written by: ['add_heading'], read by: ['add_heading']",
+        "b": "Written by: ['add_table', 'write_text'], read by: ['add_table', 'write_text']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_read_text_1 PASSED [": "4%]",
+      "test_read_text_2 PASSED [": "9%]",
+      "test_read_text_3 PASSED [": "14%]",
+      "test_read_text_4 PASSED [": "19%]",
+      "test_read_text_5 PASSED [": "23%]",
+      "test_write_text_1 PASSED [": "28%]",
+      "test_write_text_2 PASSED [": "33%]",
+      "test_write_text_3 PASSED [": "38%]",
+      "test_write_text_4 PASSED [": "42%]",
+      "test_write_text_5 PASSED [": "47%]",
+      "test_add_heading_1 PASSED [": "52%]",
+      "test_add_heading_2 PASSED [": "57%]",
+      "test_add_heading_3 PASSED [": "61%]",
+      "test_add_heading_4 PASSED [": "66%]",
+      "test_add_heading_5 PASSED [": "71%]",
+      "test_add_table_1 PASSED [": "76%]",
+      "test_add_table_2 PASSED [": "80%]",
+      "test_add_table_3 PASSED [": "85%]",
+      "test_add_table_4 PASSED [": "90%]",
+      "test_add_table_5 PASSED [": "95%]",
+      "test_DocFileHandler PASSED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_read_text_1 PASSED [": "4%]",
+      "test_read_text_2 PASSED [": "9%]",
+      "test_read_text_3 PASSED [": "14%]",
+      "test_read_text_4 PASSED [": "19%]",
+      "test_read_text_5 PASSED [": "23%]",
+      "test_write_text_1 PASSED [": "28%]",
+      "test_write_text_2 PASSED [": "33%]",
+      "test_write_text_3 PASSED [": "38%]",
+      "test_write_text_4 PASSED [": "42%]",
+      "test_write_text_5 PASSED [": "47%]",
+      "test_add_heading_1 PASSED [": "52%]",
+      "test_add_heading_2 PASSED [": "57%]",
+      "test_add_heading_3 PASSED [": "61%]",
+      "test_add_heading_4 PASSED [": "66%]",
+      "test_add_heading_5 PASSED [": "71%]",
+      "test_add_table_1 PASSED [": "76%]",
+      "test_add_table_2 PASSED [": "80%]",
+      "test_add_table_3 PASSED [": "85%]",
+      "test_add_table_4 PASSED [": "90%]",
+      "test_add_table_5 PASSED [": "95%]",
+      "test_DocFileHandler PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_read_text_1 PASSED [": "4%]",
+      "test_read_text_2 PASSED [": "9%]",
+      "test_read_text_3 PASSED [": "14%]",
+      "test_read_text_4 PASSED [": "19%]",
+      "test_read_text_5 PASSED [": "23%]",
+      "test_write_text_1 PASSED [": "28%]",
+      "test_write_text_2 PASSED [": "33%]",
+      "test_write_text_3 PASSED [": "38%]",
+      "test_write_text_4 PASSED [": "42%]",
+      "test_write_text_5 PASSED [": "47%]",
+      "test_add_heading_1 PASSED [": "52%]",
+      "test_add_heading_2 PASSED [": "57%]",
+      "test_add_heading_3 PASSED [": "61%]",
+      "test_add_heading_4 PASSED [": "66%]",
+      "test_add_heading_5 PASSED [": "71%]",
+      "test_add_table_1 PASSED [": "76%]",
+      "test_add_table_2 PASSED [": "80%]",
+      "test_add_table_3 PASSED [": "85%]",
+      "test_add_table_4 PASSED [": "90%]",
+      "test_add_table_5 PASSED [": "95%]",
+      "test_DocFileHandler PASSED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.23809523809523808,
+    "passed": 5,
+    "total": 21,
+    "per_test": {
+      "test_read_text_1 PASSED [": "4%]",
+      "test_read_text_2 PASSED [": "9%]",
+      "test_read_text_3 PASSED [": "14%]",
+      "test_read_text_4 PASSED [": "19%]",
+      "test_read_text_5 PASSED [": "23%]",
+      "test_write_text_1 FAILED [": "28%]",
+      "test_write_text_2 FAILED [": "33%]",
+      "test_write_text_3 FAILED [": "38%]",
+      "test_write_text_4 FAILED [": "42%]",
+      "test_write_text_5 FAILED [": "47%]",
+      "test_add_heading_1 FAILED [": "52%]",
+      "test_add_heading_2 FAILED [": "57%]",
+      "test_add_heading_3 FAILED [": "61%]",
+      "test_add_heading_4 FAILED [": "66%]",
+      "test_add_heading_5 FAILED [": "71%]",
+      "test_add_table_1 FAILED [": "76%]",
+      "test_add_table_2 FAILED [": "80%]",
+      "test_add_table_3 FAILED [": "85%]",
+      "test_add_table_4 FAILED [": "90%]",
+      "test_add_table_5 FAILED [": "95%]",
+      "test_DocFileHandler FAILED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "from docx import Document\nfrom docx.shared import Pt\nfrom docx.enum.text import WD_PARAGRAPH_ALIGNMENT\n\n\nclass DocFileHandler:\n    \"\"\"\n    This is a class that handles Word documents and provides functionalities for reading, writing, and modifying the content of Word documents.\n    \"\"\"\n\n    def __init__(self, file_path):\n        \"\"\"\n        Initializes the DocFileHandler object with the specified file path.\n        :param file_path: str, the path to the Word document file.\n        \"\"\"\n        self.file_path = file_path\n\n    def read_text(self):\n        \"\"\"\n        Reads the content of a Word document and returns it as a string.\n        :return: str, the content of the Word document.\n        \"\"\"\n        try:\n            doc = Document(self.file_path)\n            text = []\n            for paragraph in doc.paragraphs:\n                text.append(paragraph.text)\n            return '\\n'.join(text)\n        except:\n            return \"\"\n\n    def write_text(self, content, font_size=12, alignment='left'):\n        \"\"\"\n        Writes the specified content to a Word document.\n        :param content: str, the text content to write.\n        :param font_size: int, optional, the font size of the text (default is 12).\n        :param alignment: str, optional, the alignment of the text ('left', 'center', or 'right'; default is 'left').\n        :return: bool, True if the write operation is successful, False otherwise.\n        \"\"\"\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph(content)\n            paragraph.alignment = self._get_alignment_value(alignment)\n            \n            for run in paragraph.runs:\n                run.font.size = Pt(font_size)\n            \n            doc.save(self.file_path)\n            return True\n        except:\n            return False\n\n    def add_heading(self, heading, level=1):\n        \"\"\"\n        Adds a heading to the Word document.\n        :param heading: str, the text of the heading.\n        :param level: int, optional, the level of the heading (1, 2, 3, etc.; default is 1).\n        :return: bool, True if the heading is successfully added, False otherwise.\n        \"\"\"\n        try:\n            try:\n                doc = Document(self.file_path)\n            except:\n                doc = Document()\n            \n            doc.add_heading(heading, level)\n            doc.save(self.file_path)\n            return True\n        except:\n            return False\n\n    def add_table(self, data):\n        \"\"\"\n        Adds a table to the Word document with the specified data.\n        :param data: list of lists, the data to populate the table.\n        :return: bool, True if the table is successfully added, False otherwise.\n        \"\"\"\n        try:\n            if not data or not isinstance(data, list) or len(data) == 0:\n                return False\n            \n            try:\n                doc = Document(self.file_path)\n            except:\n                doc = Document()\n            \n            rows = len(data)\n            cols = len(data[0]) if data[0] else 0\n            \n            if cols == 0:\n                return False\n            \n            table = doc.add_table(rows=rows, cols=cols)\n            \n            for i, row_data in enumerate(data):\n                row_cells = table.rows[i].cells\n                for j, cell_data in enumerate(row_data):\n                    if j < len(row_cells):\n                        row_cells[j].text = str(cell_data)\n            \n            doc.save(self.file_path)\n            return True\n        except:\n            return False\n\n    def _get_alignment_value(self, alignment):\n        \"\"\"\n        Returns the alignment value corresponding to the given alignment string.\n        :param alignment: str, the alignment string ('left', 'center', or 'right').\n        :return: int, the alignment value.\n        \"\"\"\n        alignment_map = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT\n        }\n        return alignment_map.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.content = []\n        self.current_position = 0\n    \n    def read_text(self, file_path):\n        try:\n            with open(file_path, 'r', encoding='utf-8') as file:\n                return file.read()\n        except FileNotFoundError:\n            return \"\"\n        except Exception:\n            return \"\"\n    \n    def add_heading(self, text, level=1):\n        heading_entry = {\n            'type': 'heading',\n            'text': text,\n            'level': level,\n            'position': len(self.content)\n        }\n        self.content.append(heading_entry)\n    \n    def _get_alignment_value(self, alignment):\n        alignment_map = {\n            'left': 0,\n            'center': 1,\n            'centre': 1,\n            'right': 2,\n            'justify': 3\n        }\n        return alignment_map.get(alignment.lower(), 0)\n    \n    def write_text(self):\n        pass\n    \n    def add_table(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.content = []\n        self.tables = {}\n        self.headings = {}\n        self.text_blocks = {}\n    \n    def write_text(self, text, style=None, alignment=None):\n        text_id = len(self.text_blocks)\n        text_block = {\n            'content': text,\n            'style': style,\n            'alignment': alignment,\n            'type': 'text'\n        }\n        self.text_blocks[text_id] = text_block\n        self.content.append(('text', text_id))\n        return text_id\n    \n    def add_table(self, rows, headers=None, style=None):\n        table_id = len(self.tables)\n        table_data = {\n            'rows': rows,\n            'headers': headers,\n            'style': style,\n            'type': 'table'\n        }\n        self.tables[table_id] = table_data\n        self.content.append(('table', table_id))\n        return table_id\n    \n    def read_text(self):\n        pass\n    \n    def add_heading(self):\n        pass\n    \n    def _get_alignment_value(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.content = []\n        self.current_position = 0\n        self.headings = {}\n        self.tables = {}\n        self.text_blocks = {}\n\n    def _get_alignment_value(self, alignment):\n        alignment_map = {\n            'left': 0,\n            'center': 1,\n            'centre': 1,\n            'right': 2,\n            'justify': 3\n        }\n        return alignment_map.get(alignment.lower(), 0)\n\n    def add_heading(self, text, level=1):\n        heading_entry = {\n            'type': 'heading',\n            'text': text,\n            'level': level,\n            'position': len(self.content)\n        }\n        self.content.append(heading_entry)\n\n    def add_table(self, rows, headers=None, style=None):\n        table_id = len(self.tables)\n        table_data = {\n            'rows': rows,\n            'headers': headers,\n            'style': style,\n            'type': 'table'\n        }\n        self.tables[table_id] = table_data\n        self.content.append(('table', table_id))\n        return table_id\n\n    def read_text(self, file_path):\n        try:\n            with open(file_path, 'r', encoding='utf-8') as file:\n                return file.read()\n        except FileNotFoundError:\n            return \"\"\n        except Exception:\n            return \"\"\n\n    def write_text(self, text, style=None, alignment=None):\n        text_id = len(self.text_blocks)\n        text_block = {\n            'content': text,\n            'style': style,\n            'alignment': alignment,\n            'type': 'text'\n        }\n        self.text_blocks[text_id] = text_block\n        self.content.append(('text', text_id))\n        return text_id",
+    "blind": "from docx import Document\nfrom docx.shared import Pt\nfrom docx.enum.text import WD_PARAGRAPH_ALIGNMENT\n\n\nclass DocFileHandler:\n\n    def __init__(self, file_path):\n        self.file_path = file_path\n\n    def read_text(self):\n        try:\n            doc = Document(self.file_path)\n            text = []\n            for paragraph in doc.paragraphs:\n                text.append(paragraph.text)\n            return '\\n'.join(text)\n        except FileNotFoundError:\n            return \"\"\n        except Exception:\n            return \"\"\n\n    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph(content)\n            \n            # Set font size\n            for run in paragraph.runs:\n                run.font.size = Pt(font_size)\n            \n            # Set alignment\n            paragraph.alignment = self._get_alignment_value(alignment)\n            \n            doc.save(self.file_path)\n        except Exception:\n            pass\n\n    def add_heading(self, heading, level=1):\n        try:\n            doc = Document(self.file_path)\n        except:\n            doc = Document()\n        \n        doc.add_heading(heading, level)\n        doc.save(self.file_path)\n\n    def add_table(self, data):\n        try:\n            doc = Document(self.file_path)\n        except:\n            doc = Document()\n        \n        if not data:\n            return\n        \n        rows = len(data)\n        cols = len(data[0]) if rows > 0 else 0\n        \n        if rows > 0 and cols > 0:\n            table = doc.add_table(rows=rows, cols=cols)\n            \n            for i, row_data in enumerate(data):\n                row_cells = table.rows[i].cells\n                for j, cell_data in enumerate(row_data):\n                    if j < len(row_cells):\n                        row_cells[j].text = str(cell_data)\n        \n        doc.save(self.file_path)\n\n    def _get_alignment_value(self, alignment):\n        alignment_map = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'centre': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT,\n            'justify': WD_PARAGRAPH_ALIGNMENT.JUSTIFY\n        }\n        return alignment_map.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "spec_only": "from docx import Document\nfrom docx.shared import Pt\nfrom docx.enum.text import WD_PARAGRAPH_ALIGNMENT\n\n\nclass DocFileHandler:\n    \"\"\"\n    This is a class that handles Word documents and provides functionalities for reading, writing, and modifying the content of Word documents.\n    \"\"\"\n\n    def __init__(self, file_path):\n        \"\"\"\n        Initializes the DocFileHandler object with the specified file path.\n        :param file_path: str, the path to the Word document file.\n        \"\"\"\n        self.file_path = file_path\n\n    def read_text(self):\n        \"\"\"\n        Reads the content of a Word document and returns it as a string.\n        :return: str, the content of the Word document.\n        \"\"\"\n        try:\n            doc = Document(self.file_path)\n            text = []\n            for paragraph in doc.paragraphs:\n                text.append(paragraph.text)\n            return '\\n'.join(text)\n        except FileNotFoundError:\n            return \"\"\n        except Exception:\n            return \"\"\n\n    def write_text(self, content, font_size=12, alignment='left'):\n        \"\"\"\n        Writes the specified content to a Word document.\n        :param content: str, the text content to write.\n        :param font_size: int, optional, the font size of the text (default is 12).\n        :param alignment: str, optional, the alignment of the text ('left', 'center', or 'right'; default is 'left').\n        :return: bool, True if the write operation is successful, False otherwise.\n        \"\"\"\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph(content)\n            \n            # Set font size\n            for run in paragraph.runs:\n                run.font.size = Pt(font_size)\n            \n            # Set alignment\n            alignment_value = self._get_alignment_value(alignment)\n            if alignment_value == 0:\n                paragraph.alignment = WD_PARAGRAPH_ALIGNMENT.LEFT\n            elif alignment_value == 1:\n                paragraph.alignment = WD_PARAGRAPH_ALIGNMENT.CENTER\n            elif alignment_value == 2:\n                paragraph.alignment = WD_PARAGRAPH_ALIGNMENT.RIGHT\n            elif alignment_value == 3:\n                paragraph.alignment = WD_PARAGRAPH_ALIGNMENT.JUSTIFY\n            \n            doc.save(self.file_path)\n            return True\n        except Exception:\n            return False\n\n    def add_heading(self, heading, level=1):\n        \"\"\"\n        Adds a heading to the Word document.\n        :param heading: str, the text of the heading.\n        :param level: int, optional, the level of the heading (1, 2, 3, etc.; default is 1).\n        :return: bool, True if the heading is successfully added, False otherwise.\n        \"\"\"\n        try:\n            try:\n                doc = Document(self.file_path)\n            except:\n                doc = Document()\n            \n            doc.add_heading(heading, level)\n            doc.save(self.file_path)\n            return True\n        except Exception:\n            return False\n\n    def add_table(self, data):\n        \"\"\"\n        Adds a table to the Word document with the specified data.\n        :param data: list of lists, the data to populate the table.\n        :return: bool, True if the table is successfully added, False otherwise.\n        \"\"\"\n        try:\n            if not data or not isinstance(data, list):\n                return False\n            \n            try:\n                doc = Document(self.file_path)\n            except:\n                doc = Document()\n            \n            rows = len(data)\n            cols = len(data[0]) if data else 0\n            \n            table = doc.add_table(rows=rows, cols=cols)\n            \n            for i, row_data in enumerate(data):\n                row_cells = table.rows[i].cells\n                for j, cell_data in enumerate(row_data):\n                    if j < len(row_cells):\n                        row_cells[j].text = str(cell_data)\n            \n            doc.save(self.file_path)\n            return True\n        except Exception:\n            return False\n\n    def _get_alignment_value(self, alignment):\n        \"\"\"\n        Returns the alignment value corresponding to the given alignment string.\n        :param alignment: str, the alignment string ('left', 'center', or 'right').\n        :return: int, the alignment value.\n        \"\"\"\n        alignment_map = {\n            'left': 0,\n            'center': 1,\n            'centre': 1,\n            'right': 2,\n            'justify': 3\n        }\n        return alignment_map.get(alignment.lower(), 0)",
+    "guided": "from docx import Document\nfrom docx.shared import Pt\nfrom docx.enum.text import WD_PARAGRAPH_ALIGNMENT\n\n\nclass DocFileHandler:\n\n    def __init__(self, file_path):\n        self.file_path = file_path\n        self.content = []\n        self.tables = {}\n        self.headings = {}\n        self.text_blocks = {}\n\n    def read_text(self):\n        try:\n            doc = Document(self.file_path)\n            text = []\n            for paragraph in doc.paragraphs:\n                text.append(paragraph.text)\n            return '\\n'.join(text)\n        except FileNotFoundError:\n            return \"\"\n        except Exception:\n            return \"\"\n\n    def write_text(self, content, font_size=12, alignment='left'):\n        doc = Document()\n        paragraph = doc.add_paragraph(content)\n        \n        # Set font size\n        for run in paragraph.runs:\n            run.font.size = Pt(font_size)\n        \n        # Set alignment\n        paragraph.alignment = self._get_alignment_value(alignment)\n        \n        # Save document\n        doc.save(self.file_path)\n        \n        # Track in content structure\n        text_id = len(self.text_blocks)\n        text_block = {\n            'content': content,\n            'font_size': font_size,\n            'alignment': alignment,\n            'type': 'text'\n        }\n        self.text_blocks[text_id] = text_block\n        self.content.append(('text', text_id))\n        return text_id\n\n    def add_heading(self, heading, level=1):\n        try:\n            doc = Document(self.file_path)\n        except:\n            doc = Document()\n        \n        doc.add_heading(heading, level)\n        doc.save(self.file_path)\n        \n        # Track in content structure\n        heading_id = len(self.headings)\n        heading_entry = {\n            'type': 'heading',\n            'text': heading,\n            'level': level,\n            'position': len(self.content)\n        }\n        self.headings[heading_id] = heading_entry\n        self.content.append(('heading', heading_id))\n        return heading_id\n\n    def add_table(self, data):\n        try:\n            doc = Document(self.file_path)\n        except:\n            doc = Document()\n        \n        if not data:\n            return None\n            \n        # Create table\n        table = doc.add_table(rows=len(data), cols=len(data[0]))\n        \n        # Populate table\n        for i, row_data in enumerate(data):\n            row_cells = table.rows[i].cells\n            for j, cell_data in enumerate(row_data):\n                row_cells[j].text = str(cell_data)\n        \n        doc.save(self.file_path)\n        \n        # Track in content structure\n        table_id = len(self.tables)\n        table_entry = {\n            'rows': data,\n            'type': 'table'\n        }\n        self.tables[table_id] = table_entry\n        self.content.append(('table', table_id))\n        return table_id\n\n    def _get_alignment_value(self, alignment):\n        alignment_map = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'centre': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT,\n            'justify': WD_PARAGRAPH_ALIGNMENT.JUSTIFY\n        }\n        return alignment_map.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "resolved": "from docx import Document\nfrom docx.shared import Pt\nfrom docx.enum.text import WD_PARAGRAPH_ALIGNMENT\n\n\nclass DocFileHandler:\n    \"\"\"\n    This is a class that handles Word documents and provides functionalities for reading, writing, and modifying the content of Word documents.\n    \"\"\"\n\n    def __init__(self, file_path):\n        \"\"\"\n        Initializes the DocFileHandler object with the specified file path.\n        :param file_path: str, the path to the Word document file.\n        \"\"\"\n        self.file_path = file_path\n        self.content = []\n        self.current_position = 0\n        self.tables = {}\n        self.headings = {}\n        self.text_blocks = {}\n\n    def read_text(self):\n        \"\"\"\n        Reads the content of a Word document and returns it as a string.\n        :return: str, the content of the Word document.\n        \"\"\"\n        try:\n            doc = Document(self.file_path)\n            text_content = []\n            for paragraph in doc.paragraphs:\n                text_content.append(paragraph.text)\n            return '\\n'.join(text_content)\n        except FileNotFoundError:\n            return \"\"\n        except Exception:\n            return \"\"\n\n    def write_text(self, content, font_size=12, alignment='left'):\n        \"\"\"\n        Writes the specified content to a Word document.\n        :param content: str, the text content to write.\n        :param font_size: int, optional, the font size of the text (default is 12).\n        :param alignment: str, optional, the alignment of the text ('left', 'center', or 'right'; default is 'left').\n        :return: bool, True if the write operation is successful, False otherwise.\n        \"\"\"\n        try:\n            text_id = len(self.text_blocks)\n            text_block = {\n                'content': content,\n                'font_size': font_size,\n                'alignment': alignment,\n                'type': 'text',\n                'position': len(self.content)\n            }\n            self.text_blocks[text_id] = text_block\n            self.content.append(('text', text_id))\n            return True\n        except Exception:\n            return False\n\n    def add_heading(self, heading, level=1):\n        \"\"\"\n        Adds a heading to the Word document.\n        :param heading: str, the text of the heading.\n        :param level: int, optional, the level of the heading (1, 2, 3, etc.; default is 1).\n        :return: bool, True if the heading is successfully added, False otherwise.\n        \"\"\"\n        try:\n            heading_id = len(self.headings)\n            heading_entry = {\n                'type': 'heading',\n                'text': heading,\n                'level': level,\n                'position': len(self.content)\n            }\n            self.headings[heading_id] = heading_entry\n            self.content.append(('heading', heading_id))\n            return True\n        except Exception:\n            return False\n\n    def add_table(self, data):\n        \"\"\"\n        Adds a table to the Word document with the specified data.\n        :param data: list of lists, the data to populate the table.\n        :return: bool, True if the table is successfully added, False otherwise.\n        \"\"\"\n        try:\n            table_id = len(self.tables)\n            headers = data[0] if data and len(data) > 0 else None\n            rows = data[1:] if data and len(data) > 1 else []\n            table_data = {\n                'rows': rows,\n                'headers': headers,\n                'data': data,\n                'type': 'table',\n                'position': len(self.content)\n            }\n            self.tables[table_id] = table_data\n            self.content.append(('table', table_id))\n            return True\n        except Exception:\n            return False\n\n    def _get_alignment_value(self, alignment):\n        \"\"\"\n        Returns the alignment value corresponding to the given alignment string.\n        :param alignment: str, the alignment string ('left', 'center', or 'right').\n        :return: int, the alignment value.\n        \"\"\"\n        alignment_map = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'centre': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT,\n            'justify': WD_PARAGRAPH_ALIGNMENT.JUSTIFY\n        }\n        return alignment_map.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)"
+  },
+  "cost": 0.09947700000000004
+}

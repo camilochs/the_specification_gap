@@ -1,0 +1,512 @@
+{
+  "task_id": "ClassEval_82",
+  "class_name": "StockPortfolioTracker",
+  "group_a": [
+    "add_stock",
+    "buy_stock",
+    "calculate_portfolio_value",
+    "get_stock_value"
+  ],
+  "group_b": [
+    "remove_stock",
+    "sell_stock",
+    "get_portfolio_summary"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.7631578947368421,
+        "passed": 29,
+        "total": 38,
+        "per_test": {
+          "test_add_stock PASSED [": "2%]",
+          "test_add_stock_2 FAILED [": "5%]",
+          "test_add_stock_3 PASSED [": "7%]",
+          "test_add_stock_4 FAILED [": "10%]",
+          "test_add_stock_5 FAILED [": "13%]",
+          "test_remove_stock PASSED [": "15%]",
+          "test_remove_stock_2 PASSED [": "18%]",
+          "test_remove_stock_3 PASSED [": "21%]",
+          "test_remove_stock_4 PASSED [": "23%]",
+          "test_remove_stock_5 PASSED [": "26%]",
+          "test_buy_stock PASSED [": "28%]",
+          "test_buy_stock_2 PASSED [": "31%]",
+          "test_buy_stock_3 FAILED [": "34%]",
+          "test_buy_stock_4 FAILED [": "36%]",
+          "test_buy_stock_5 FAILED [": "39%]",
+          "test_sell_stock FAILED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 PASSED [": "47%]",
+          "test_sell_stock_4 PASSED [": "50%]",
+          "test_sell_stock_5 PASSED [": "52%]",
+          "test_calculate_portfolio_value PASSED [": "55%]",
+          "test_calculate_portfolio_value_2 PASSED [": "57%]",
+          "test_calculate_portfolio_value_3 PASSED [": "60%]",
+          "test_calculate_portfolio_value_4 PASSED [": "63%]",
+          "test_calculate_portfolio_value_5 PASSED [": "65%]",
+          "test_get_portfolio_summary PASSED [": "68%]",
+          "test_get_portfolio_summary_2 PASSED [": "71%]",
+          "test_get_portfolio_summary_3 PASSED [": "73%]",
+          "test_get_portfolio_summary_4 PASSED [": "76%]",
+          "test_get_portfolio_summary_5 PASSED [": "78%]",
+          "test_get_stock_value PASSED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 PASSED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 PASSED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.7894736842105263,
+        "passed": 30,
+        "total": 38,
+        "per_test": {
+          "test_add_stock PASSED [": "2%]",
+          "test_add_stock_2 FAILED [": "5%]",
+          "test_add_stock_3 PASSED [": "7%]",
+          "test_add_stock_4 FAILED [": "10%]",
+          "test_add_stock_5 FAILED [": "13%]",
+          "test_remove_stock PASSED [": "15%]",
+          "test_remove_stock_2 PASSED [": "18%]",
+          "test_remove_stock_3 FAILED [": "21%]",
+          "test_remove_stock_4 PASSED [": "23%]",
+          "test_remove_stock_5 PASSED [": "26%]",
+          "test_buy_stock PASSED [": "28%]",
+          "test_buy_stock_2 PASSED [": "31%]",
+          "test_buy_stock_3 FAILED [": "34%]",
+          "test_buy_stock_4 FAILED [": "36%]",
+          "test_buy_stock_5 FAILED [": "39%]",
+          "test_sell_stock PASSED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 PASSED [": "47%]",
+          "test_sell_stock_4 PASSED [": "50%]",
+          "test_sell_stock_5 PASSED [": "52%]",
+          "test_calculate_portfolio_value PASSED [": "55%]",
+          "test_calculate_portfolio_value_2 PASSED [": "57%]",
+          "test_calculate_portfolio_value_3 PASSED [": "60%]",
+          "test_calculate_portfolio_value_4 PASSED [": "63%]",
+          "test_calculate_portfolio_value_5 PASSED [": "65%]",
+          "test_get_portfolio_summary PASSED [": "68%]",
+          "test_get_portfolio_summary_2 PASSED [": "71%]",
+          "test_get_portfolio_summary_3 PASSED [": "73%]",
+          "test_get_portfolio_summary_4 PASSED [": "76%]",
+          "test_get_portfolio_summary_5 PASSED [": "78%]",
+          "test_get_stock_value PASSED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 PASSED [": "92%]",
+          "test_main PASSED [": "94%]",
+          "test_main_2 PASSED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.cash_balance",
+            "description": "Bidirectional state dependency: both agents read and write self.cash_balance across boundary",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.portfolio",
+            "description": "Bidirectional state dependency: both agents read and write self.portfolio across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "portfolio": "self.portfolio = []"
+      },
+      "init_b": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "portfolio": "self.portfolio = []"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "per_test": {
+          "test_add_stock PASSED [": "2%]",
+          "test_add_stock_2 PASSED [": "5%]",
+          "test_add_stock_3 PASSED [": "7%]",
+          "test_add_stock_4 PASSED [": "10%]",
+          "test_add_stock_5 PASSED [": "13%]",
+          "test_remove_stock FAILED [": "15%]",
+          "test_remove_stock_2 FAILED [": "18%]",
+          "test_remove_stock_3 FAILED [": "21%]",
+          "test_remove_stock_4 FAILED [": "23%]",
+          "test_remove_stock_5 FAILED [": "26%]",
+          "test_buy_stock PASSED [": "28%]",
+          "test_buy_stock_2 PASSED [": "31%]",
+          "test_buy_stock_3 PASSED [": "34%]",
+          "test_buy_stock_4 PASSED [": "36%]",
+          "test_buy_stock_5 PASSED [": "39%]",
+          "test_sell_stock PASSED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 PASSED [": "47%]",
+          "test_sell_stock_4 PASSED [": "50%]",
+          "test_sell_stock_5 PASSED [": "52%]",
+          "test_calculate_portfolio_value FAILED [": "55%]",
+          "test_calculate_portfolio_value_2 FAILED [": "57%]",
+          "test_calculate_portfolio_value_3 FAILED [": "60%]",
+          "test_calculate_portfolio_value_4 FAILED [": "63%]",
+          "test_calculate_portfolio_value_5 FAILED [": "65%]",
+          "test_get_portfolio_summary FAILED [": "68%]",
+          "test_get_portfolio_summary_2 FAILED [": "71%]",
+          "test_get_portfolio_summary_3 FAILED [": "73%]",
+          "test_get_portfolio_summary_4 FAILED [": "76%]",
+          "test_get_portfolio_summary_5 FAILED [": "78%]",
+          "test_get_stock_value PASSED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 PASSED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 FAILED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.23684210526315788,
+        "passed": 9,
+        "total": 38,
+        "per_test": {
+          "test_add_stock FAILED [": "2%]",
+          "test_add_stock_2 FAILED [": "5%]",
+          "test_add_stock_3 FAILED [": "7%]",
+          "test_add_stock_4 FAILED [": "10%]",
+          "test_add_stock_5 FAILED [": "13%]",
+          "test_remove_stock FAILED [": "15%]",
+          "test_remove_stock_2 FAILED [": "18%]",
+          "test_remove_stock_3 FAILED [": "21%]",
+          "test_remove_stock_4 FAILED [": "23%]",
+          "test_remove_stock_5 FAILED [": "26%]",
+          "test_buy_stock FAILED [": "28%]",
+          "test_buy_stock_2 FAILED [": "31%]",
+          "test_buy_stock_3 FAILED [": "34%]",
+          "test_buy_stock_4 FAILED [": "36%]",
+          "test_buy_stock_5 FAILED [": "39%]",
+          "test_sell_stock FAILED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 FAILED [": "47%]",
+          "test_sell_stock_4 FAILED [": "50%]",
+          "test_sell_stock_5 FAILED [": "52%]",
+          "test_calculate_portfolio_value FAILED [": "55%]",
+          "test_calculate_portfolio_value_2 FAILED [": "57%]",
+          "test_calculate_portfolio_value_3 PASSED [": "60%]",
+          "test_calculate_portfolio_value_4 PASSED [": "63%]",
+          "test_calculate_portfolio_value_5 PASSED [": "65%]",
+          "test_get_portfolio_summary FAILED [": "68%]",
+          "test_get_portfolio_summary_2 FAILED [": "71%]",
+          "test_get_portfolio_summary_3 FAILED [": "73%]",
+          "test_get_portfolio_summary_4 FAILED [": "76%]",
+          "test_get_portfolio_summary_5 FAILED [": "78%]",
+          "test_get_stock_value PASSED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 PASSED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 FAILED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.stocks",
+            "description": "Agents disagree on type of self.stocks",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.stocks",
+            "description": "Agents use self.stocks as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.stocks",
+            "description": "Cross-boundary state mutation: self.stocks is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "stocks": "self.stocks = []"
+      },
+      "init_b": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "stocks": "self.stocks = {}  # Dictionary to store stocks: {stock_name: {\"price\": price, \"quantity\": quantity}}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5263157894736842,
+        "passed": 20,
+        "total": 38,
+        "per_test": {
+          "test_add_stock PASSED [": "2%]",
+          "test_add_stock_2 PASSED [": "5%]",
+          "test_add_stock_3 PASSED [": "7%]",
+          "test_add_stock_4 PASSED [": "10%]",
+          "test_add_stock_5 PASSED [": "13%]",
+          "test_remove_stock FAILED [": "15%]",
+          "test_remove_stock_2 FAILED [": "18%]",
+          "test_remove_stock_3 FAILED [": "21%]",
+          "test_remove_stock_4 FAILED [": "23%]",
+          "test_remove_stock_5 FAILED [": "26%]",
+          "test_buy_stock PASSED [": "28%]",
+          "test_buy_stock_2 PASSED [": "31%]",
+          "test_buy_stock_3 PASSED [": "34%]",
+          "test_buy_stock_4 PASSED [": "36%]",
+          "test_buy_stock_5 PASSED [": "39%]",
+          "test_sell_stock PASSED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 PASSED [": "47%]",
+          "test_sell_stock_4 PASSED [": "50%]",
+          "test_sell_stock_5 PASSED [": "52%]",
+          "test_calculate_portfolio_value FAILED [": "55%]",
+          "test_calculate_portfolio_value_2 FAILED [": "57%]",
+          "test_calculate_portfolio_value_3 FAILED [": "60%]",
+          "test_calculate_portfolio_value_4 FAILED [": "63%]",
+          "test_calculate_portfolio_value_5 FAILED [": "65%]",
+          "test_get_portfolio_summary FAILED [": "68%]",
+          "test_get_portfolio_summary_2 FAILED [": "71%]",
+          "test_get_portfolio_summary_3 FAILED [": "73%]",
+          "test_get_portfolio_summary_4 FAILED [": "76%]",
+          "test_get_portfolio_summary_5 FAILED [": "78%]",
+          "test_get_stock_value PASSED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 PASSED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 FAILED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.23684210526315788,
+        "passed": 9,
+        "total": 38,
+        "per_test": {
+          "test_add_stock FAILED [": "2%]",
+          "test_add_stock_2 FAILED [": "5%]",
+          "test_add_stock_3 FAILED [": "7%]",
+          "test_add_stock_4 FAILED [": "10%]",
+          "test_add_stock_5 FAILED [": "13%]",
+          "test_remove_stock FAILED [": "15%]",
+          "test_remove_stock_2 FAILED [": "18%]",
+          "test_remove_stock_3 FAILED [": "21%]",
+          "test_remove_stock_4 FAILED [": "23%]",
+          "test_remove_stock_5 FAILED [": "26%]",
+          "test_buy_stock FAILED [": "28%]",
+          "test_buy_stock_2 FAILED [": "31%]",
+          "test_buy_stock_3 FAILED [": "34%]",
+          "test_buy_stock_4 FAILED [": "36%]",
+          "test_buy_stock_5 FAILED [": "39%]",
+          "test_sell_stock FAILED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 FAILED [": "47%]",
+          "test_sell_stock_4 FAILED [": "50%]",
+          "test_sell_stock_5 FAILED [": "52%]",
+          "test_calculate_portfolio_value FAILED [": "55%]",
+          "test_calculate_portfolio_value_2 FAILED [": "57%]",
+          "test_calculate_portfolio_value_3 PASSED [": "60%]",
+          "test_calculate_portfolio_value_4 PASSED [": "63%]",
+          "test_calculate_portfolio_value_5 PASSED [": "65%]",
+          "test_get_portfolio_summary FAILED [": "68%]",
+          "test_get_portfolio_summary_2 FAILED [": "71%]",
+          "test_get_portfolio_summary_3 FAILED [": "73%]",
+          "test_get_portfolio_summary_4 FAILED [": "76%]",
+          "test_get_portfolio_summary_5 FAILED [": "78%]",
+          "test_get_stock_value PASSED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 PASSED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 FAILED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.cash_balance",
+            "description": "Bidirectional state dependency: both agents read and write self.cash_balance across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "stocks": "self.stocks = []"
+      },
+      "init_b": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "portfolio": "self.portfolio = {}  # Dictionary to store stocks: {stock_name: stock_data}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.3157894736842105,
+        "passed": 12,
+        "total": 38,
+        "per_test": {
+          "test_add_stock PASSED [": "2%]",
+          "test_add_stock_2 FAILED [": "5%]",
+          "test_add_stock_3 PASSED [": "7%]",
+          "test_add_stock_4 FAILED [": "10%]",
+          "test_add_stock_5 FAILED [": "13%]",
+          "test_remove_stock PASSED [": "15%]",
+          "test_remove_stock_2 PASSED [": "18%]",
+          "test_remove_stock_3 PASSED [": "21%]",
+          "test_remove_stock_4 PASSED [": "23%]",
+          "test_remove_stock_5 PASSED [": "26%]",
+          "test_buy_stock FAILED [": "28%]",
+          "test_buy_stock_2 FAILED [": "31%]",
+          "test_buy_stock_3 FAILED [": "34%]",
+          "test_buy_stock_4 FAILED [": "36%]",
+          "test_buy_stock_5 FAILED [": "39%]",
+          "test_sell_stock FAILED [": "42%]",
+          "test_sell_stock_2 PASSED [": "44%]",
+          "test_sell_stock_3 PASSED [": "47%]",
+          "test_sell_stock_4 FAILED [": "50%]",
+          "test_sell_stock_5 FAILED [": "52%]",
+          "test_calculate_portfolio_value FAILED [": "55%]",
+          "test_calculate_portfolio_value_2 FAILED [": "57%]",
+          "test_calculate_portfolio_value_3 FAILED [": "60%]",
+          "test_calculate_portfolio_value_4 FAILED [": "63%]",
+          "test_calculate_portfolio_value_5 FAILED [": "65%]",
+          "test_get_portfolio_summary FAILED [": "68%]",
+          "test_get_portfolio_summary_2 FAILED [": "71%]",
+          "test_get_portfolio_summary_3 FAILED [": "73%]",
+          "test_get_portfolio_summary_4 FAILED [": "76%]",
+          "test_get_portfolio_summary_5 FAILED [": "78%]",
+          "test_get_stock_value FAILED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 FAILED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 FAILED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.15789473684210525,
+        "passed": 6,
+        "total": 38,
+        "per_test": {
+          "test_add_stock FAILED [": "2%]",
+          "test_add_stock_2 FAILED [": "5%]",
+          "test_add_stock_3 FAILED [": "7%]",
+          "test_add_stock_4 FAILED [": "10%]",
+          "test_add_stock_5 FAILED [": "13%]",
+          "test_remove_stock FAILED [": "15%]",
+          "test_remove_stock_2 FAILED [": "18%]",
+          "test_remove_stock_3 FAILED [": "21%]",
+          "test_remove_stock_4 FAILED [": "23%]",
+          "test_remove_stock_5 FAILED [": "26%]",
+          "test_buy_stock FAILED [": "28%]",
+          "test_buy_stock_2 FAILED [": "31%]",
+          "test_buy_stock_3 FAILED [": "34%]",
+          "test_buy_stock_4 FAILED [": "36%]",
+          "test_buy_stock_5 FAILED [": "39%]",
+          "test_sell_stock FAILED [": "42%]",
+          "test_sell_stock_2 FAILED [": "44%]",
+          "test_sell_stock_3 FAILED [": "47%]",
+          "test_sell_stock_4 FAILED [": "50%]",
+          "test_sell_stock_5 FAILED [": "52%]",
+          "test_calculate_portfolio_value FAILED [": "55%]",
+          "test_calculate_portfolio_value_2 FAILED [": "57%]",
+          "test_calculate_portfolio_value_3 PASSED [": "60%]",
+          "test_calculate_portfolio_value_4 PASSED [": "63%]",
+          "test_calculate_portfolio_value_5 PASSED [": "65%]",
+          "test_get_portfolio_summary FAILED [": "68%]",
+          "test_get_portfolio_summary_2 FAILED [": "71%]",
+          "test_get_portfolio_summary_3 FAILED [": "73%]",
+          "test_get_portfolio_summary_4 FAILED [": "76%]",
+          "test_get_portfolio_summary_5 FAILED [": "78%]",
+          "test_get_stock_value FAILED [": "81%]",
+          "test_get_stock_value_2 PASSED [": "84%]",
+          "test_get_stock_value_3 PASSED [": "86%]",
+          "test_get_stock_value_4 PASSED [": "89%]",
+          "test_get_stock_value_5 FAILED [": "92%]",
+          "test_main FAILED [": "94%]",
+          "test_main_2 FAILED [": "97%]",
+          "test_main_3 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.stocks",
+            "description": "Agents disagree on type of self.stocks",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.stocks",
+            "description": "Agents use self.stocks as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.cash_balance",
+            "description": "Bidirectional state dependency: both agents read and write self.cash_balance across boundary",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.stocks",
+            "description": "Cross-boundary state mutation: self.stocks is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "stocks": "self.stocks = []"
+      },
+      "init_b": {
+        "cash_balance": "self.cash_balance = cash_balance",
+        "stocks": "self.stocks = {}  # Dictionary mapping stock symbols to stock data records"
+      }
+    }
+  },
+  "cost": 0.037225600000000025
+}

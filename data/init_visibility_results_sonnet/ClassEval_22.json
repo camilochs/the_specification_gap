@@ -1,0 +1,617 @@
+{
+  "task_id": "ClassEval_22",
+  "class_name": "ClassRegistrationSystem",
+  "group_a": [
+    "register_student",
+    "get_students_by_major",
+    "get_most_popular_class_in_major"
+  ],
+  "group_b": [
+    "register_class",
+    "get_all_major"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_register_student PASSED [": "6%]",
+          "test_register_student2 PASSED [": "12%]",
+          "test_register_student3 PASSED [": "18%]",
+          "test_register_class PASSED [": "25%]",
+          "test_register_class2 PASSED [": "31%]",
+          "test_register_class3 PASSED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 PASSED [": "75%]",
+          "test_get_all_major3 PASSED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_register_student PASSED [": "6%]",
+          "test_register_student2 PASSED [": "12%]",
+          "test_register_student3 PASSED [": "18%]",
+          "test_register_class PASSED [": "25%]",
+          "test_register_class2 PASSED [": "31%]",
+          "test_register_class3 PASSED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 PASSED [": "75%]",
+          "test_get_all_major3 PASSED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test PASSED": "[100%]"
+        },
+        "init_fields": {
+          "students": "self.students = []",
+          "students_registration_classes": "self.students_registration_classes = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []"
+      },
+      "split_vis_init_b": {
+        "students": "self.students = {}",
+        "classes": "self.classes = {}",
+        "majors": "self.majors = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.classes",
+            "description": "Agents disagree on type of self.classes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.students",
+            "description": "Cross-boundary state dependency on self.students with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []"
+      },
+      "split_hid_init_b": {
+        "classes": "self.classes = {}  # class_id -> class_info",
+        "students": "self.students = {}  # student_id -> student_info",
+        "majors": "self.majors = {}   # major_name -> major_info"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_register_student PASSED [": "6%]",
+          "test_register_student2 PASSED [": "12%]",
+          "test_register_student3 PASSED [": "18%]",
+          "test_register_class PASSED [": "25%]",
+          "test_register_class2 PASSED [": "31%]",
+          "test_register_class3 PASSED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 PASSED [": "75%]",
+          "test_get_all_major3 PASSED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.1875,
+        "passed": 3,
+        "total": 16,
+        "per_test": {
+          "test_register_student PASSED [": "6%]",
+          "test_register_student2 PASSED [": "12%]",
+          "test_register_student3 PASSED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "init_fields": {
+          "students": "self.students = {}  # {student_name: {'major': str, 'classes': set}}",
+          "majors": "self.majors = set()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []"
+      },
+      "split_vis_init_b": {
+        "students": "self.students = {}",
+        "classes": "self.classes = {}",
+        "majors": "self.majors = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.classes",
+            "description": "Agents disagree on type of self.classes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.students",
+            "description": "Cross-boundary state dependency on self.students with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []"
+      },
+      "split_hid_init_b": {
+        "classes": "self.classes = {}  # class_id -> class_info",
+        "students": "self.students = {}  # student_id -> student_info",
+        "enrollments": "self.enrollments = {}  # student_id -> set of class_ids",
+        "class_enrollments": "self.class_enrollments = {}  # class_id -> set of student_ids"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.75,
+        "passed": 12,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class PASSED [": "25%]",
+          "test_register_class2 PASSED [": "31%]",
+          "test_register_class3 PASSED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 PASSED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.0625,
+        "passed": 1,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test PASSED": "[100%]"
+        },
+        "init_fields": {
+          "students": "self.students = {}  # {student_name: {'major': str, 'classes': set}}",
+          "majors": "self.majors = set()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.8125,
+        "passed": 13,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class PASSED [": "25%]",
+          "test_register_class2 PASSED [": "31%]",
+          "test_register_class3 PASSED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 PASSED [": "75%]",
+          "test_get_all_major3 PASSED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "students": "self.students = []",
+        "students_registration_classes": "self.students_registration_classes = {}"
+      },
+      "split_vis_init_b": {
+        "students": "self.students = []",
+        "students_registration_classes": "self.students_registration_classes = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.25,
+        "passed": 4,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.classes",
+            "description": "Agents disagree on type of self.classes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []",
+        "registrations": "self.registrations = []"
+      },
+      "split_hid_init_b": {
+        "students": "self.students = {}  # student_name -> {'major': str, 'classes': set}",
+        "majors": "self.majors = {}    # major -> set of student_names",
+        "classes": "self.classes = {}   # class_name -> set of student_names"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.4375,
+        "passed": 7,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.4375,
+        "passed": 7,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major PASSED [": "43%]",
+          "test_get_students_by_major2 PASSED [": "50%]",
+          "test_get_students_by_major3 PASSED [": "56%]",
+          "test_get_students_by_major4 PASSED [": "62%]",
+          "test_get_all_major PASSED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major PASSED [": "87%]",
+          "test_get_most_popular_class_in_major2 PASSED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "init_fields": {
+          "students": "self.students = []",
+          "students_registration_classes": "self.students_registration_classes = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []"
+      },
+      "split_vis_init_b": {
+        "students": "self.students = {}",
+        "classes": "self.classes = {}",
+        "majors": "self.majors = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_register_student FAILED [": "6%]",
+          "test_register_student2 FAILED [": "12%]",
+          "test_register_student3 FAILED [": "18%]",
+          "test_register_class FAILED [": "25%]",
+          "test_register_class2 FAILED [": "31%]",
+          "test_register_class3 FAILED [": "37%]",
+          "test_get_students_by_major FAILED [": "43%]",
+          "test_get_students_by_major2 FAILED [": "50%]",
+          "test_get_students_by_major3 FAILED [": "56%]",
+          "test_get_students_by_major4 FAILED [": "62%]",
+          "test_get_all_major FAILED [": "68%]",
+          "test_get_all_major2 FAILED [": "75%]",
+          "test_get_all_major3 FAILED [": "81%]",
+          "test_get_most_popular_class_in_major FAILED [": "87%]",
+          "test_get_most_popular_class_in_major2 FAILED [": "93%]",
+          "test FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.classes",
+            "description": "Agents disagree on type of self.classes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.students",
+            "description": "Agents disagree on type of self.students",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.students",
+            "description": "Cross-boundary state dependency on self.students with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "students": "self.students = []",
+        "classes": "self.classes = []"
+      },
+      "split_hid_init_b": {
+        "classes": "self.classes = {}  # class_id -> class_info",
+        "students": "self.students = {}  # student_id -> student_info",
+        "majors": "self.majors = {}  # major_name -> major_info"
+      }
+    }
+  },
+  "cost": 0.08397300000000119
+}

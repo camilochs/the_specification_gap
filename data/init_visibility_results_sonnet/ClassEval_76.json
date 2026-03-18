@@ -1,0 +1,729 @@
+{
+  "task_id": "ClassEval_76",
+  "class_name": "SignInSystem",
+  "group_a": [
+    "add_user",
+    "check_sign_in",
+    "all_not_signed_in"
+  ],
+  "group_b": [
+    "sign_in",
+    "all_signed_in"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.4230769230769231,
+        "passed": 11,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 FAILED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 FAILED [": "53%]",
+          "test_check_sign_in_5 FAILED [": "57%]",
+          "test_all_signed_in_1 FAILED [": "61%]",
+          "test_all_signed_in_2 FAILED [": "65%]",
+          "test_all_signed_in_3 FAILED [": "69%]",
+          "test_all_signed_in_4 FAILED [": "73%]",
+          "test_all_signed_in_5 FAILED [": "76%]",
+          "test_all_not_signed_in_1 FAILED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 FAILED [": "88%]",
+          "test_all_not_signed_in_4 FAILED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents use self.users as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.users",
+            "description": "Cross-boundary state mutation: self.users is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}  # Dictionary mapping username to sign-in status (True/False)"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.4230769230769231,
+        "passed": 11,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 FAILED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 FAILED [": "53%]",
+          "test_check_sign_in_5 FAILED [": "57%]",
+          "test_all_signed_in_1 FAILED [": "61%]",
+          "test_all_signed_in_2 FAILED [": "65%]",
+          "test_all_signed_in_3 FAILED [": "69%]",
+          "test_all_signed_in_4 FAILED [": "73%]",
+          "test_all_signed_in_5 FAILED [": "76%]",
+          "test_all_not_signed_in_1 FAILED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 FAILED [": "88%]",
+          "test_all_not_signed_in_4 FAILED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents use self.users as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.users",
+            "description": "Cross-boundary state mutation: self.users is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []  # List of dicts with 'username' and 'signed_in' keys"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}  # Dictionary mapping username to sign-in status (bool)"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = set()",
+          "signed_in_users": "self.signed_in_users = set()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 PASSED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 PASSED [": "30%]",
+          "test_sign_in_4 PASSED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.5,
+        "passed": 13,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 PASSED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 PASSED [": "11%]",
+          "test_add_user_4 PASSED [": "15%]",
+          "test_add_user_5 PASSED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 FAILED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 FAILED [": "53%]",
+          "test_check_sign_in_5 FAILED [": "57%]",
+          "test_all_signed_in_1 FAILED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 FAILED [": "69%]",
+          "test_all_signed_in_4 FAILED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 FAILED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 FAILED [": "88%]",
+          "test_all_not_signed_in_4 FAILED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []  # List of dicts: [{'username': str, 'signed_in': bool}, ...]"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}  # username -> user data",
+        "signed_in_users": "self.signed_in_users = {}  # username -> sign-in status/data"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 FAILED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 FAILED [": "11%]",
+          "test_add_user_4 FAILED [": "15%]",
+          "test_add_user_5 FAILED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 FAILED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 FAILED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 FAILED [": "11%]",
+          "test_add_user_4 FAILED [": "15%]",
+          "test_add_user_5 FAILED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 FAILED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "init_fields": {
+          "users": "self.users = {}"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 FAILED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 FAILED [": "11%]",
+          "test_add_user_4 FAILED [": "15%]",
+          "test_add_user_5 FAILED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 PASSED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 PASSED [": "53%]",
+          "test_check_sign_in_5 PASSED [": "57%]",
+          "test_all_signed_in_1 PASSED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 PASSED [": "69%]",
+          "test_all_signed_in_4 PASSED [": "73%]",
+          "test_all_signed_in_5 FAILED [": "76%]",
+          "test_all_not_signed_in_1 PASSED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 PASSED [": "88%]",
+          "test_all_not_signed_in_4 PASSED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "users": "self.users = {}"
+      },
+      "split_vis_init_b": {
+        "users": "self.users = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.34615384615384615,
+        "passed": 9,
+        "total": 26,
+        "per_test": {
+          "test_add_user_1 FAILED [": "3%]",
+          "test_add_user_2 PASSED [": "7%]",
+          "test_add_user_3 FAILED [": "11%]",
+          "test_add_user_4 FAILED [": "15%]",
+          "test_add_user_5 FAILED [": "19%]",
+          "test_sign_in_1 FAILED [": "23%]",
+          "test_sign_in_2 PASSED [": "26%]",
+          "test_sign_in_3 FAILED [": "30%]",
+          "test_sign_in_4 FAILED [": "34%]",
+          "test_sign_in_5 PASSED [": "38%]",
+          "test_check_sign_in_1 FAILED [": "42%]",
+          "test_check_sign_in_2 PASSED [": "46%]",
+          "test_check_sign_in_3 PASSED [": "50%]",
+          "test_check_sign_in_4 FAILED [": "53%]",
+          "test_check_sign_in_5 FAILED [": "57%]",
+          "test_all_signed_in_1 FAILED [": "61%]",
+          "test_all_signed_in_2 PASSED [": "65%]",
+          "test_all_signed_in_3 FAILED [": "69%]",
+          "test_all_signed_in_4 FAILED [": "73%]",
+          "test_all_signed_in_5 PASSED [": "76%]",
+          "test_all_not_signed_in_1 FAILED [": "80%]",
+          "test_all_not_signed_in_2 PASSED [": "84%]",
+          "test_all_not_signed_in_3 FAILED [": "88%]",
+          "test_all_not_signed_in_4 FAILED [": "92%]",
+          "test_all_not_signed_in_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.users",
+            "description": "Agents disagree on type of self.users",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "users": "self.users = []"
+      },
+      "split_hid_init_b": {
+        "users": "self.users = {}",
+        "signed_in_users": "self.signed_in_users = {}"
+      }
+    }
+  },
+  "cost": 0.07742399999999927
+}

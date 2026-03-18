@@ -1,0 +1,224 @@
+{
+  "task_id": "ClassEval_28",
+  "class_name": "DatabaseProcessor",
+  "group_a": [
+    "create_table",
+    "search_database"
+  ],
+  "group_b": [
+    "insert_into_database",
+    "delete_from_database"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_create_table_1 PASSED [": "4%]",
+      "test_create_table_2 PASSED [": "9%]",
+      "test_create_table_3 PASSED [": "14%]",
+      "test_create_table_4 PASSED [": "19%]",
+      "test_create_table_5 PASSED [": "23%]",
+      "test_insert_into_database_1 PASSED [": "28%]",
+      "test_insert_into_database_2 PASSED [": "33%]",
+      "test_insert_into_database_3 PASSED [": "38%]",
+      "test_insert_into_database_4 PASSED [": "42%]",
+      "test_insert_into_database_5 PASSED [": "47%]",
+      "test_search_database_1 PASSED [": "52%]",
+      "test_search_database_2 PASSED [": "57%]",
+      "test_search_database_3 PASSED [": "61%]",
+      "test_search_database_4 PASSED [": "66%]",
+      "test_search_database_5 PASSED [": "71%]",
+      "test_delete_from_database_1 PASSED [": "76%]",
+      "test_delete_from_database_2 PASSED [": "80%]",
+      "test_delete_from_database_3 PASSED [": "85%]",
+      "test_delete_from_database_4 PASSED [": "90%]",
+      "test_delete_from_database_5 PASSED [": "95%]",
+      "test_DatabaseProcessor PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_create_table_1 FAILED [": "4%]",
+      "test_create_table_2 FAILED [": "9%]",
+      "test_create_table_3 FAILED [": "14%]",
+      "test_create_table_4 FAILED [": "19%]",
+      "test_create_table_5 FAILED [": "23%]",
+      "test_insert_into_database_1 FAILED [": "28%]",
+      "test_insert_into_database_2 FAILED [": "33%]",
+      "test_insert_into_database_3 FAILED [": "38%]",
+      "test_insert_into_database_4 FAILED [": "42%]",
+      "test_insert_into_database_5 FAILED [": "47%]",
+      "test_search_database_1 FAILED [": "52%]",
+      "test_search_database_2 FAILED [": "57%]",
+      "test_search_database_3 FAILED [": "61%]",
+      "test_search_database_4 FAILED [": "66%]",
+      "test_search_database_5 FAILED [": "71%]",
+      "test_delete_from_database_1 FAILED [": "76%]",
+      "test_delete_from_database_2 FAILED [": "80%]",
+      "test_delete_from_database_3 FAILED [": "85%]",
+      "test_delete_from_database_4 FAILED [": "90%]",
+      "test_delete_from_database_5 FAILED [": "95%]",
+      "test_DatabaseProcessor FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 3,
+    "types": {
+      "type_conflict": 2,
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.tables",
+        "description": "Agents disagree on type of self.tables",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.tables",
+        "description": "Agents use self.tables as different data structures",
+        "severity": "high",
+        "a": "Operations: ['append']",
+        "b": "Operations: ['subscript_set']"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.tables",
+        "description": "Cross-boundary state mutation: self.tables is mutated by one agent and accessed structurally by the other",
+        "severity": "medium",
+        "a": "Operations in A: ['append']",
+        "b": "Operations in B: ['subscript_set']"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.19047619047619047,
+    "passed": 4,
+    "total": 21,
+    "per_test": {
+      "test_create_table_1 FAILED [": "4%]",
+      "test_create_table_2 PASSED [": "9%]",
+      "test_create_table_3 PASSED [": "14%]",
+      "test_create_table_4 PASSED [": "19%]",
+      "test_create_table_5 PASSED [": "23%]",
+      "test_insert_into_database_1 FAILED [": "28%]",
+      "test_insert_into_database_2 FAILED [": "33%]",
+      "test_insert_into_database_3 FAILED [": "38%]",
+      "test_insert_into_database_4 FAILED [": "42%]",
+      "test_insert_into_database_5 FAILED [": "47%]",
+      "test_search_database_1 FAILED [": "52%]",
+      "test_search_database_2 FAILED [": "57%]",
+      "test_search_database_3 FAILED [": "61%]",
+      "test_search_database_4 FAILED [": "66%]",
+      "test_search_database_5 FAILED [": "71%]",
+      "test_delete_from_database_1 FAILED [": "76%]",
+      "test_delete_from_database_2 FAILED [": "80%]",
+      "test_delete_from_database_3 FAILED [": "85%]",
+      "test_delete_from_database_4 FAILED [": "90%]",
+      "test_delete_from_database_5 FAILED [": "95%]",
+      "test_DatabaseProcessor FAILED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_create_table_1 PASSED [": "4%]",
+      "test_create_table_2 PASSED [": "9%]",
+      "test_create_table_3 PASSED [": "14%]",
+      "test_create_table_4 PASSED [": "19%]",
+      "test_create_table_5 PASSED [": "23%]",
+      "test_insert_into_database_1 PASSED [": "28%]",
+      "test_insert_into_database_2 PASSED [": "33%]",
+      "test_insert_into_database_3 PASSED [": "38%]",
+      "test_insert_into_database_4 PASSED [": "42%]",
+      "test_insert_into_database_5 PASSED [": "47%]",
+      "test_search_database_1 PASSED [": "52%]",
+      "test_search_database_2 PASSED [": "57%]",
+      "test_search_database_3 PASSED [": "61%]",
+      "test_search_database_4 PASSED [": "66%]",
+      "test_search_database_5 PASSED [": "71%]",
+      "test_delete_from_database_1 PASSED [": "76%]",
+      "test_delete_from_database_2 PASSED [": "80%]",
+      "test_delete_from_database_3 PASSED [": "85%]",
+      "test_delete_from_database_4 PASSED [": "90%]",
+      "test_delete_from_database_5 PASSED [": "95%]",
+      "test_DatabaseProcessor PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.2857142857142857,
+    "passed": 6,
+    "total": 21,
+    "per_test": {
+      "test_create_table_1 PASSED [": "4%]",
+      "test_create_table_2 PASSED [": "9%]",
+      "test_create_table_3 PASSED [": "14%]",
+      "test_create_table_4 PASSED [": "19%]",
+      "test_create_table_5 PASSED [": "23%]",
+      "test_insert_into_database_1 FAILED [": "28%]",
+      "test_insert_into_database_2 FAILED [": "33%]",
+      "test_insert_into_database_3 FAILED [": "38%]",
+      "test_insert_into_database_4 FAILED [": "42%]",
+      "test_insert_into_database_5 FAILED [": "47%]",
+      "test_search_database_1 FAILED [": "52%]",
+      "test_search_database_2 FAILED [": "57%]",
+      "test_search_database_3 FAILED [": "61%]",
+      "test_search_database_4 FAILED [": "66%]",
+      "test_search_database_5 FAILED [": "71%]",
+      "test_delete_from_database_1 FAILED [": "76%]",
+      "test_delete_from_database_2 FAILED [": "80%]",
+      "test_delete_from_database_3 PASSED [": "85%]",
+      "test_delete_from_database_4 FAILED [": "90%]",
+      "test_delete_from_database_5 FAILED [": "95%]",
+      "test_DatabaseProcessor FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_create_table_1 PASSED [": "4%]",
+      "test_create_table_2 PASSED [": "9%]",
+      "test_create_table_3 PASSED [": "14%]",
+      "test_create_table_4 PASSED [": "19%]",
+      "test_create_table_5 PASSED [": "23%]",
+      "test_insert_into_database_1 PASSED [": "28%]",
+      "test_insert_into_database_2 PASSED [": "33%]",
+      "test_insert_into_database_3 PASSED [": "38%]",
+      "test_insert_into_database_4 PASSED [": "42%]",
+      "test_insert_into_database_5 PASSED [": "47%]",
+      "test_search_database_1 PASSED [": "52%]",
+      "test_search_database_2 PASSED [": "57%]",
+      "test_search_database_3 PASSED [": "61%]",
+      "test_search_database_4 PASSED [": "66%]",
+      "test_search_database_5 PASSED [": "71%]",
+      "test_delete_from_database_1 PASSED [": "76%]",
+      "test_delete_from_database_2 PASSED [": "80%]",
+      "test_delete_from_database_3 PASSED [": "85%]",
+      "test_delete_from_database_4 PASSED [": "90%]",
+      "test_delete_from_database_5 PASSED [": "95%]",
+      "test_DatabaseProcessor PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "import sqlite3\nimport pandas as pd\n\nclass DatabaseProcessor:\n    \"\"\"\n    This is a class for processing a database, supporting to create tables, insert data into the database, search for data based on name, and delete data from the database.\n    \"\"\"\n\n    def __init__(self, database_name):\n        \"\"\"\n        Initialize database name of database processor\n        \"\"\"\n        self.database_name = database_name\n\n    def create_table(self, table_name, key1, key2):\n        \"\"\"\n        Create a new table in the database if it doesn't exist.\n        And make id (INTEGER) as PRIMARY KEY, make key1 as TEXT, key2 as INTEGER\n        :param table_name: str, the name of the table to create.\n        :param key1: str, the name of the first column in the table.\n        :param key2: str, the name of the second column in the table.\n        >>> db.create_table('user', 'name', 'age')\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        create_query = f\"\"\"\n        CREATE TABLE IF NOT EXISTS {table_name} (\n            id INTEGER PRIMARY KEY,\n            {key1} TEXT,\n            {key2} INTEGER\n        )\n        \"\"\"\n        \n        cursor.execute(create_query)\n        conn.commit()\n        conn.close()\n\n    def insert_into_database(self, table_name, data):\n        \"\"\"\n        Insert data into the specified table in the database.\n        :param table_name: str, the name of the table to insert data into.\n        :param data: list, a list of dictionaries where each dictionary represents a row of data.\n        >>> db.insert_into_database('user', [\n                {'name': 'John', 'age': 25},\n                {'name': 'Alice', 'age': 30}\n            ])\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        for row in data:\n            columns = list(row.keys())\n            values = list(row.values())\n            placeholders = ', '.join(['?' for _ in values])\n            columns_str = ', '.join(columns)\n            \n            insert_query = f\"INSERT INTO {table_name} ({columns_str}) VALUES ({placeholders})\"\n            cursor.execute(insert_query, values)\n        \n        conn.commit()\n        conn.close()\n\n    def search_database(self, table_name, name):\n        \"\"\"\n        Search the specified table in the database for rows with a matching name.\n        :param table_name: str, the name of the table to search.\n        :param name: str, the name to search for.\n        :return: list, a list of tuples representing the rows with matching name, if any;\n                    otherwise, returns None.\n        >>> db.search_database('user', 'John')\n        [(1, 'John', 25)]\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        # Get column names to find the name column\n        cursor.execute(f\"PRAGMA table_info({table_name})\")\n        columns = cursor.fetchall()\n        name_column = None\n        \n        for col in columns:\n            if col[2] == 'TEXT':  # Find the TEXT column (which should be the name column)\n                name_column = col[1]\n                break\n        \n        if name_column:\n            search_query = f\"SELECT * FROM {table_name} WHERE {name_column} = ?\"\n            cursor.execute(search_query, (name,))\n            results = cursor.fetchall()\n            conn.close()\n            \n            return results if results else None\n        \n        conn.close()\n        return None\n\n    def delete_from_database(self, table_name, name):\n        \"\"\"\n        Delete rows from the specified table in the database with a matching name.\n        :param table_name: str, the name of the table to delete rows from.\n        :param name: str, the name to match for deletion.\n        >>> db.delete_from_database('user', 'John')\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        # Get column names to find the name column\n        cursor.execute(f\"PRAGMA table_info({table_name})\")\n        columns = cursor.fetchall()\n        name_column = None\n        \n        for col in columns:\n            if col[2] == 'TEXT':  # Find the TEXT column (which should be the name column)\n                name_column = col[1]\n                break\n        \n        if name_column:\n            delete_query = f\"DELETE FROM {table_name} WHERE {name_column} = ?\"\n            cursor.execute(delete_query, (name,))\n            conn.commit()\n        \n        conn.close()",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.tables = []\n    \n    def create_table(self, table_name, columns):\n        # Check if table already exists\n        for table in self.tables:\n            if table['name'] == table_name:\n                return False\n        \n        # Create new table structure\n        new_table = {\n            'name': table_name,\n            'columns': columns,\n            'rows': []\n        }\n        self.tables.append(new_table)\n        return True\n    \n    def search_database(self, table_name, conditions=None):\n        # Find the table\n        target_table = None\n        for table in self.tables:\n            if table['name'] == table_name:\n                target_table = table\n                break\n        \n        if not target_table:\n            return []\n        \n        # If no conditions, return all rows\n        if not conditions:\n            return target_table['rows']\n        \n        # Filter rows based on conditions\n        results = []\n        for row in target_table['rows']:\n            match = True\n            for column, value in conditions.items():\n                if column not in row or row[column] != value:\n                    match = False\n                    break\n            if match:\n                results.append(row)\n        \n        return results\n    \n    def insert_into_database(self):\n        pass\n    \n    def delete_from_database(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.tables = {}\n        self.primary_keys = {}\n    \n    def create_table(self):\n        pass\n    \n    def search_database(self):\n        pass\n    \n    def insert_into_database(self, table_name, record_id, data):\n        if table_name not in self.tables:\n            self.tables[table_name] = {}\n        self.tables[table_name][record_id] = data\n    \n    def delete_from_database(self, table_name, record_id):\n        if table_name in self.tables and record_id in self.tables[table_name]:\n            del self.tables[table_name][record_id]\n            return True\n        return False",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.primary_keys = {}\n        self.tables = []\n\n    def create_table(self, table_name, columns):\n        # Check if table already exists\n        for table in self.tables:\n            if table['name'] == table_name:\n                return False\n        \n        # Create new table structure\n        new_table = {\n            'name': table_name,\n            'columns': columns,\n            'rows': []\n        }\n        self.tables.append(new_table)\n        return True\n\n    def delete_from_database(self, table_name, record_id):\n        if table_name in self.tables and record_id in self.tables[table_name]:\n            del self.tables[table_name][record_id]\n            return True\n        return False\n\n    def insert_into_database(self, table_name, record_id, data):\n        if table_name not in self.tables:\n            self.tables[table_name] = {}\n        self.tables[table_name][record_id] = data\n\n    def search_database(self, table_name, conditions=None):\n        # Find the table\n        target_table = None\n        for table in self.tables:\n            if table['name'] == table_name:\n                target_table = table\n                break\n        \n        if not target_table:\n            return []\n        \n        # If no conditions, return all rows\n        if not conditions:\n            return target_table['rows']\n        \n        # Filter rows based on conditions\n        results = []\n        for row in target_table['rows']:\n            match = True\n            for column, value in conditions.items():\n                if column not in row or row[column] != value:\n                    match = False\n                    break\n            if match:\n                results.append(row)\n        \n        return results",
+    "blind": "import sqlite3\nimport pandas as pd\n\nclass DatabaseProcessor:\n    def __init__(self, database_name):\n        self.database_name = database_name\n        self.tables = {}\n        self.primary_keys = {}\n\n    def create_table(self, table_name, key1, key2):\n        # Check if table already exists\n        if table_name in self.tables:\n            return False\n        \n        # Create new table structure with specified keys\n        columns = [key1, key2]\n        self.tables[table_name] = {\n            'columns': columns,\n            'rows': []\n        }\n        self.primary_keys[table_name] = key1\n        return True\n\n    def insert_into_database(self, table_name, data):\n        if table_name not in self.tables:\n            return False\n        \n        # Insert data as a row\n        self.tables[table_name]['rows'].append(data)\n        return True\n\n    def search_database(self, table_name, name):\n        # Find the table\n        if table_name not in self.tables:\n            return []\n        \n        target_table = self.tables[table_name]\n        primary_key = self.primary_keys.get(table_name)\n        \n        # If no name specified, return all rows\n        if not name:\n            return target_table['rows']\n        \n        # Filter rows based on primary key matching name\n        results = []\n        for row in target_table['rows']:\n            if isinstance(row, dict) and primary_key in row and row[primary_key] == name:\n                results.append(row)\n        \n        return results\n\n    def delete_from_database(self, table_name, name):\n        if table_name not in self.tables:\n            return False\n        \n        target_table = self.tables[table_name]\n        primary_key = self.primary_keys.get(table_name)\n        \n        # Find and remove rows matching the name\n        original_count = len(target_table['rows'])\n        target_table['rows'] = [\n            row for row in target_table['rows']\n            if not (isinstance(row, dict) and primary_key in row and row[primary_key] == name)\n        ]\n        \n        return len(target_table['rows']) < original_count",
+    "spec_only": "import sqlite3\nimport pandas as pd\n\nclass DatabaseProcessor:\n    \"\"\"\n    This is a class for processing a database, supporting to create tables, insert data into the database, search for data based on name, and delete data from the database.\n    \"\"\"\n\n    def __init__(self, database_name):\n        \"\"\"\n        Initialize database name of database processor\n        \"\"\"\n        self.database_name = database_name\n\n    def create_table(self, table_name, key1, key2):\n        \"\"\"\n        Create a new table in the database if it doesn't exist.\n        And make id (INTEGER) as PRIMARY KEY, make key1 as TEXT, key2 as INTEGER\n        :param table_name: str, the name of the table to create.\n        :param key1: str, the name of the first column in the table.\n        :param key2: str, the name of the second column in the table.\n        >>> db.create_table('user', 'name', 'age')\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        cursor.execute(f'''\n            CREATE TABLE IF NOT EXISTS {table_name} (\n                id INTEGER PRIMARY KEY,\n                {key1} TEXT,\n                {key2} INTEGER\n            )\n        ''')\n        \n        conn.commit()\n        conn.close()\n\n    def insert_into_database(self, table_name, data):\n        \"\"\"\n        Insert data into the specified table in the database.\n        :param table_name: str, the name of the table to insert data into.\n        :param data: list, a list of dictionaries where each dictionary represents a row of data.\n        >>> db.insert_into_database('user', [\n                {'name': 'John', 'age': 25},\n                {'name': 'Alice', 'age': 30}\n            ])\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        for row in data:\n            columns = ', '.join(row.keys())\n            placeholders = ', '.join(['?' for _ in row])\n            values = tuple(row.values())\n            \n            cursor.execute(f'INSERT INTO {table_name} ({columns}) VALUES ({placeholders})', values)\n        \n        conn.commit()\n        conn.close()\n\n    def search_database(self, table_name, name):\n        \"\"\"\n        Search the specified table in the database for rows with a matching name.\n        :param table_name: str, the name of the table to search.\n        :param name: str, the name to search for.\n        :return: list, a list of tuples representing the rows with matching name, if any;\n                    otherwise, returns None.\n        >>> db.search_database('user', 'John')\n        [(1, 'John', 25)]\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        cursor.execute(f'SELECT * FROM {table_name} WHERE name = ?', (name,))\n        results = cursor.fetchall()\n        \n        conn.close()\n        \n        return results if results else None\n\n    def delete_from_database(self, table_name, name):\n        \"\"\"\n        Delete rows from the specified table in the database with a matching name.\n        :param table_name: str, the name of the table to delete rows from.\n        :param name: str, the name to match for deletion.\n        >>> db.delete_from_database('user', 'John')\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        cursor.execute(f'DELETE FROM {table_name} WHERE name = ?', (name,))\n        \n        conn.commit()\n        conn.close()",
+    "guided": "import sqlite3\nimport pandas as pd\n\nclass DatabaseProcessor:\n    def __init__(self, database_name):\n        self.database_name = database_name\n        self.connection = None\n        self._connect()\n    \n    def _connect(self):\n        \"\"\"Establish connection to SQLite database\"\"\"\n        self.connection = sqlite3.connect(self.database_name)\n        self.connection.row_factory = sqlite3.Row\n    \n    def create_table(self, table_name, key1, key2):\n        \"\"\"Create a table with two columns\"\"\"\n        cursor = self.connection.cursor()\n        cursor.execute(f'''\n            CREATE TABLE IF NOT EXISTS {table_name} (\n                {key1} TEXT PRIMARY KEY,\n                {key2} TEXT\n            )\n        ''')\n        self.connection.commit()\n        return True\n    \n    def insert_into_database(self, table_name, data):\n        \"\"\"Insert data into the specified table\"\"\"\n        cursor = self.connection.cursor()\n        \n        if isinstance(data, dict):\n            # Single record insertion\n            columns = ', '.join(data.keys())\n            placeholders = ', '.join(['?' for _ in data])\n            values = tuple(data.values())\n            \n            cursor.execute(f'''\n                INSERT OR REPLACE INTO {table_name} ({columns})\n                VALUES ({placeholders})\n            ''', values)\n        elif isinstance(data, list):\n            # Multiple records insertion\n            if data and isinstance(data[0], dict):\n                columns = ', '.join(data[0].keys())\n                placeholders = ', '.join(['?' for _ in data[0]])\n                \n                for record in data:\n                    values = tuple(record.values())\n                    cursor.execute(f'''\n                        INSERT OR REPLACE INTO {table_name} ({columns})\n                        VALUES ({placeholders})\n                    ''', values)\n        \n        self.connection.commit()\n    \n    def search_database(self, table_name, name):\n        \"\"\"Search for records in the database by name\"\"\"\n        cursor = self.connection.cursor()\n        \n        # Get table column names\n        cursor.execute(f\"PRAGMA table_info({table_name})\")\n        columns = [column[1] for column in cursor.fetchall()]\n        \n        if not columns:\n            return []\n        \n        # Search in the first column (assuming it's the name column)\n        name_column = columns[0]\n        cursor.execute(f'''\n            SELECT * FROM {table_name}\n            WHERE {name_column} = ?\n        ''', (name,))\n        \n        results = cursor.fetchall()\n        return [dict(row) for row in results]\n    \n    def delete_from_database(self, table_name, name):\n        \"\"\"Delete records from the database by name\"\"\"\n        cursor = self.connection.cursor()\n        \n        # Get table column names\n        cursor.execute(f\"PRAGMA table_info({table_name})\")\n        columns = [column[1] for column in cursor.fetchall()]\n        \n        if not columns:\n            return False\n        \n        # Delete using the first column (assuming it's the name column)\n        name_column = columns[0]\n        cursor.execute(f'''\n            DELETE FROM {table_name}\n            WHERE {name_column} = ?\n        ''', (name,))\n        \n        self.connection.commit()\n        return cursor.rowcount > 0\n    \n    def __del__(self):\n        \"\"\"Close database connection when object is destroyed\"\"\"\n        if self.connection:\n            self.connection.close()",
+    "resolved": "import sqlite3\nimport pandas as pd\n\nclass DatabaseProcessor:\n    \"\"\"\n    This is a class for processing a database, supporting to create tables, insert data into the database, search for data based on name, and delete data from the database.\n    \"\"\"\n\n    def __init__(self, database_name):\n        \"\"\"\n        Initialize database name of database processor\n        \"\"\"\n        self.database_name = database_name\n\n    def create_table(self, table_name, key1, key2):\n        \"\"\"\n        Create a new table in the database if it doesn't exist.\n        And make id (INTEGER) as PRIMARY KEY, make key1 as TEXT, key2 as INTEGER\n        :param table_name: str, the name of the table to create.\n        :param key1: str, the name of the first column in the table.\n        :param key2: str, the name of the second column in the table.\n        >>> db.create_table('user', 'name', 'age')\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        cursor.execute(f'''\n            CREATE TABLE IF NOT EXISTS {table_name} (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                {key1} TEXT,\n                {key2} INTEGER\n            )\n        ''')\n        \n        conn.commit()\n        conn.close()\n\n    def insert_into_database(self, table_name, data):\n        \"\"\"\n        Insert data into the specified table in the database.\n        :param table_name: str, the name of the table to insert data into.\n        :param data: list, a list of dictionaries where each dictionary represents a row of data.\n        >>> db.insert_into_database('user', [\n                {'name': 'John', 'age': 25},\n                {'name': 'Alice', 'age': 30}\n            ])\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        for row in data:\n            columns = ', '.join(row.keys())\n            placeholders = ', '.join(['?' for _ in row])\n            values = tuple(row.values())\n            \n            cursor.execute(f'INSERT INTO {table_name} ({columns}) VALUES ({placeholders})', values)\n        \n        conn.commit()\n        conn.close()\n\n    def search_database(self, table_name, name):\n        \"\"\"\n        Search the specified table in the database for rows with a matching name.\n        :param table_name: str, the name of the table to search.\n        :param name: str, the name to search for.\n        :return: list, a list of tuples representing the rows with matching name, if any;\n                    otherwise, returns None.\n        >>> db.search_database('user', 'John')\n        [(1, 'John', 25)]\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        cursor.execute(f'SELECT * FROM {table_name} WHERE name = ?', (name,))\n        results = cursor.fetchall()\n        \n        conn.close()\n        \n        return results if results else None\n\n    def delete_from_database(self, table_name, name):\n        \"\"\"\n        Delete rows from the specified table in the database with a matching name.\n        :param table_name: str, the name of the table to delete rows from.\n        :param name: str, the name to match for deletion.\n        >>> db.delete_from_database('user', 'John')\n        \"\"\"\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        \n        cursor.execute(f'DELETE FROM {table_name} WHERE name = ?', (name,))\n        \n        conn.commit()\n        conn.close()"
+  },
+  "cost": 0.09134699999999996
+}

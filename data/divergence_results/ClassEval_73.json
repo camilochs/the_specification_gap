@@ -1,0 +1,472 @@
+{
+  "task_id": "ClassEval_73",
+  "class_name": "RPGCharacter",
+  "n_tests": 26,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 8.903932332992554
+      },
+      "majority": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 15.60103988647461,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.0,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "gain_exp",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 15.60103988647461,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.0,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "gain_exp",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 6.9478068351745605
+      },
+      "majority": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 17.133366107940674,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.0,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "gain_exp",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 17.133366107940674,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.0,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "gain_exp",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 7.151788949966431
+      },
+      "majority": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 13.311018943786621,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.0,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "gain_exp",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "elapsed": 13.311018943786621,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.0,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "gain_exp",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.6153846153846154,
+        "passed": 16,
+        "total": 26,
+        "elapsed": 4.983060121536255
+      },
+      "majority": {
+        "pass_rate": 0.6153846153846154,
+        "passed": 16,
+        "total": 26,
+        "elapsed": 13.858702898025513,
+        "divergence": {
+          "overall_score": 0.08,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.4,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "gain_exp",
+              0.4
+            ],
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.6153846153846154,
+            "passed": 16,
+            "total": 26
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.5,
+            "passed": 13,
+            "total": 26
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.5,
+            "passed": 13,
+            "total": 26
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.6153846153846154,
+            "passed": 16,
+            "total": 26
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.6153846153846154,
+            "passed": 16,
+            "total": 26
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.6153846153846154,
+        "passed": 16,
+        "total": 26,
+        "elapsed": 13.858702898025513,
+        "divergence": {
+          "overall_score": 0.08,
+          "per_method": {
+            "attack": 0.0,
+            "heal": 0.0,
+            "gain_exp": 0.4,
+            "level_up": 0.0,
+            "is_alive": 0.0
+          },
+          "most_divergent": [
+            [
+              "gain_exp",
+              0.4
+            ],
+            [
+              "attack",
+              0.0
+            ],
+            [
+              "heal",
+              0.0
+            ],
+            [
+              "level_up",
+              0.0
+            ],
+            [
+              "is_alive",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.053832
+}

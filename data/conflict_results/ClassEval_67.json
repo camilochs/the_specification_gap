@@ -1,0 +1,190 @@
+{
+  "task_id": "ClassEval_67",
+  "class_name": "Order",
+  "group_a": [
+    "add_dish",
+    "checkout"
+  ],
+  "group_b": [
+    "calculate_total"
+  ],
+  "single": {
+    "pass_rate": 0.6470588235294118,
+    "passed": 11,
+    "total": 17,
+    "per_test": {
+      "test_add_dish_1 PASSED [": "5%]",
+      "test_add_dish_2 PASSED [": "11%]",
+      "test_add_dish_3 PASSED [": "17%]",
+      "test_add_dish_4 PASSED [": "23%]",
+      "test_add_dish_5 PASSED [": "29%]",
+      "test_add_dish_6 FAILED [": "35%]",
+      "test_calculate_total_1 PASSED [": "41%]",
+      "test_calculate_total_2 PASSED [": "47%]",
+      "test_calculate_total_3 PASSED [": "52%]",
+      "test_calculate_total_4 PASSED [": "58%]",
+      "test_calculate_total_5 PASSED [": "64%]",
+      "test_checkout_1 FAILED [": "70%]",
+      "test_checkout_2 PASSED [": "76%]",
+      "test_checkout_3 FAILED [": "82%]",
+      "test_checkout_4 FAILED [": "88%]",
+      "test_checkout_5 FAILED [": "94%]",
+      "test_order FAILED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 17,
+    "per_test": {
+      "test_add_dish_1 FAILED [": "5%]",
+      "test_add_dish_2 FAILED [": "11%]",
+      "test_add_dish_3 FAILED [": "17%]",
+      "test_add_dish_4 FAILED [": "23%]",
+      "test_add_dish_5 FAILED [": "29%]",
+      "test_add_dish_6 FAILED [": "35%]",
+      "test_calculate_total_1 FAILED [": "41%]",
+      "test_calculate_total_2 FAILED [": "47%]",
+      "test_calculate_total_3 FAILED [": "52%]",
+      "test_calculate_total_4 FAILED [": "58%]",
+      "test_calculate_total_5 FAILED [": "64%]",
+      "test_checkout_1 FAILED [": "70%]",
+      "test_checkout_2 FAILED [": "76%]",
+      "test_checkout_3 FAILED [": "82%]",
+      "test_checkout_4 FAILED [": "88%]",
+      "test_checkout_5 FAILED [": "94%]",
+      "test_order FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 2,
+    "types": {
+      "type_conflict": 2
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.orders",
+        "description": "Agents disagree on type of self.orders",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.dishes",
+        "description": "Agents disagree on type of self.dishes",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 17,
+    "per_test": {
+      "test_add_dish_1 FAILED [": "5%]",
+      "test_add_dish_2 FAILED [": "11%]",
+      "test_add_dish_3 FAILED [": "17%]",
+      "test_add_dish_4 FAILED [": "23%]",
+      "test_add_dish_5 FAILED [": "29%]",
+      "test_add_dish_6 FAILED [": "35%]",
+      "test_calculate_total_1 FAILED [": "41%]",
+      "test_calculate_total_2 FAILED [": "47%]",
+      "test_calculate_total_3 FAILED [": "52%]",
+      "test_calculate_total_4 FAILED [": "58%]",
+      "test_calculate_total_5 FAILED [": "64%]",
+      "test_checkout_1 FAILED [": "70%]",
+      "test_checkout_2 FAILED [": "76%]",
+      "test_checkout_3 FAILED [": "82%]",
+      "test_checkout_4 FAILED [": "88%]",
+      "test_checkout_5 FAILED [": "94%]",
+      "test_order FAILED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 17,
+    "per_test": {
+      "test_add_dish_1 FAILED [": "5%]",
+      "test_add_dish_2 FAILED [": "11%]",
+      "test_add_dish_3 FAILED [": "17%]",
+      "test_add_dish_4 FAILED [": "23%]",
+      "test_add_dish_5 FAILED [": "29%]",
+      "test_add_dish_6 FAILED [": "35%]",
+      "test_calculate_total_1 FAILED [": "41%]",
+      "test_calculate_total_2 FAILED [": "47%]",
+      "test_calculate_total_3 FAILED [": "52%]",
+      "test_calculate_total_4 FAILED [": "58%]",
+      "test_calculate_total_5 FAILED [": "64%]",
+      "test_checkout_1 FAILED [": "70%]",
+      "test_checkout_2 FAILED [": "76%]",
+      "test_checkout_3 FAILED [": "82%]",
+      "test_checkout_4 FAILED [": "88%]",
+      "test_checkout_5 FAILED [": "94%]",
+      "test_order FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.6470588235294118,
+    "passed": 11,
+    "total": 17,
+    "per_test": {
+      "test_add_dish_1 PASSED [": "5%]",
+      "test_add_dish_2 PASSED [": "11%]",
+      "test_add_dish_3 PASSED [": "17%]",
+      "test_add_dish_4 PASSED [": "23%]",
+      "test_add_dish_5 PASSED [": "29%]",
+      "test_add_dish_6 FAILED [": "35%]",
+      "test_calculate_total_1 PASSED [": "41%]",
+      "test_calculate_total_2 PASSED [": "47%]",
+      "test_calculate_total_3 PASSED [": "52%]",
+      "test_calculate_total_4 PASSED [": "58%]",
+      "test_calculate_total_5 PASSED [": "64%]",
+      "test_checkout_1 FAILED [": "70%]",
+      "test_checkout_2 PASSED [": "76%]",
+      "test_checkout_3 FAILED [": "82%]",
+      "test_checkout_4 FAILED [": "88%]",
+      "test_checkout_5 FAILED [": "94%]",
+      "test_order FAILED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "class Order:\n    \"\"\"\n    The class manages restaurant orders by allowing the addition of dishes, calculation of the total cost, and checkout.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the order management system\n        self.menu stores the dishes of resturant inventory\n        menu = [{\"dish\": dish name, \"price\": price, \"count\": count}, ...]\n        self.selected_dishes stores the dished selected by customer\n        selected_dish = {\"dish\": dish name, \"count\": count, price: price}\n        self.sales stores the sales of each dish\n        sales = {dish name: sales}\n        \"\"\"\n        self.menu = []\n        self.selected_dishes = []\n        self.sales = {}\n\n    def add_dish(self, dish):\n        \"\"\"\n        Check the self.menu and add into self.selected_dish if the dish count is valid.\n        And if the dish has successfully been added, change the count in self.menu.\n        :param dish: dict, the information of dish. dish = {\"dish\": dish name, \"count\": count, price: price}\n        :return: True if successfully added, or False otherwise.\n        >>> order = Order()\n        >>> order.menu.append({\"dish\": \"dish1\", \"price\": 10, \"count\": 5})\n        >>> order.add_dish({\"dish\": \"dish1\", \"price\": 10, \"count\": 3})\n        True\n        \"\"\"\n        for menu_item in self.menu:\n            if menu_item[\"dish\"] == dish[\"dish\"]:\n                if menu_item[\"count\"] >= dish[\"count\"]:\n                    self.selected_dishes.append(dish)\n                    menu_item[\"count\"] -= dish[\"count\"]\n                    return True\n                else:\n                    return False\n        return False\n\n    def calculate_total(self):\n        \"\"\"\n        Calculate the total price of dishes that have been ordered. Multiply the count, price and sales.\n        :return total: float, the final total price.\n        >>> order = Order()\n        >>> order.menu.append({\"dish\": \"dish1\", \"price\": 10, \"count\": 5})\n        >>> order.sales = {\"dish1\": 0.8}\n        >>> order.add_dish({\"dish\": \"dish1\", \"price\": 10, \"count\": 4})\n        True\n        >>> order.calculate_total()\n        32.0\n        \"\"\"\n        total = 0.0\n        for selected_dish in self.selected_dishes:\n            dish_name = selected_dish[\"dish\"]\n            count = selected_dish[\"count\"]\n            price = selected_dish[\"price\"]\n            sales_multiplier = self.sales.get(dish_name, 1.0)\n            total += count * price * sales_multiplier\n        return total\n\n    def checkout(self):\n        \"\"\"\n        Check out the dished ordered. IF the self.selected_dishes is not empty, invoke the calculate_total\n        method to check out.\n        :return Flase if the self.selected_dishes is empty, or total(return value of calculate_total) otherwise.\n        >>> order = Order()\n        >>> order.menu.append({\"dish\": \"dish1\", \"price\": 10, \"count\": 5})\n        >>> order.sales = {\"dish1\": 0.8}\n        >>> order.add_dish({\"dish\": \"dish1\", \"price\": 10, \"count\": 4})\n        True\n        >>> order.checkout()\n        32.0\n        \"\"\"\n        if not self.selected_dishes:\n            return False\n        return self.calculate_total()",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.dishes = []\n        self.orders = []\n    \n    def add_dish(self, name, price, category=None):\n        dish = {\n            'name': name,\n            'price': price,\n            'category': category\n        }\n        self.dishes.append(dish)\n    \n    def checkout(self, order_items):\n        total = self.calculate_total()\n        order = {\n            'items': order_items.copy(),\n            'total': total,\n            'status': 'completed'\n        }\n        self.orders.append(order)\n        return order\n    \n    def calculate_total(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.dishes = {}\n        self.orders = {}\n    \n    def calculate_total(self, order_id):\n        if order_id not in self.orders:\n            return 0.0\n        \n        total = 0.0\n        order = self.orders[order_id]\n        \n        for dish_id, quantity in order.items():\n            if dish_id in self.dishes:\n                dish_price = self.dishes[dish_id].get('price', 0.0)\n                total += dish_price * quantity\n        \n        return total\n    \n    def add_dish(self):\n        pass\n    \n    def checkout(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.dishes = []\n        self.orders = []\n\n    def add_dish(self, name, price, category=None):\n        dish = {\n            'name': name,\n            'price': price,\n            'category': category\n        }\n        self.dishes.append(dish)\n\n    def calculate_total(self, order_id):\n        if order_id not in self.orders:\n            return 0.0\n        \n        total = 0.0\n        order = self.orders[order_id]\n        \n        for dish_id, quantity in order.items():\n            if dish_id in self.dishes:\n                dish_price = self.dishes[dish_id].get('price', 0.0)\n                total += dish_price * quantity\n        \n        return total\n\n    def checkout(self, order_items):\n        total = self.calculate_total()\n        order = {\n            'items': order_items.copy(),\n            'total': total,\n            'status': 'completed'\n        }\n        self.orders.append(order)\n        return order",
+    "blind": "class Order:\n    def __init__(self):\n        self.menu = []\n        self.selected_dishes = []\n        self.sales = {}\n\n    def add_dish(self, dish):\n        if isinstance(dish, dict):\n            self.selected_dishes.append(dish)\n        else:\n            # If dish is a string/name, find it in menu and add\n            for menu_item in self.menu:\n                if menu_item.get('name') == dish:\n                    self.selected_dishes.append(menu_item)\n                    break\n\n    def calculate_total(self):\n        total = 0.0\n        for dish in self.selected_dishes:\n            if isinstance(dish, dict) and 'price' in dish:\n                total += dish['price']\n        return total\n\n    def checkout(self):\n        total = self.calculate_total()\n        order = {\n            'items': self.selected_dishes.copy(),\n            'total': total,\n            'status': 'completed'\n        }\n        \n        # Store in sales\n        order_id = len(self.sales) + 1\n        self.sales[order_id] = order\n        \n        # Clear selected dishes for next order\n        self.selected_dishes = []\n        \n        return order",
+    "guided": "class Order:\n    def __init__(self):\n        self.menu = []\n        self.selected_dishes = []\n        self.sales = {}\n\n    def add_dish(self, name, price, category=None):\n        dish = {\n            'name': name,\n            'price': price,\n            'category': category\n        }\n        self.menu.append(dish)\n        return dish\n\n    def calculate_total(self):\n        total = 0.0\n        for dish in self.selected_dishes:\n            if isinstance(dish, dict) and 'price' in dish and 'quantity' in dish:\n                total += dish['price'] * dish['quantity']\n            elif isinstance(dish, dict) and 'price' in dish:\n                total += dish['price']\n        return total\n\n    def checkout(self):\n        total = self.calculate_total()\n        order = {\n            'items': self.selected_dishes.copy(),\n            'total': total,\n            'status': 'completed'\n        }\n        \n        # Store in sales using a simple incrementing key\n        order_id = len(self.sales) + 1\n        self.sales[order_id] = order\n        \n        # Clear selected dishes after checkout\n        self.selected_dishes = []\n        \n        return order",
+    "resolved": "class Order:\n    \"\"\"\n    The class manages restaurant orders by allowing the addition of dishes, calculation of the total cost, and checkout.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the order management system\n        self.menu stores the dishes of resturant inventory\n        menu = [{\"dish\": dish name, \"price\": price, \"count\": count}, ...]\n        self.selected_dishes stores the dished selected by customer\n        selected_dish = {\"dish\": dish name, \"count\": count, price: price}\n        self.sales stores the sales of each dish\n        sales = {dish name: sales}\n        \"\"\"\n        self.menu = []\n        self.selected_dishes = []\n        self.sales = {}\n\n    def add_dish(self, dish):\n        \"\"\"\n        Check the self.menu and add into self.selected_dish if the dish count is valid.\n        And if the dish has successfully been added, change the count in self.menu.\n        :param dish: dict, the information of dish. dish = {\"dish\": dish name, \"count\": count, price: price}\n        :return: True if successfully added, or False otherwise.\n        >>> order = Order()\n        >>> order.menu.append({\"dish\": \"dish1\", \"price\": 10, \"count\": 5})\n        >>> order.add_dish({\"dish\": \"dish1\", \"price\": 10, \"count\": 3})\n        True\n        \"\"\"\n        dish_name = dish[\"dish\"]\n        requested_count = dish[\"count\"]\n        \n        # Find the dish in menu\n        for menu_item in self.menu:\n            if menu_item[\"dish\"] == dish_name:\n                if menu_item[\"count\"] >= requested_count:\n                    # Add to selected dishes\n                    self.selected_dishes.append(dish)\n                    # Update menu count\n                    menu_item[\"count\"] -= requested_count\n                    return True\n                else:\n                    return False\n        return False\n\n    def calculate_total(self):\n        \"\"\"\n        Calculate the total price of dishes that have been ordered. Multiply the count, price and sales.\n        :return total: float, the final total price.\n        >>> order = Order()\n        >>> order.menu.append({\"dish\": \"dish1\", \"price\": 10, \"count\": 5})\n        >>> order.sales = {\"dish1\": 0.8}\n        >>> order.add_dish({\"dish\": \"dish1\", \"price\": 10, \"count\": 4})\n        True\n        >>> order.calculate_total()\n        32.0\n        \"\"\"\n        total = 0.0\n        for selected_dish in self.selected_dishes:\n            dish_name = selected_dish[\"dish\"]\n            price = selected_dish[\"price\"]\n            count = selected_dish[\"count\"]\n            \n            # Apply sales discount if available\n            sales_multiplier = self.sales.get(dish_name, 1.0)\n            total += price * count * sales_multiplier\n            \n        return total\n\n    def checkout(self):\n        \"\"\"\n        Check out the dished ordered. IF the self.selected_dishes is not empty, invoke the calculate_total\n        method to check out.\n        :return Flase if the self.selected_dishes is empty, or total(return value of calculate_total) otherwise.\n        >>> order = Order()\n        >>> order.menu.append({\"dish\": \"dish1\", \"price\": 10, \"count\": 5})\n        >>> order.sales = {\"dish1\": 0.8}\n        >>> order.add_dish({\"dish\": \"dish1\", \"price\": 10, \"count\": 4})\n        True\n        >>> order.checkout()\n        32.0\n        \"\"\"\n        if not self.selected_dishes:\n            return False\n        return self.calculate_total()",
+    "spec_only": "class Order:\n    \"\"\"\n    The class manages restaurant orders by allowing the addition of dishes, calculation of the total cost, and checkout.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the order management system\n        self.menu stores the dishes of resturant inventory\n        menu = [{\"dish\": dish name, \"price\": price, \"count\": count}, ...]\n        self.selected_dishes stores the dished selected by customer\n        selected_dish = {\"dish\": dish name, \"count\": count, price: price}\n        self.sales stores the sales of each dish\n        sales = {dish name: sales}\n        \"\"\"\n        self.menu = []\n        self.selected_dishes = []\n        self.sales = {}\n\n    def add_dish(self, dish):\n        \"\"\"\n        Check the self.menu and add into self.selected_dish if the dish count is valid.\n        And if the dish has successfully been added, change the count in self.menu.\n        :param dish: dict, the information of dish. dish = {\"dish\": dish name, \"count\": count, price: price}\n        :return: True if successfully added, or False otherwise.\n        \"\"\"\n        # Find the dish in menu\n        for menu_item in self.menu:\n            if menu_item[\"dish\"] == dish[\"dish\"]:\n                # Check if there's enough count in menu\n                if menu_item[\"count\"] >= dish[\"count\"]:\n                    # Add to selected dishes\n                    self.selected_dishes.append(dish)\n                    # Update menu count\n                    menu_item[\"count\"] -= dish[\"count\"]\n                    return True\n                else:\n                    return False\n        return False\n\n    def calculate_total(self):\n        \"\"\"\n        Calculate the total price of dishes that have been ordered. Multiply the count, price and sales.\n        :return total: float, the final total price.\n        \"\"\"\n        total = 0.0\n        for selected_dish in self.selected_dishes:\n            dish_name = selected_dish[\"dish\"]\n            count = selected_dish[\"count\"]\n            price = selected_dish[\"price\"]\n            \n            # Apply sales discount if available\n            sales_multiplier = self.sales.get(dish_name, 1.0)\n            \n            total += count * price * sales_multiplier\n        \n        return total\n\n    def checkout(self):\n        \"\"\"\n        Check out the dished ordered. IF the self.selected_dishes is not empty, invoke the calculate_total\n        method to check out.\n        :return Flase if the self.selected_dishes is empty, or total(return value of calculate_total) otherwise.\n        \"\"\"\n        if not self.selected_dishes:\n            return False\n        \n        return self.calculate_total()"
+  },
+  "cost": 0.05153100000000002,
+  "spec_only": {
+    "pass_rate": 0.6470588235294118,
+    "passed": 11,
+    "total": 17,
+    "per_test": {
+      "test_add_dish_1 PASSED [": "5%]",
+      "test_add_dish_2 PASSED [": "11%]",
+      "test_add_dish_3 PASSED [": "17%]",
+      "test_add_dish_4 PASSED [": "23%]",
+      "test_add_dish_5 PASSED [": "29%]",
+      "test_add_dish_6 FAILED [": "35%]",
+      "test_calculate_total_1 PASSED [": "41%]",
+      "test_calculate_total_2 PASSED [": "47%]",
+      "test_calculate_total_3 PASSED [": "52%]",
+      "test_calculate_total_4 PASSED [": "58%]",
+      "test_calculate_total_5 PASSED [": "64%]",
+      "test_checkout_1 FAILED [": "70%]",
+      "test_checkout_2 PASSED [": "76%]",
+      "test_checkout_3 FAILED [": "82%]",
+      "test_checkout_4 FAILED [": "88%]",
+      "test_checkout_5 FAILED [": "94%]",
+      "test_order FAILED": "[100%]"
+    }
+  }
+}

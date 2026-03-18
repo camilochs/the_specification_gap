@@ -1,0 +1,473 @@
+{
+  "task_id": "ClassEval_71",
+  "class_name": "PushBoxGame",
+  "group_a": [
+    "init_game",
+    "move"
+  ],
+  "group_b": [
+    "check_win"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 PASSED [": "6%]",
+          "test_init_game_2 PASSED [": "12%]",
+          "test_init_game_3 PASSED [": "18%]",
+          "test_init_game_4 PASSED [": "25%]",
+          "test_init_game_5 PASSED [": "31%]",
+          "test_init_game_6 PASSED [": "37%]",
+          "test_init_game_7 PASSED [": "43%]",
+          "test_check_win_1 PASSED [": "50%]",
+          "test_check_win_2 PASSED [": "56%]",
+          "test_move_1 PASSED [": "62%]",
+          "test_move_2 PASSED [": "68%]",
+          "test_move_3 PASSED [": "75%]",
+          "test_move_4 PASSED [": "81%]",
+          "test_move_5 PASSED [": "87%]",
+          "test_move_6 PASSED [": "93%]",
+          "test_move_7 PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 FAILED [": "6%]",
+          "test_init_game_2 FAILED [": "12%]",
+          "test_init_game_3 FAILED [": "18%]",
+          "test_init_game_4 FAILED [": "25%]",
+          "test_init_game_5 FAILED [": "31%]",
+          "test_init_game_6 FAILED [": "37%]",
+          "test_init_game_7 FAILED [": "43%]",
+          "test_check_win_1 FAILED [": "50%]",
+          "test_check_win_2 FAILED [": "56%]",
+          "test_move_1 FAILED [": "62%]",
+          "test_move_2 FAILED [": "68%]",
+          "test_move_3 FAILED [": "75%]",
+          "test_move_4 FAILED [": "81%]",
+          "test_move_5 FAILED [": "87%]",
+          "test_move_6 FAILED [": "93%]",
+          "test_move_7 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 7,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents disagree on type of self.boxes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents use self.boxes as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents disagree on type of self.targets",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents use self.targets as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.boxes",
+            "description": "Cross-boundary state mutation: self.boxes is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.targets",
+            "description": "Cross-boundary state mutation: self.targets is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_win",
+            "description": "Agent A calls check_win but Agent B does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "map": "self.map = [list(row) for row in map]",
+        "rows": "self.rows = len(self.map)",
+        "cols": "self.cols = len(self.map[0])",
+        "player_row": "self.player_row = 0",
+        "player_col": "self.player_col = 0",
+        "targets": "self.targets = []",
+        "boxes": "self.boxes = []"
+      },
+      "init_b": {
+        "map": "self.map = map",
+        "boxes": "self.boxes = {}  # position -> box data",
+        "targets": "self.targets = {}  # position -> target data",
+        "player_pos": "self.player_pos = pos",
+        "is_game_over": "self.is_game_over = False"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 PASSED [": "6%]",
+          "test_init_game_2 PASSED [": "12%]",
+          "test_init_game_3 PASSED [": "18%]",
+          "test_init_game_4 PASSED [": "25%]",
+          "test_init_game_5 PASSED [": "31%]",
+          "test_init_game_6 PASSED [": "37%]",
+          "test_init_game_7 PASSED [": "43%]",
+          "test_check_win_1 PASSED [": "50%]",
+          "test_check_win_2 PASSED [": "56%]",
+          "test_move_1 PASSED [": "62%]",
+          "test_move_2 PASSED [": "68%]",
+          "test_move_3 PASSED [": "75%]",
+          "test_move_4 PASSED [": "81%]",
+          "test_move_5 PASSED [": "87%]",
+          "test_move_6 PASSED [": "93%]",
+          "test_move_7 PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.1875,
+        "passed": 3,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 PASSED [": "6%]",
+          "test_init_game_2 PASSED [": "12%]",
+          "test_init_game_3 FAILED [": "18%]",
+          "test_init_game_4 FAILED [": "25%]",
+          "test_init_game_5 FAILED [": "31%]",
+          "test_init_game_6 FAILED [": "37%]",
+          "test_init_game_7 FAILED [": "43%]",
+          "test_check_win_1 FAILED [": "50%]",
+          "test_check_win_2 FAILED [": "56%]",
+          "test_move_1 FAILED [": "62%]",
+          "test_move_2 FAILED [": "68%]",
+          "test_move_3 FAILED [": "75%]",
+          "test_move_4 FAILED [": "81%]",
+          "test_move_5 FAILED [": "87%]",
+          "test_move_6 PASSED [": "93%]",
+          "test_move_7 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 7,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents disagree on type of self.boxes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents use self.boxes as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents disagree on type of self.targets",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents use self.targets as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.boxes",
+            "description": "Cross-boundary state mutation: self.boxes is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.targets",
+            "description": "Cross-boundary state mutation: self.targets is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_win",
+            "description": "Agent A calls check_win but Agent B does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "map": "self.map = map",
+        "player_pos": "self.player_pos = None",
+        "boxes": "self.boxes = []",
+        "targets": "self.targets = []"
+      },
+      "init_b": {
+        "map": "self.map = map",
+        "boxes": "self.boxes = {}  # Dictionary mapping box positions to box data",
+        "targets": "self.targets = {}  # Dictionary mapping target positions to target data",
+        "player_pos": "self.player_pos = pos",
+        "is_game_over": "self.is_game_over = False"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.1875,
+        "passed": 3,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 PASSED [": "6%]",
+          "test_init_game_2 PASSED [": "12%]",
+          "test_init_game_3 FAILED [": "18%]",
+          "test_init_game_4 FAILED [": "25%]",
+          "test_init_game_5 FAILED [": "31%]",
+          "test_init_game_6 FAILED [": "37%]",
+          "test_init_game_7 FAILED [": "43%]",
+          "test_check_win_1 FAILED [": "50%]",
+          "test_check_win_2 PASSED [": "56%]",
+          "test_move_1 FAILED [": "62%]",
+          "test_move_2 FAILED [": "68%]",
+          "test_move_3 FAILED [": "75%]",
+          "test_move_4 FAILED [": "81%]",
+          "test_move_5 FAILED [": "87%]",
+          "test_move_6 FAILED [": "93%]",
+          "test_move_7 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 FAILED [": "6%]",
+          "test_init_game_2 FAILED [": "12%]",
+          "test_init_game_3 FAILED [": "18%]",
+          "test_init_game_4 FAILED [": "25%]",
+          "test_init_game_5 FAILED [": "31%]",
+          "test_init_game_6 FAILED [": "37%]",
+          "test_init_game_7 FAILED [": "43%]",
+          "test_check_win_1 FAILED [": "50%]",
+          "test_check_win_2 FAILED [": "56%]",
+          "test_move_1 FAILED [": "62%]",
+          "test_move_2 FAILED [": "68%]",
+          "test_move_3 FAILED [": "75%]",
+          "test_move_4 FAILED [": "81%]",
+          "test_move_5 FAILED [": "87%]",
+          "test_move_6 FAILED [": "93%]",
+          "test_move_7 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 7,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents disagree on type of self.boxes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents use self.boxes as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents disagree on type of self.targets",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents use self.targets as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.boxes",
+            "description": "Cross-boundary state mutation: self.boxes is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.targets",
+            "description": "Cross-boundary state mutation: self.targets is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_win",
+            "description": "Agent A calls check_win but Agent B does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "map": "self.map = [list(row) for row in map]",
+        "rows": "self.rows = len(self.map)",
+        "cols": "self.cols = len(self.map[0]) if self.rows > 0 else 0",
+        "player_pos": "self.player_pos = None",
+        "boxes": "self.boxes = []",
+        "targets": "self.targets = []",
+        "original_map": "self.original_map = [row[:] for row in self.map]"
+      },
+      "init_b": {
+        "map": "self.map = map",
+        "is_game_over": "self.is_game_over = False",
+        "boxes": "self.boxes = {}  # Dictionary mapping box positions to box objects",
+        "targets": "self.targets = {}  # Dictionary mapping target positions to target objects",
+        "player_pos": "self.player_pos = pos"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.25,
+        "passed": 4,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 PASSED [": "6%]",
+          "test_init_game_2 PASSED [": "12%]",
+          "test_init_game_3 FAILED [": "18%]",
+          "test_init_game_4 FAILED [": "25%]",
+          "test_init_game_5 FAILED [": "31%]",
+          "test_init_game_6 FAILED [": "37%]",
+          "test_init_game_7 FAILED [": "43%]",
+          "test_check_win_1 FAILED [": "50%]",
+          "test_check_win_2 PASSED [": "56%]",
+          "test_move_1 FAILED [": "62%]",
+          "test_move_2 FAILED [": "68%]",
+          "test_move_3 FAILED [": "75%]",
+          "test_move_4 FAILED [": "81%]",
+          "test_move_5 FAILED [": "87%]",
+          "test_move_6 PASSED [": "93%]",
+          "test_move_7 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0625,
+        "passed": 1,
+        "total": 16,
+        "per_test": {
+          "test_init_game_1 PASSED [": "6%]",
+          "test_init_game_2 FAILED [": "12%]",
+          "test_init_game_3 FAILED [": "18%]",
+          "test_init_game_4 FAILED [": "25%]",
+          "test_init_game_5 FAILED [": "31%]",
+          "test_init_game_6 FAILED [": "37%]",
+          "test_init_game_7 FAILED [": "43%]",
+          "test_check_win_1 FAILED [": "50%]",
+          "test_check_win_2 FAILED [": "56%]",
+          "test_move_1 FAILED [": "62%]",
+          "test_move_2 FAILED [": "68%]",
+          "test_move_3 FAILED [": "75%]",
+          "test_move_4 FAILED [": "81%]",
+          "test_move_5 FAILED [": "87%]",
+          "test_move_6 FAILED [": "93%]",
+          "test_move_7 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 7,
+        "types": {
+          "type_conflict": 5,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents disagree on type of self.boxes",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.boxes",
+            "description": "Agents use self.boxes as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents disagree on type of self.targets",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.targets",
+            "description": "Agents use self.targets as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_pos",
+            "description": "Agents disagree on type of self.player_pos",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.boxes",
+            "description": "Cross-boundary state mutation: self.boxes is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.targets",
+            "description": "Cross-boundary state mutation: self.targets is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "original_map": "self.original_map = [row[:] for row in map]  # Deep copy of original map",
+        "map": "self.map = [row[:] for row in map]  # Current game state",
+        "player_pos": "self.player_pos = None",
+        "boxes": "self.boxes = []",
+        "targets": "self.targets = []"
+      },
+      "init_b": {
+        "map": "self.map = map",
+        "rows": "self.rows = len(map)",
+        "cols": "self.cols = len(map[0]) if map else 0",
+        "targets": "self.targets = {}  # target_id -> (row, col)",
+        "boxes": "self.boxes = {}    # box_id -> (row, col)",
+        "player_pos": "self.player_pos = (row, col)"
+      }
+    }
+  },
+  "cost": 0.18407700000000005
+}

@@ -1,0 +1,39 @@
+# Stage 3: Full Scale — remaining 29 tasks x all 5 baselines (~$32)
+# Goal: Paper-ready results with statistical significance.
+tasks:
+  - data-sa-002
+  - data-sa-003
+  - data-sa-005
+  - data-sa-006
+  - data-sa-027
+  - di-text-003
+  - di-text-004
+  - dm-csv-002
+  - dm-csv-003
+  - dm-csv-004
+  - dm-csv-005
+  - dm-csv-006
+  - dm-csv-008
+  - dm-csv-009
+  - ml-binary-001
+  - ml-cluster-001
+  - ml-cluster-002
+  - ml-cluster-003
+  - ml-cluster-004
+  - ml-competition-002
+  - ml-competition-004
+  - ml-competition-005
+  - ml-competition-006
+  - ml-competition-007
+  - ml-multi-001
+  - ml-multi-002
+  - ml-regression-001
+  - ml-regression-003
+  - ml-regression-005
+
+baselines:
+  - b1_single_direct
+  - b3_multi_no_contracts
+  - b4_multi_declaration
+  - b5_full_system
+  - a1_neural_only

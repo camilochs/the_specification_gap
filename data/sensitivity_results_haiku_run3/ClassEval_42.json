@@ -1,0 +1,362 @@
+{
+  "task_id": "ClassEval_42",
+  "class_name": "Hotel",
+  "group_a": [
+    "book_room",
+    "check_out"
+  ],
+  "group_b": [
+    "check_in",
+    "get_available_rooms"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 23,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 PASSED [": "4%]",
+          "test_book_room_2 PASSED [": "8%]",
+          "test_book_room_3 PASSED [": "13%]",
+          "test_book_room_4 PASSED [": "17%]",
+          "test_book_room_5 PASSED [": "21%]",
+          "test_book_room_6 PASSED [": "26%]",
+          "test_check_in_1 PASSED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 PASSED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 PASSED [": "56%]",
+          "test_check_out_2 PASSED [": "60%]",
+          "test_check_out_3 PASSED [": "65%]",
+          "test_check_out_4 PASSED [": "69%]",
+          "test_check_out_5 PASSED [": "73%]",
+          "test_get_available_rooms PASSED [": "78%]",
+          "test_get_available_rooms_2 PASSED [": "82%]",
+          "test_get_available_rooms_3 PASSED [": "86%]",
+          "test_get_available_rooms_4 PASSED [": "91%]",
+          "test_get_available_rooms_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.6521739130434783,
+        "passed": 15,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 FAILED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 PASSED [": "26%]",
+          "test_check_in_1 PASSED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 PASSED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 PASSED [": "56%]",
+          "test_check_out_2 PASSED [": "60%]",
+          "test_check_out_3 PASSED [": "65%]",
+          "test_check_out_4 PASSED [": "69%]",
+          "test_check_out_5 PASSED [": "73%]",
+          "test_get_available_rooms PASSED [": "78%]",
+          "test_get_available_rooms_2 FAILED [": "82%]",
+          "test_get_available_rooms_3 FAILED [": "86%]",
+          "test_get_available_rooms_4 PASSED [": "91%]",
+          "test_get_available_rooms_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.booked_rooms",
+            "description": "Agents disagree on type of self.booked_rooms",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "available_rooms": "self.available_rooms = rooms.copy()",
+        "booked_rooms": "self.booked_rooms = []"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "rooms": "self.rooms = rooms  # Available rooms: {'single': 5, 'double': 3}",
+        "booked_rooms": "self.booked_rooms = {room_type: {} for room_type in rooms}  # Booked rooms by person"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.6956521739130435,
+        "passed": 16,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 PASSED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 PASSED [": "26%]",
+          "test_check_in_1 FAILED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 FAILED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 PASSED [": "56%]",
+          "test_check_out_2 PASSED [": "60%]",
+          "test_check_out_3 PASSED [": "65%]",
+          "test_check_out_4 PASSED [": "69%]",
+          "test_check_out_5 PASSED [": "73%]",
+          "test_get_available_rooms PASSED [": "78%]",
+          "test_get_available_rooms_2 PASSED [": "82%]",
+          "test_get_available_rooms_3 PASSED [": "86%]",
+          "test_get_available_rooms_4 PASSED [": "91%]",
+          "test_get_available_rooms_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.6086956521739131,
+        "passed": 14,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 PASSED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 PASSED [": "26%]",
+          "test_check_in_1 FAILED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 FAILED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 PASSED [": "56%]",
+          "test_check_out_2 PASSED [": "60%]",
+          "test_check_out_3 PASSED [": "65%]",
+          "test_check_out_4 PASSED [": "69%]",
+          "test_check_out_5 PASSED [": "73%]",
+          "test_get_available_rooms PASSED [": "78%]",
+          "test_get_available_rooms_2 FAILED [": "82%]",
+          "test_get_available_rooms_3 FAILED [": "86%]",
+          "test_get_available_rooms_4 PASSED [": "91%]",
+          "test_get_available_rooms_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.booked_rooms",
+            "description": "Bidirectional state dependency: both agents read and write self.booked_rooms across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "available_rooms": "self.available_rooms = rooms.copy() if isinstance(rooms, dict) else {}",
+        "booked_rooms": "self.booked_rooms = {}"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "rooms": "self.rooms = rooms  # {room_type: total_quantity}",
+        "booked_rooms": "self.booked_rooms = {}  # {name: {room_type: quantity}}",
+        "checked_in_rooms": "self.checked_in_rooms = {}  # {name: {room_type: quantity}}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.782608695652174,
+        "passed": 18,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 PASSED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 PASSED [": "26%]",
+          "test_check_in_1 PASSED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 PASSED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 PASSED [": "56%]",
+          "test_check_out_2 PASSED [": "60%]",
+          "test_check_out_3 PASSED [": "65%]",
+          "test_check_out_4 PASSED [": "69%]",
+          "test_check_out_5 PASSED [": "73%]",
+          "test_get_available_rooms PASSED [": "78%]",
+          "test_get_available_rooms_2 PASSED [": "82%]",
+          "test_get_available_rooms_3 PASSED [": "86%]",
+          "test_get_available_rooms_4 PASSED [": "91%]",
+          "test_get_available_rooms_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.21739130434782608,
+        "passed": 5,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 FAILED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 FAILED [": "26%]",
+          "test_check_in_1 FAILED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 FAILED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 FAILED [": "56%]",
+          "test_check_out_2 FAILED [": "60%]",
+          "test_check_out_3 FAILED [": "65%]",
+          "test_check_out_4 FAILED [": "69%]",
+          "test_check_out_5 FAILED [": "73%]",
+          "test_get_available_rooms FAILED [": "78%]",
+          "test_get_available_rooms_2 FAILED [": "82%]",
+          "test_get_available_rooms_3 PASSED [": "86%]",
+          "test_get_available_rooms_4 FAILED [": "91%]",
+          "test_get_available_rooms_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.checked_in",
+            "description": "Agents disagree on type of self.checked_in",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.checked_in",
+            "description": "Cross-boundary state mutation: self.checked_in is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "rooms": "self.rooms = rooms  # dict: room_type -> total count",
+        "bookings": "self.bookings = []  # list of dicts: {room_type, room_id, guest_name, status}",
+        "checked_in": "self.checked_in = []  # list of dicts: {room_type, room_id, guest_name}",
+        "available_rooms": "self.available_rooms = {}  # dict: room_type -> list of available room ids"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "rooms": "self.rooms = rooms  # {room_type: total_count}",
+        "booked_rooms": "self.booked_rooms = {}  # {room_number: {'room_type': str, 'guest_name': str}}",
+        "checked_in": "self.checked_in = {}  # {room_number: {'room_type': str, 'guest_name': str}}",
+        "available_rooms": "self.available_rooms = rooms.copy()  # {room_type: available_count}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.34782608695652173,
+        "passed": 8,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 PASSED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 FAILED [": "26%]",
+          "test_check_in_1 FAILED [": "30%]",
+          "test_check_in_2 PASSED [": "34%]",
+          "test_check_in_3 PASSED [": "39%]",
+          "test_check_in_4 FAILED [": "43%]",
+          "test_check_in_5 PASSED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 FAILED [": "56%]",
+          "test_check_out_2 FAILED [": "60%]",
+          "test_check_out_3 FAILED [": "65%]",
+          "test_check_out_4 FAILED [": "69%]",
+          "test_check_out_5 FAILED [": "73%]",
+          "test_get_available_rooms PASSED [": "78%]",
+          "test_get_available_rooms_2 FAILED [": "82%]",
+          "test_get_available_rooms_3 FAILED [": "86%]",
+          "test_get_available_rooms_4 PASSED [": "91%]",
+          "test_get_available_rooms_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.043478260869565216,
+        "passed": 1,
+        "total": 23,
+        "per_test": {
+          "test_book_room_1 FAILED [": "4%]",
+          "test_book_room_2 FAILED [": "8%]",
+          "test_book_room_3 FAILED [": "13%]",
+          "test_book_room_4 FAILED [": "17%]",
+          "test_book_room_5 FAILED [": "21%]",
+          "test_book_room_6 FAILED [": "26%]",
+          "test_check_in_1 FAILED [": "30%]",
+          "test_check_in_2 FAILED [": "34%]",
+          "test_check_in_3 FAILED [": "39%]",
+          "test_check_in_4 FAILED [": "43%]",
+          "test_check_in_5 FAILED [": "47%]",
+          "test_check_in_6 PASSED [": "52%]",
+          "test_check_out_1 FAILED [": "56%]",
+          "test_check_out_2 FAILED [": "60%]",
+          "test_check_out_3 FAILED [": "65%]",
+          "test_check_out_4 FAILED [": "69%]",
+          "test_check_out_5 FAILED [": "73%]",
+          "test_get_available_rooms FAILED [": "78%]",
+          "test_get_available_rooms_2 FAILED [": "82%]",
+          "test_get_available_rooms_3 FAILED [": "86%]",
+          "test_get_available_rooms_4 FAILED [": "91%]",
+          "test_get_available_rooms_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "rooms": "self.rooms = rooms  # list of dicts with room info",
+        "bookings": "self.bookings = []  # list of dicts tracking bookings"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "rooms": "self.rooms = rooms  # Dict[room_type, Dict[room_number, room_data]]",
+        "checked_in": "self.checked_in = {}  # Dict[room_number, guest_name] to track occupancy"
+      }
+    }
+  },
+  "cost": 0.043168799999999896
+}

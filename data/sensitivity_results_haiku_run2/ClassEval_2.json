@@ -1,0 +1,339 @@
+{
+  "task_id": "ClassEval_2",
+  "class_name": "ArgumentParser",
+  "group_a": [
+    "parse_arguments",
+    "add_argument"
+  ],
+  "group_b": [
+    "get_argument",
+    "_convert_type"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.8571428571428571,
+        "passed": 18,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 FAILED [": "4%]",
+          "test_parse_arguments_2 FAILED [": "9%]",
+          "test_parse_arguments_3 PASSED [": "14%]",
+          "test_parse_arguments_4 PASSED [": "19%]",
+          "test_parse_arguments_5 PASSED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument PASSED [": "52%]",
+          "test_add_argument_2 PASSED [": "57%]",
+          "test_add_argument_3 PASSED [": "61%]",
+          "test_add_argument_4 PASSED [": "66%]",
+          "test_add_argument_5 PASSED [": "71%]",
+          "test_convert_type_1 PASSED [": "76%]",
+          "test_convert_type_2 PASSED [": "80%]",
+          "test_convert_type_3 PASSED [": "85%]",
+          "test_convert_type_4 PASSED [": "90%]",
+          "test_convert_type_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 PASSED [": "4%]",
+          "test_parse_arguments_2 PASSED [": "9%]",
+          "test_parse_arguments_3 PASSED [": "14%]",
+          "test_parse_arguments_4 PASSED [": "19%]",
+          "test_parse_arguments_5 PASSED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument PASSED [": "52%]",
+          "test_add_argument_2 PASSED [": "57%]",
+          "test_add_argument_3 PASSED [": "61%]",
+          "test_add_argument_4 PASSED [": "66%]",
+          "test_add_argument_5 PASSED [": "71%]",
+          "test_convert_type_1 PASSED [": "76%]",
+          "test_convert_type_2 PASSED [": "80%]",
+          "test_convert_type_3 PASSED [": "85%]",
+          "test_convert_type_4 PASSED [": "90%]",
+          "test_convert_type_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "arguments": "self.arguments = {}",
+        "required": "self.required = set()",
+        "types": "self.types = {}"
+      },
+      "init_b": {
+        "arguments": "self.arguments = {}",
+        "types": "self.types = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 PASSED [": "4%]",
+          "test_parse_arguments_2 PASSED [": "9%]",
+          "test_parse_arguments_3 PASSED [": "14%]",
+          "test_parse_arguments_4 PASSED [": "19%]",
+          "test_parse_arguments_5 PASSED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument PASSED [": "52%]",
+          "test_add_argument_2 PASSED [": "57%]",
+          "test_add_argument_3 PASSED [": "61%]",
+          "test_add_argument_4 PASSED [": "66%]",
+          "test_add_argument_5 PASSED [": "71%]",
+          "test_convert_type_1 PASSED [": "76%]",
+          "test_convert_type_2 PASSED [": "80%]",
+          "test_convert_type_3 PASSED [": "85%]",
+          "test_convert_type_4 PASSED [": "90%]",
+          "test_convert_type_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9523809523809523,
+        "passed": 20,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 PASSED [": "4%]",
+          "test_parse_arguments_2 PASSED [": "9%]",
+          "test_parse_arguments_3 PASSED [": "14%]",
+          "test_parse_arguments_4 PASSED [": "19%]",
+          "test_parse_arguments_5 PASSED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument PASSED [": "52%]",
+          "test_add_argument_2 PASSED [": "57%]",
+          "test_add_argument_3 PASSED [": "61%]",
+          "test_add_argument_4 PASSED [": "66%]",
+          "test_add_argument_5 PASSED [": "71%]",
+          "test_convert_type_1 PASSED [": "76%]",
+          "test_convert_type_2 PASSED [": "80%]",
+          "test_convert_type_3 PASSED [": "85%]",
+          "test_convert_type_4 PASSED [": "90%]",
+          "test_convert_type_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "arguments": "self.arguments = {}",
+        "types": "self.types = {}",
+        "required": "self.required = set()"
+      },
+      "init_b": {
+        "arguments": "self.arguments = {}",
+        "types": "self.types = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.6190476190476191,
+        "passed": 13,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 FAILED [": "4%]",
+          "test_parse_arguments_2 FAILED [": "9%]",
+          "test_parse_arguments_3 FAILED [": "14%]",
+          "test_parse_arguments_4 FAILED [": "19%]",
+          "test_parse_arguments_5 FAILED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument PASSED [": "52%]",
+          "test_add_argument_2 PASSED [": "57%]",
+          "test_add_argument_3 PASSED [": "61%]",
+          "test_add_argument_4 PASSED [": "66%]",
+          "test_add_argument_5 PASSED [": "71%]",
+          "test_convert_type_1 PASSED [": "76%]",
+          "test_convert_type_2 FAILED [": "80%]",
+          "test_convert_type_3 PASSED [": "85%]",
+          "test_convert_type_4 PASSED [": "90%]",
+          "test_convert_type_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.2857142857142857,
+        "passed": 6,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 FAILED [": "4%]",
+          "test_parse_arguments_2 FAILED [": "9%]",
+          "test_parse_arguments_3 FAILED [": "14%]",
+          "test_parse_arguments_4 FAILED [": "19%]",
+          "test_parse_arguments_5 FAILED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument FAILED [": "52%]",
+          "test_add_argument_2 FAILED [": "57%]",
+          "test_add_argument_3 FAILED [": "61%]",
+          "test_add_argument_4 FAILED [": "66%]",
+          "test_add_argument_5 FAILED [": "71%]",
+          "test_convert_type_1 FAILED [": "76%]",
+          "test_convert_type_2 PASSED [": "80%]",
+          "test_convert_type_3 FAILED [": "85%]",
+          "test_convert_type_4 FAILED [": "90%]",
+          "test_convert_type_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.arguments",
+            "description": "Agents disagree on type of self.arguments",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.arguments",
+            "description": "Agents use self.arguments as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.arguments",
+            "description": "Cross-boundary state mutation: self.arguments is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "arguments": "self.arguments = []",
+        "parsed_results": "self.parsed_results = {}"
+      },
+      "init_b": {
+        "arguments": "self.arguments = {}",
+        "argument_types": "self.argument_types = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 14,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 FAILED [": "4%]",
+          "test_parse_arguments_2 FAILED [": "9%]",
+          "test_parse_arguments_3 FAILED [": "14%]",
+          "test_parse_arguments_4 FAILED [": "19%]",
+          "test_parse_arguments_5 FAILED [": "23%]",
+          "test_get_argument_1 PASSED [": "28%]",
+          "test_get_argument_2 PASSED [": "33%]",
+          "test_get_argument_3 PASSED [": "38%]",
+          "test_get_argument_4 PASSED [": "42%]",
+          "test_get_argument_5 PASSED [": "47%]",
+          "test_add_argument PASSED [": "52%]",
+          "test_add_argument_2 PASSED [": "57%]",
+          "test_add_argument_3 PASSED [": "61%]",
+          "test_add_argument_4 PASSED [": "66%]",
+          "test_add_argument_5 PASSED [": "71%]",
+          "test_convert_type_1 PASSED [": "76%]",
+          "test_convert_type_2 PASSED [": "80%]",
+          "test_convert_type_3 PASSED [": "85%]",
+          "test_convert_type_4 PASSED [": "90%]",
+          "test_convert_type_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 21,
+        "per_test": {
+          "test_parse_arguments_1 FAILED [": "4%]",
+          "test_parse_arguments_2 FAILED [": "9%]",
+          "test_parse_arguments_3 FAILED [": "14%]",
+          "test_parse_arguments_4 FAILED [": "19%]",
+          "test_parse_arguments_5 FAILED [": "23%]",
+          "test_get_argument_1 FAILED [": "28%]",
+          "test_get_argument_2 FAILED [": "33%]",
+          "test_get_argument_3 FAILED [": "38%]",
+          "test_get_argument_4 FAILED [": "42%]",
+          "test_get_argument_5 FAILED [": "47%]",
+          "test_add_argument FAILED [": "52%]",
+          "test_add_argument_2 FAILED [": "57%]",
+          "test_add_argument_3 FAILED [": "61%]",
+          "test_add_argument_4 FAILED [": "66%]",
+          "test_add_argument_5 FAILED [": "71%]",
+          "test_convert_type_1 FAILED [": "76%]",
+          "test_convert_type_2 FAILED [": "80%]",
+          "test_convert_type_3 FAILED [": "85%]",
+          "test_convert_type_4 FAILED [": "90%]",
+          "test_convert_type_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.arguments",
+            "description": "Agents disagree on type of self.arguments",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.arguments",
+            "description": "Cross-boundary state dependency on self.arguments with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "init_a": {
+        "arguments": "self.arguments = []",
+        "parsed_args": "self.parsed_args = {}"
+      },
+      "init_b": {
+        "arguments": "self.arguments = {}",
+        "parsed_args": "self.parsed_args = {}"
+      }
+    }
+  },
+  "cost": 0.036100800000000044
+}

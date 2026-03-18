@@ -1,0 +1,593 @@
+{
+  "task_id": "ClassEval_61",
+  "class_name": "MusicPlayer",
+  "group_a": [
+    "add_song",
+    "play",
+    "switch_song",
+    "set_volume"
+  ],
+  "group_b": [
+    "remove_song",
+    "stop",
+    "previous_song",
+    "shuffle"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.8809523809523809,
+        "passed": 37,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song PASSED [": "14%]",
+          "test_remove_song2 PASSED [": "16%]",
+          "test_remove_song3 PASSED [": "19%]",
+          "test_remove_song4 PASSED [": "21%]",
+          "test_remove_song5 PASSED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play PASSED [": "28%]",
+          "test_play_2 FAILED [": "30%]",
+          "test_play_3 PASSED [": "33%]",
+          "test_play_4 FAILED [": "35%]",
+          "test_play_5 PASSED [": "38%]",
+          "test_stop PASSED [": "40%]",
+          "test_stop_2 PASSED [": "42%]",
+          "test_stop_3 PASSED [": "45%]",
+          "test_stop_4 PASSED [": "47%]",
+          "test_stop_5 PASSED [": "50%]",
+          "test_switch_song PASSED [": "52%]",
+          "test_switch_song2 PASSED [": "54%]",
+          "test_switch_song3 PASSED [": "57%]",
+          "test_switch_song4 PASSED [": "59%]",
+          "test_switch_song5 PASSED [": "61%]",
+          "test_previous_song PASSED [": "64%]",
+          "test_previous_song2 PASSED [": "66%]",
+          "test_previous_song3 PASSED [": "69%]",
+          "test_previous_song4 PASSED [": "71%]",
+          "test_previous_song5 PASSED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 PASSED [": "83%]",
+          "test_set_volume5 PASSED [": "85%]",
+          "test_shuffle PASSED [": "88%]",
+          "test_shuffle_2 PASSED [": "90%]",
+          "test_shuffle_3 PASSED [": "92%]",
+          "test_shuffle_4 PASSED [": "95%]",
+          "test_shuffle_5 PASSED [": "97%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.8333333333333334,
+        "passed": 35,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song PASSED [": "14%]",
+          "test_remove_song2 PASSED [": "16%]",
+          "test_remove_song3 PASSED [": "19%]",
+          "test_remove_song4 PASSED [": "21%]",
+          "test_remove_song5 PASSED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play PASSED [": "28%]",
+          "test_play_2 FAILED [": "30%]",
+          "test_play_3 PASSED [": "33%]",
+          "test_play_4 FAILED [": "35%]",
+          "test_play_5 PASSED [": "38%]",
+          "test_stop PASSED [": "40%]",
+          "test_stop_2 PASSED [": "42%]",
+          "test_stop_3 PASSED [": "45%]",
+          "test_stop_4 PASSED [": "47%]",
+          "test_stop_5 PASSED [": "50%]",
+          "test_switch_song FAILED [": "52%]",
+          "test_switch_song2 PASSED [": "54%]",
+          "test_switch_song3 PASSED [": "57%]",
+          "test_switch_song4 PASSED [": "59%]",
+          "test_switch_song5 PASSED [": "61%]",
+          "test_previous_song PASSED [": "64%]",
+          "test_previous_song2 PASSED [": "66%]",
+          "test_previous_song3 PASSED [": "69%]",
+          "test_previous_song4 PASSED [": "71%]",
+          "test_previous_song5 PASSED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 PASSED [": "83%]",
+          "test_set_volume5 PASSED [": "85%]",
+          "test_shuffle PASSED [": "88%]",
+          "test_shuffle_2 PASSED [": "90%]",
+          "test_shuffle_3 PASSED [": "92%]",
+          "test_shuffle_4 PASSED [": "95%]",
+          "test_shuffle_5 PASSED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 5,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 3
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents disagree on type of self.playlist",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents use self.playlist as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.current_index",
+            "description": "Bidirectional state dependency: both agents read and write self.current_index across boundary",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.playlist",
+            "description": "Cross-boundary state mutation: self.playlist is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.current_song",
+            "description": "Bidirectional state dependency: both agents read and write self.current_song across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "playlist": "self.playlist = []",
+        "current_song": "self.current_song = None",
+        "volume": "self.volume = 50",
+        "current_index": "self.current_index = -1"
+      },
+      "init_b": {
+        "playlist": "self.playlist = {}  # Dictionary to store songs: {song_id: song_name}",
+        "current_song": "self.current_song = None",
+        "is_playing": "self.is_playing = False",
+        "volume": "self.volume = 50",
+        "current_index": "self.current_index = -1",
+        "song_list": "self.song_list = []  # List to maintain order of songs"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.8809523809523809,
+        "passed": 37,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song PASSED [": "14%]",
+          "test_remove_song2 PASSED [": "16%]",
+          "test_remove_song3 PASSED [": "19%]",
+          "test_remove_song4 PASSED [": "21%]",
+          "test_remove_song5 PASSED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play PASSED [": "28%]",
+          "test_play_2 FAILED [": "30%]",
+          "test_play_3 PASSED [": "33%]",
+          "test_play_4 FAILED [": "35%]",
+          "test_play_5 PASSED [": "38%]",
+          "test_stop PASSED [": "40%]",
+          "test_stop_2 PASSED [": "42%]",
+          "test_stop_3 PASSED [": "45%]",
+          "test_stop_4 PASSED [": "47%]",
+          "test_stop_5 PASSED [": "50%]",
+          "test_switch_song PASSED [": "52%]",
+          "test_switch_song2 PASSED [": "54%]",
+          "test_switch_song3 PASSED [": "57%]",
+          "test_switch_song4 PASSED [": "59%]",
+          "test_switch_song5 PASSED [": "61%]",
+          "test_previous_song PASSED [": "64%]",
+          "test_previous_song2 PASSED [": "66%]",
+          "test_previous_song3 PASSED [": "69%]",
+          "test_previous_song4 PASSED [": "71%]",
+          "test_previous_song5 PASSED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 PASSED [": "83%]",
+          "test_set_volume5 PASSED [": "85%]",
+          "test_shuffle PASSED [": "88%]",
+          "test_shuffle_2 PASSED [": "90%]",
+          "test_shuffle_3 PASSED [": "92%]",
+          "test_shuffle_4 PASSED [": "95%]",
+          "test_shuffle_5 PASSED [": "97%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.38095238095238093,
+        "passed": 16,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song FAILED [": "14%]",
+          "test_remove_song2 FAILED [": "16%]",
+          "test_remove_song3 FAILED [": "19%]",
+          "test_remove_song4 FAILED [": "21%]",
+          "test_remove_song5 FAILED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play PASSED [": "28%]",
+          "test_play_2 FAILED [": "30%]",
+          "test_play_3 FAILED [": "33%]",
+          "test_play_4 PASSED [": "35%]",
+          "test_play_5 PASSED [": "38%]",
+          "test_stop FAILED [": "40%]",
+          "test_stop_2 FAILED [": "42%]",
+          "test_stop_3 PASSED [": "45%]",
+          "test_stop_4 FAILED [": "47%]",
+          "test_stop_5 FAILED [": "50%]",
+          "test_switch_song PASSED [": "52%]",
+          "test_switch_song2 FAILED [": "54%]",
+          "test_switch_song3 FAILED [": "57%]",
+          "test_switch_song4 FAILED [": "59%]",
+          "test_switch_song5 PASSED [": "61%]",
+          "test_previous_song FAILED [": "64%]",
+          "test_previous_song2 FAILED [": "66%]",
+          "test_previous_song3 FAILED [": "69%]",
+          "test_previous_song4 FAILED [": "71%]",
+          "test_previous_song5 PASSED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 PASSED [": "83%]",
+          "test_set_volume5 PASSED [": "85%]",
+          "test_shuffle FAILED [": "88%]",
+          "test_shuffle_2 PASSED [": "90%]",
+          "test_shuffle_3 FAILED [": "92%]",
+          "test_shuffle_4 FAILED [": "95%]",
+          "test_shuffle_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents disagree on type of self.playlist",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents use self.playlist as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.playlist",
+            "description": "Cross-boundary state mutation: self.playlist is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "playlist": "self.playlist = []",
+        "current_index": "self.current_index = 0",
+        "volume": "self.volume = 50",
+        "is_playing": "self.is_playing = False"
+      },
+      "init_b": {
+        "playlist": "self.playlist = {}  # Dictionary to store songs: {song_name: song_data}",
+        "current_song": "self.current_song = None",
+        "is_playing": "self.is_playing = False",
+        "volume": "self.volume = 50",
+        "current_index": "self.current_index = 0"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5476190476190477,
+        "passed": 23,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song PASSED [": "14%]",
+          "test_remove_song2 FAILED [": "16%]",
+          "test_remove_song3 FAILED [": "19%]",
+          "test_remove_song4 PASSED [": "21%]",
+          "test_remove_song5 PASSED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play FAILED [": "28%]",
+          "test_play_2 PASSED [": "30%]",
+          "test_play_3 FAILED [": "33%]",
+          "test_play_4 FAILED [": "35%]",
+          "test_play_5 FAILED [": "38%]",
+          "test_stop PASSED [": "40%]",
+          "test_stop_2 PASSED [": "42%]",
+          "test_stop_3 PASSED [": "45%]",
+          "test_stop_4 PASSED [": "47%]",
+          "test_stop_5 PASSED [": "50%]",
+          "test_switch_song FAILED [": "52%]",
+          "test_switch_song2 FAILED [": "54%]",
+          "test_switch_song3 FAILED [": "57%]",
+          "test_switch_song4 PASSED [": "59%]",
+          "test_switch_song5 PASSED [": "61%]",
+          "test_previous_song FAILED [": "64%]",
+          "test_previous_song2 FAILED [": "66%]",
+          "test_previous_song3 FAILED [": "69%]",
+          "test_previous_song4 PASSED [": "71%]",
+          "test_previous_song5 PASSED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 PASSED [": "83%]",
+          "test_set_volume5 PASSED [": "85%]",
+          "test_shuffle PASSED [": "88%]",
+          "test_shuffle_2 PASSED [": "90%]",
+          "test_shuffle_3 FAILED [": "92%]",
+          "test_shuffle_4 FAILED [": "95%]",
+          "test_shuffle_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.4523809523809524,
+        "passed": 19,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song FAILED [": "14%]",
+          "test_remove_song2 FAILED [": "16%]",
+          "test_remove_song3 FAILED [": "19%]",
+          "test_remove_song4 FAILED [": "21%]",
+          "test_remove_song5 FAILED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play PASSED [": "28%]",
+          "test_play_2 PASSED [": "30%]",
+          "test_play_3 FAILED [": "33%]",
+          "test_play_4 PASSED [": "35%]",
+          "test_play_5 PASSED [": "38%]",
+          "test_stop FAILED [": "40%]",
+          "test_stop_2 FAILED [": "42%]",
+          "test_stop_3 PASSED [": "45%]",
+          "test_stop_4 FAILED [": "47%]",
+          "test_stop_5 FAILED [": "50%]",
+          "test_switch_song PASSED [": "52%]",
+          "test_switch_song2 FAILED [": "54%]",
+          "test_switch_song3 FAILED [": "57%]",
+          "test_switch_song4 FAILED [": "59%]",
+          "test_switch_song5 PASSED [": "61%]",
+          "test_previous_song FAILED [": "64%]",
+          "test_previous_song2 PASSED [": "66%]",
+          "test_previous_song3 FAILED [": "69%]",
+          "test_previous_song4 PASSED [": "71%]",
+          "test_previous_song5 PASSED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 PASSED [": "83%]",
+          "test_set_volume5 PASSED [": "85%]",
+          "test_shuffle FAILED [": "88%]",
+          "test_shuffle_2 PASSED [": "90%]",
+          "test_shuffle_3 FAILED [": "92%]",
+          "test_shuffle_4 FAILED [": "95%]",
+          "test_shuffle_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents disagree on type of self.playlist",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents use self.playlist as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.playlist",
+            "description": "Cross-boundary state mutation: self.playlist is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "playlist": "self.playlist = []",
+        "current_index": "self.current_index = 0",
+        "volume": "self.volume = 50",
+        "is_playing": "self.is_playing = False"
+      },
+      "init_b": {
+        "playlist": "self.playlist = {}  # Dictionary mapping song identifiers to song data",
+        "current_song": "self.current_song = None",
+        "is_playing": "self.is_playing = False",
+        "volume": "self.volume = 50",
+        "current_index": "self.current_index = 0",
+        "song_order": "self.song_order = []  # List to maintain order of songs for navigation"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.2619047619047619,
+        "passed": 11,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song PASSED [": "14%]",
+          "test_remove_song2 PASSED [": "16%]",
+          "test_remove_song3 PASSED [": "19%]",
+          "test_remove_song4 PASSED [": "21%]",
+          "test_remove_song5 PASSED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play FAILED [": "28%]",
+          "test_play_2 FAILED [": "30%]",
+          "test_play_3 FAILED [": "33%]",
+          "test_play_4 FAILED [": "35%]",
+          "test_play_5 FAILED [": "38%]",
+          "test_stop FAILED [": "40%]",
+          "test_stop_2 FAILED [": "42%]",
+          "test_stop_3 FAILED [": "45%]",
+          "test_stop_4 FAILED [": "47%]",
+          "test_stop_5 FAILED [": "50%]",
+          "test_switch_song FAILED [": "52%]",
+          "test_switch_song2 FAILED [": "54%]",
+          "test_switch_song3 FAILED [": "57%]",
+          "test_switch_song4 FAILED [": "59%]",
+          "test_switch_song5 FAILED [": "61%]",
+          "test_previous_song FAILED [": "64%]",
+          "test_previous_song2 FAILED [": "66%]",
+          "test_previous_song3 FAILED [": "69%]",
+          "test_previous_song4 FAILED [": "71%]",
+          "test_previous_song5 FAILED [": "73%]",
+          "test_set_volume FAILED [": "76%]",
+          "test_set_volume2 FAILED [": "78%]",
+          "test_set_volume3 FAILED [": "80%]",
+          "test_set_volume4 FAILED [": "83%]",
+          "test_set_volume5 FAILED [": "85%]",
+          "test_shuffle FAILED [": "88%]",
+          "test_shuffle_2 FAILED [": "90%]",
+          "test_shuffle_3 FAILED [": "92%]",
+          "test_shuffle_4 FAILED [": "95%]",
+          "test_shuffle_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.30952380952380953,
+        "passed": 13,
+        "total": 42,
+        "per_test": {
+          "test_add_song PASSED [": "2%]",
+          "test_add_song2 PASSED [": "4%]",
+          "test_add_song3 PASSED [": "7%]",
+          "test_add_song4 PASSED [": "9%]",
+          "test_add_song5 PASSED [": "11%]",
+          "test_remove_song FAILED [": "14%]",
+          "test_remove_song2 FAILED [": "16%]",
+          "test_remove_song3 FAILED [": "19%]",
+          "test_remove_song4 FAILED [": "21%]",
+          "test_remove_song5 FAILED [": "23%]",
+          "test_remove_song6 PASSED [": "26%]",
+          "test_play PASSED [": "28%]",
+          "test_play_2 PASSED [": "30%]",
+          "test_play_3 FAILED [": "33%]",
+          "test_play_4 PASSED [": "35%]",
+          "test_play_5 PASSED [": "38%]",
+          "test_stop FAILED [": "40%]",
+          "test_stop_2 FAILED [": "42%]",
+          "test_stop_3 FAILED [": "45%]",
+          "test_stop_4 FAILED [": "47%]",
+          "test_stop_5 FAILED [": "50%]",
+          "test_switch_song FAILED [": "52%]",
+          "test_switch_song2 FAILED [": "54%]",
+          "test_switch_song3 FAILED [": "57%]",
+          "test_switch_song4 FAILED [": "59%]",
+          "test_switch_song5 FAILED [": "61%]",
+          "test_previous_song FAILED [": "64%]",
+          "test_previous_song2 FAILED [": "66%]",
+          "test_previous_song3 FAILED [": "69%]",
+          "test_previous_song4 FAILED [": "71%]",
+          "test_previous_song5 FAILED [": "73%]",
+          "test_set_volume PASSED [": "76%]",
+          "test_set_volume2 PASSED [": "78%]",
+          "test_set_volume3 PASSED [": "80%]",
+          "test_set_volume4 FAILED [": "83%]",
+          "test_set_volume5 FAILED [": "85%]",
+          "test_shuffle FAILED [": "88%]",
+          "test_shuffle_2 FAILED [": "90%]",
+          "test_shuffle_3 FAILED [": "92%]",
+          "test_shuffle_4 FAILED [": "95%]",
+          "test_shuffle_5 FAILED [": "97%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents disagree on type of self.playlist",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.playlist",
+            "description": "Agents use self.playlist as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.playlist",
+            "description": "Cross-boundary state mutation: self.playlist is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "playlist": "self.playlist = []",
+        "current_index": "self.current_index = 0",
+        "is_playing": "self.is_playing = False",
+        "volume": "self.volume = 50"
+      },
+      "init_b": {
+        "playlist": "self.playlist = {}  # Maps song_id to song data",
+        "current_song": "self.current_song = None",
+        "is_playing": "self.is_playing = False",
+        "song_counter": "self.song_counter = 0",
+        "play_history": "self.play_history = []"
+      }
+    }
+  },
+  "cost": 0.03543999999999998
+}

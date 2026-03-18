@@ -1,0 +1,316 @@
+{
+  "task_id": "ClassEval_65",
+  "class_name": "NumberWordFormatter",
+  "group_a": [
+    "format",
+    "trans_two",
+    "parse_more"
+  ],
+  "group_b": [
+    "format_string",
+    "trans_three"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.8928571428571429,
+        "passed": 25,
+        "total": 28,
+        "per_test": {
+          "test_format_1 PASSED [": "3%]",
+          "test_format_2 PASSED [": "7%]",
+          "test_format_3 PASSED [": "10%]",
+          "test_format_4 FAILED [": "14%]",
+          "test_format_5 PASSED [": "17%]",
+          "test_format_6 FAILED [": "21%]",
+          "test_format_string_1 PASSED [": "25%]",
+          "test_format_string_2 PASSED [": "28%]",
+          "test_format_string_3 PASSED [": "32%]",
+          "test_format_string_4 FAILED [": "35%]",
+          "test_format_string_5 PASSED [": "39%]",
+          "test_format_string_6 PASSED [": "42%]",
+          "test_trans_two_1 PASSED [": "46%]",
+          "test_trans_two_2 PASSED [": "50%]",
+          "test_trans_two_3 PASSED [": "53%]",
+          "test_trans_two_4 PASSED [": "57%]",
+          "test_trans_two_5 PASSED [": "60%]",
+          "test_trans_two_6 PASSED [": "64%]",
+          "test_trans_three_1 PASSED [": "67%]",
+          "test_trans_three_2 PASSED [": "71%]",
+          "test_trans_three_3 PASSED [": "75%]",
+          "test_trans_three_4 PASSED [": "78%]",
+          "test_trans_three_5 PASSED [": "82%]",
+          "test_parse_more_1 PASSED [": "85%]",
+          "test_parse_more_2 PASSED [": "89%]",
+          "test_parse_more_3 PASSED [": "92%]",
+          "test_parse_more_4 PASSED [": "96%]",
+          "test_NumberWordFormatter PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmp_r7j76tw.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 3
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.teens",
+            "description": "Agents disagree on type of self.teens",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.ones",
+            "description": "Agents disagree on type of self.ones",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.tens",
+            "description": "Agents disagree on type of self.tens",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "ones": "self.ones = [\"\", \"ONE\", \"TWO\", \"THREE\", \"FOUR\", \"FIVE\", \"SIX\", \"SEVEN\", \"EIGHT\", \"NINE\"]",
+        "teens": "self.teens = [\"TEN\", \"ELEVEN\", \"TWELVE\", \"THIRTEEN\", \"FOURTEEN\", \"FIFTEEN\",",
+        "tens": "self.tens = [\"\", \"\", \"TWENTY\", \"THIRTY\", \"FORTY\", \"FIFTY\", \"SIXTY\", \"SEVENTY\", \"EIGHTY\", \"NINETY\"]",
+        "magnitudes": "self.magnitudes = [\"\", \"THOUSAND\", \"MILLION\", \"BILLION\", \"TRILLION\"]"
+      },
+      "init_b": {
+        "ones": "self.ones = {",
+        "tens": "self.tens = {",
+        "teens": "self.teens = {",
+        "scales": "self.scales = {"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "per_test": {
+          "test_format_1 FAILED [": "3%]",
+          "test_format_2 FAILED [": "7%]",
+          "test_format_3 FAILED [": "10%]",
+          "test_format_4 FAILED [": "14%]",
+          "test_format_5 FAILED [": "17%]",
+          "test_format_6 FAILED [": "21%]",
+          "test_format_string_1 FAILED [": "25%]",
+          "test_format_string_2 FAILED [": "28%]",
+          "test_format_string_3 FAILED [": "32%]",
+          "test_format_string_4 FAILED [": "35%]",
+          "test_format_string_5 FAILED [": "39%]",
+          "test_format_string_6 FAILED [": "42%]",
+          "test_trans_two_1 PASSED [": "46%]",
+          "test_trans_two_2 PASSED [": "50%]",
+          "test_trans_two_3 PASSED [": "53%]",
+          "test_trans_two_4 PASSED [": "57%]",
+          "test_trans_two_5 PASSED [": "60%]",
+          "test_trans_two_6 PASSED [": "64%]",
+          "test_trans_three_1 FAILED [": "67%]",
+          "test_trans_three_2 PASSED [": "71%]",
+          "test_trans_three_3 PASSED [": "75%]",
+          "test_trans_three_4 PASSED [": "78%]",
+          "test_trans_three_5 PASSED [": "82%]",
+          "test_parse_more_1 PASSED [": "85%]",
+          "test_parse_more_2 PASSED [": "89%]",
+          "test_parse_more_3 PASSED [": "92%]",
+          "test_parse_more_4 PASSED [": "96%]",
+          "test_NumberWordFormatter FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpgz6ltj5j.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "ones": "self.ones = [",
+        "teens": "self.teens = [",
+        "tens": "self.tens = [",
+        "scales": "self.scales = [\"\", \"thousand\", \"million\", \"billion\"]"
+      },
+      "init_b": {
+        "ones": "self.ones = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']",
+        "teens": "self.teens = ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen']",
+        "tens": "self.tens = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']",
+        "scales": "self.scales = ['', 'thousand', 'million', 'billion', 'trillion']"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "per_test": {
+          "test_format_1 FAILED [": "3%]",
+          "test_format_2 FAILED [": "7%]",
+          "test_format_3 FAILED [": "10%]",
+          "test_format_4 FAILED [": "14%]",
+          "test_format_5 FAILED [": "17%]",
+          "test_format_6 FAILED [": "21%]",
+          "test_format_string_1 FAILED [": "25%]",
+          "test_format_string_2 FAILED [": "28%]",
+          "test_format_string_3 FAILED [": "32%]",
+          "test_format_string_4 FAILED [": "35%]",
+          "test_format_string_5 FAILED [": "39%]",
+          "test_format_string_6 FAILED [": "42%]",
+          "test_trans_two_1 PASSED [": "46%]",
+          "test_trans_two_2 PASSED [": "50%]",
+          "test_trans_two_3 PASSED [": "53%]",
+          "test_trans_two_4 PASSED [": "57%]",
+          "test_trans_two_5 PASSED [": "60%]",
+          "test_trans_two_6 PASSED [": "64%]",
+          "test_trans_three_1 FAILED [": "67%]",
+          "test_trans_three_2 PASSED [": "71%]",
+          "test_trans_three_3 PASSED [": "75%]",
+          "test_trans_three_4 PASSED [": "78%]",
+          "test_trans_three_5 PASSED [": "82%]",
+          "test_parse_more_1 PASSED [": "85%]",
+          "test_parse_more_2 PASSED [": "89%]",
+          "test_parse_more_3 PASSED [": "92%]",
+          "test_parse_more_4 PASSED [": "96%]",
+          "test_NumberWordFormatter FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpdycnz4a1.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "ones": "self.ones = [\"\", \"one\", \"two\", \"three\", \"four\", \"five\", \"six\", \"seven\", \"eight\", \"nine\"]",
+        "teens": "self.teens = [\"ten\", \"eleven\", \"twelve\", \"thirteen\", \"fourteen\", \"fifteen\",",
+        "tens": "self.tens = [\"\", \"\", \"twenty\", \"thirty\", \"forty\", \"fifty\", \"sixty\", \"seventy\", \"eighty\", \"ninety\"]",
+        "scales": "self.scales = [\"\", \"thousand\", \"million\", \"billion\", \"trillion\"]"
+      },
+      "init_b": {
+        "ones": "self.ones = [\"\", \"one\", \"two\", \"three\", \"four\", \"five\", \"six\", \"seven\", \"eight\", \"nine\"]",
+        "teens": "self.teens = [\"ten\", \"eleven\", \"twelve\", \"thirteen\", \"fourteen\", \"fifteen\",",
+        "tens": "self.tens = [\"\", \"\", \"twenty\", \"thirty\", \"forty\", \"fifty\", \"sixty\", \"seventy\", \"eighty\", \"ninety\"]",
+        "scales": "self.scales = [\"\", \"thousand\", \"million\", \"billion\", \"trillion\"]"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "per_test": {
+          "test_format_1 FAILED [": "3%]",
+          "test_format_2 FAILED [": "7%]",
+          "test_format_3 FAILED [": "10%]",
+          "test_format_4 FAILED [": "14%]",
+          "test_format_5 FAILED [": "17%]",
+          "test_format_6 FAILED [": "21%]",
+          "test_format_string_1 FAILED [": "25%]",
+          "test_format_string_2 FAILED [": "28%]",
+          "test_format_string_3 FAILED [": "32%]",
+          "test_format_string_4 FAILED [": "35%]",
+          "test_format_string_5 FAILED [": "39%]",
+          "test_format_string_6 FAILED [": "42%]",
+          "test_trans_two_1 PASSED [": "46%]",
+          "test_trans_two_2 PASSED [": "50%]",
+          "test_trans_two_3 PASSED [": "53%]",
+          "test_trans_two_4 PASSED [": "57%]",
+          "test_trans_two_5 PASSED [": "60%]",
+          "test_trans_two_6 PASSED [": "64%]",
+          "test_trans_three_1 FAILED [": "67%]",
+          "test_trans_three_2 PASSED [": "71%]",
+          "test_trans_three_3 PASSED [": "75%]",
+          "test_trans_three_4 PASSED [": "78%]",
+          "test_trans_three_5 PASSED [": "82%]",
+          "test_parse_more_1 PASSED [": "85%]",
+          "test_parse_more_2 PASSED [": "89%]",
+          "test_parse_more_3 PASSED [": "92%]",
+          "test_parse_more_4 PASSED [": "96%]",
+          "test_NumberWordFormatter FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmptb9j8t0i.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 4
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.teens",
+            "description": "Agents disagree on type of self.teens",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.ones",
+            "description": "Agents disagree on type of self.ones",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.tens",
+            "description": "Agents disagree on type of self.tens",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.scales",
+            "description": "Agents disagree on type of self.scales",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "ones": "self.ones = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']",
+        "teens": "self.teens = ['ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen',",
+        "tens": "self.tens = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']",
+        "scales": "self.scales = ['', 'thousand', 'million', 'billion', 'trillion']"
+      },
+      "init_b": {
+        "ones": "self.ones = {",
+        "teens": "self.teens = {",
+        "tens": "self.tens = {",
+        "scales": "self.scales = {"
+      }
+    }
+  },
+  "cost": 0.050851199999999985
+}

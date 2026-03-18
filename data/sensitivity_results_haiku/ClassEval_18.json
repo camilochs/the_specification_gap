@@ -1,0 +1,479 @@
+{
+  "task_id": "ClassEval_18",
+  "class_name": "CamelCaseMap",
+  "group_a": [
+    "__getitem__",
+    "__delitem__",
+    "__len__",
+    "_to_camel_case"
+  ],
+  "group_b": [
+    "__setitem__",
+    "__iter__",
+    "_convert_key"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 PASSED [": "2%]",
+          "test_getitem_2 PASSED [": "5%]",
+          "test_getitem_3 PASSED [": "8%]",
+          "test_getitem_4 PASSED [": "10%]",
+          "test_getitem_5 PASSED [": "13%]",
+          "test_setitem_1 PASSED [": "16%]",
+          "test_setitem_2 PASSED [": "18%]",
+          "test_setitem_3 PASSED [": "21%]",
+          "test_setitem_4 PASSED [": "24%]",
+          "test_setitem_5 PASSED [": "27%]",
+          "test_delitem_1 PASSED [": "29%]",
+          "test_delitem_2 PASSED [": "32%]",
+          "test_delitem_3 PASSED [": "35%]",
+          "test_delitem_4 PASSED [": "37%]",
+          "test_delitem_5 PASSED [": "40%]",
+          "test_iter_1 PASSED [": "43%]",
+          "test_iter_2 PASSED [": "45%]",
+          "test_iter_3 PASSED [": "48%]",
+          "test_iter_4 PASSED [": "51%]",
+          "test_iter_5 PASSED [": "54%]",
+          "test_len_1 PASSED [": "56%]",
+          "test_len_2 PASSED [": "59%]",
+          "test_len_3 PASSED [": "62%]",
+          "test_len_4 PASSED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 PASSED [": "70%]",
+          "test_convert_key_2 PASSED [": "72%]",
+          "test_convert_key_3 PASSED [": "75%]",
+          "test_convert_key_4 PASSED [": "78%]",
+          "test_convert_key_5 PASSED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5405405405405406,
+        "passed": 20,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 FAILED [": "2%]",
+          "test_getitem_2 FAILED [": "5%]",
+          "test_getitem_3 FAILED [": "8%]",
+          "test_getitem_4 FAILED [": "10%]",
+          "test_getitem_5 FAILED [": "13%]",
+          "test_setitem_1 FAILED [": "16%]",
+          "test_setitem_2 FAILED [": "18%]",
+          "test_setitem_3 FAILED [": "21%]",
+          "test_setitem_4 FAILED [": "24%]",
+          "test_setitem_5 FAILED [": "27%]",
+          "test_delitem_1 FAILED [": "29%]",
+          "test_delitem_2 FAILED [": "32%]",
+          "test_delitem_3 FAILED [": "35%]",
+          "test_delitem_4 FAILED [": "37%]",
+          "test_delitem_5 FAILED [": "40%]",
+          "test_iter_1 PASSED [": "43%]",
+          "test_iter_2 PASSED [": "45%]",
+          "test_iter_3 PASSED [": "48%]",
+          "test_iter_4 PASSED [": "51%]",
+          "test_iter_5 PASSED [": "54%]",
+          "test_len_1 PASSED [": "56%]",
+          "test_len_2 PASSED [": "59%]",
+          "test_len_3 PASSED [": "62%]",
+          "test_len_4 PASSED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 PASSED [": "70%]",
+          "test_convert_key_2 PASSED [": "72%]",
+          "test_convert_key_3 PASSED [": "75%]",
+          "test_convert_key_4 PASSED [": "78%]",
+          "test_convert_key_5 PASSED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self._data",
+            "description": "Bidirectional state dependency: both agents read and write self._data across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "_data": "self._data = {}"
+      },
+      "init_b": {
+        "_data": "self._data = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 PASSED [": "2%]",
+          "test_getitem_2 PASSED [": "5%]",
+          "test_getitem_3 PASSED [": "8%]",
+          "test_getitem_4 PASSED [": "10%]",
+          "test_getitem_5 PASSED [": "13%]",
+          "test_setitem_1 PASSED [": "16%]",
+          "test_setitem_2 PASSED [": "18%]",
+          "test_setitem_3 PASSED [": "21%]",
+          "test_setitem_4 PASSED [": "24%]",
+          "test_setitem_5 PASSED [": "27%]",
+          "test_delitem_1 PASSED [": "29%]",
+          "test_delitem_2 PASSED [": "32%]",
+          "test_delitem_3 PASSED [": "35%]",
+          "test_delitem_4 PASSED [": "37%]",
+          "test_delitem_5 PASSED [": "40%]",
+          "test_iter_1 PASSED [": "43%]",
+          "test_iter_2 PASSED [": "45%]",
+          "test_iter_3 PASSED [": "48%]",
+          "test_iter_4 PASSED [": "51%]",
+          "test_iter_5 PASSED [": "54%]",
+          "test_len_1 PASSED [": "56%]",
+          "test_len_2 PASSED [": "59%]",
+          "test_len_3 PASSED [": "62%]",
+          "test_len_4 PASSED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 PASSED [": "70%]",
+          "test_convert_key_2 PASSED [": "72%]",
+          "test_convert_key_3 PASSED [": "75%]",
+          "test_convert_key_4 PASSED [": "78%]",
+          "test_convert_key_5 PASSED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.16216216216216217,
+        "passed": 6,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 FAILED [": "2%]",
+          "test_getitem_2 FAILED [": "5%]",
+          "test_getitem_3 FAILED [": "8%]",
+          "test_getitem_4 FAILED [": "10%]",
+          "test_getitem_5 FAILED [": "13%]",
+          "test_setitem_1 FAILED [": "16%]",
+          "test_setitem_2 FAILED [": "18%]",
+          "test_setitem_3 FAILED [": "21%]",
+          "test_setitem_4 FAILED [": "24%]",
+          "test_setitem_5 FAILED [": "27%]",
+          "test_delitem_1 FAILED [": "29%]",
+          "test_delitem_2 FAILED [": "32%]",
+          "test_delitem_3 FAILED [": "35%]",
+          "test_delitem_4 FAILED [": "37%]",
+          "test_delitem_5 FAILED [": "40%]",
+          "test_iter_1 FAILED [": "43%]",
+          "test_iter_2 FAILED [": "45%]",
+          "test_iter_3 FAILED [": "48%]",
+          "test_iter_4 FAILED [": "51%]",
+          "test_iter_5 FAILED [": "54%]",
+          "test_len_1 FAILED [": "56%]",
+          "test_len_2 FAILED [": "59%]",
+          "test_len_3 FAILED [": "62%]",
+          "test_len_4 FAILED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 FAILED [": "70%]",
+          "test_convert_key_2 FAILED [": "72%]",
+          "test_convert_key_3 FAILED [": "75%]",
+          "test_convert_key_4 FAILED [": "78%]",
+          "test_convert_key_5 FAILED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self._data",
+            "description": "Agents disagree on type of self._data",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self._data",
+            "description": "Cross-boundary state mutation: self._data is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "_data": "self._data = []"
+      },
+      "init_b": {
+        "_data": "self._data = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 PASSED [": "2%]",
+          "test_getitem_2 PASSED [": "5%]",
+          "test_getitem_3 PASSED [": "8%]",
+          "test_getitem_4 PASSED [": "10%]",
+          "test_getitem_5 PASSED [": "13%]",
+          "test_setitem_1 PASSED [": "16%]",
+          "test_setitem_2 PASSED [": "18%]",
+          "test_setitem_3 PASSED [": "21%]",
+          "test_setitem_4 PASSED [": "24%]",
+          "test_setitem_5 PASSED [": "27%]",
+          "test_delitem_1 PASSED [": "29%]",
+          "test_delitem_2 PASSED [": "32%]",
+          "test_delitem_3 PASSED [": "35%]",
+          "test_delitem_4 PASSED [": "37%]",
+          "test_delitem_5 PASSED [": "40%]",
+          "test_iter_1 PASSED [": "43%]",
+          "test_iter_2 PASSED [": "45%]",
+          "test_iter_3 PASSED [": "48%]",
+          "test_iter_4 PASSED [": "51%]",
+          "test_iter_5 PASSED [": "54%]",
+          "test_len_1 PASSED [": "56%]",
+          "test_len_2 PASSED [": "59%]",
+          "test_len_3 PASSED [": "62%]",
+          "test_len_4 PASSED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 PASSED [": "70%]",
+          "test_convert_key_2 PASSED [": "72%]",
+          "test_convert_key_3 PASSED [": "75%]",
+          "test_convert_key_4 PASSED [": "78%]",
+          "test_convert_key_5 PASSED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.16216216216216217,
+        "passed": 6,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 FAILED [": "2%]",
+          "test_getitem_2 FAILED [": "5%]",
+          "test_getitem_3 FAILED [": "8%]",
+          "test_getitem_4 FAILED [": "10%]",
+          "test_getitem_5 FAILED [": "13%]",
+          "test_setitem_1 FAILED [": "16%]",
+          "test_setitem_2 FAILED [": "18%]",
+          "test_setitem_3 FAILED [": "21%]",
+          "test_setitem_4 FAILED [": "24%]",
+          "test_setitem_5 FAILED [": "27%]",
+          "test_delitem_1 FAILED [": "29%]",
+          "test_delitem_2 FAILED [": "32%]",
+          "test_delitem_3 FAILED [": "35%]",
+          "test_delitem_4 FAILED [": "37%]",
+          "test_delitem_5 FAILED [": "40%]",
+          "test_iter_1 FAILED [": "43%]",
+          "test_iter_2 FAILED [": "45%]",
+          "test_iter_3 FAILED [": "48%]",
+          "test_iter_4 FAILED [": "51%]",
+          "test_iter_5 FAILED [": "54%]",
+          "test_len_1 FAILED [": "56%]",
+          "test_len_2 FAILED [": "59%]",
+          "test_len_3 FAILED [": "62%]",
+          "test_len_4 FAILED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 FAILED [": "70%]",
+          "test_convert_key_2 FAILED [": "72%]",
+          "test_convert_key_3 FAILED [": "75%]",
+          "test_convert_key_4 FAILED [": "78%]",
+          "test_convert_key_5 FAILED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self._data",
+            "description": "Agents disagree on type of self._data",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self._data",
+            "description": "Cross-boundary state mutation: self._data is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "_data": "self._data = []"
+      },
+      "init_b": {
+        "_data": "self._data = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 37,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 PASSED [": "2%]",
+          "test_getitem_2 PASSED [": "5%]",
+          "test_getitem_3 PASSED [": "8%]",
+          "test_getitem_4 PASSED [": "10%]",
+          "test_getitem_5 PASSED [": "13%]",
+          "test_setitem_1 PASSED [": "16%]",
+          "test_setitem_2 PASSED [": "18%]",
+          "test_setitem_3 PASSED [": "21%]",
+          "test_setitem_4 PASSED [": "24%]",
+          "test_setitem_5 PASSED [": "27%]",
+          "test_delitem_1 PASSED [": "29%]",
+          "test_delitem_2 PASSED [": "32%]",
+          "test_delitem_3 PASSED [": "35%]",
+          "test_delitem_4 PASSED [": "37%]",
+          "test_delitem_5 PASSED [": "40%]",
+          "test_iter_1 PASSED [": "43%]",
+          "test_iter_2 PASSED [": "45%]",
+          "test_iter_3 PASSED [": "48%]",
+          "test_iter_4 PASSED [": "51%]",
+          "test_iter_5 PASSED [": "54%]",
+          "test_len_1 PASSED [": "56%]",
+          "test_len_2 PASSED [": "59%]",
+          "test_len_3 PASSED [": "62%]",
+          "test_len_4 PASSED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 PASSED [": "70%]",
+          "test_convert_key_2 PASSED [": "72%]",
+          "test_convert_key_3 PASSED [": "75%]",
+          "test_convert_key_4 PASSED [": "78%]",
+          "test_convert_key_5 PASSED [": "81%]",
+          "test_convert_key_6 PASSED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.16216216216216217,
+        "passed": 6,
+        "total": 37,
+        "per_test": {
+          "test_getitem_1 FAILED [": "2%]",
+          "test_getitem_2 FAILED [": "5%]",
+          "test_getitem_3 FAILED [": "8%]",
+          "test_getitem_4 FAILED [": "10%]",
+          "test_getitem_5 FAILED [": "13%]",
+          "test_setitem_1 FAILED [": "16%]",
+          "test_setitem_2 FAILED [": "18%]",
+          "test_setitem_3 FAILED [": "21%]",
+          "test_setitem_4 FAILED [": "24%]",
+          "test_setitem_5 FAILED [": "27%]",
+          "test_delitem_1 FAILED [": "29%]",
+          "test_delitem_2 FAILED [": "32%]",
+          "test_delitem_3 FAILED [": "35%]",
+          "test_delitem_4 FAILED [": "37%]",
+          "test_delitem_5 FAILED [": "40%]",
+          "test_iter_1 FAILED [": "43%]",
+          "test_iter_2 FAILED [": "45%]",
+          "test_iter_3 FAILED [": "48%]",
+          "test_iter_4 FAILED [": "51%]",
+          "test_iter_5 FAILED [": "54%]",
+          "test_len_1 FAILED [": "56%]",
+          "test_len_2 FAILED [": "59%]",
+          "test_len_3 FAILED [": "62%]",
+          "test_len_4 FAILED [": "64%]",
+          "test_len_5 PASSED [": "67%]",
+          "test_convert_key_1 FAILED [": "70%]",
+          "test_convert_key_2 FAILED [": "72%]",
+          "test_convert_key_3 FAILED [": "75%]",
+          "test_convert_key_4 FAILED [": "78%]",
+          "test_convert_key_5 FAILED [": "81%]",
+          "test_convert_key_6 FAILED [": "83%]",
+          "test_to_camel_case_1 PASSED [": "86%]",
+          "test_to_camel_case_2 PASSED [": "89%]",
+          "test_to_camel_case_3 PASSED [": "91%]",
+          "test_to_camel_case_4 PASSED [": "94%]",
+          "test_to_camel_case_5 PASSED [": "97%]",
+          "test_CamelCaseMap FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self._data",
+            "description": "Agents disagree on type of self._data",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self._data",
+            "description": "Cross-boundary state mutation: self._data is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "_data": "self._data = []"
+      },
+      "init_b": {
+        "_data": "self._data = {}"
+      }
+    }
+  },
+  "cost": 0.025824
+}

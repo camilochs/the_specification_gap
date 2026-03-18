@@ -1,0 +1,426 @@
+{
+  "task_id": "ClassEval_56",
+  "class_name": "MetricsCalculator",
+  "group_a": [
+    "update",
+    "recall",
+    "accuracy"
+  ],
+  "group_b": [
+    "precision",
+    "f1_score"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.9666666666666667,
+        "passed": 29,
+        "total": 30,
+        "per_test": {
+          "test_update_1 PASSED [": "3%]",
+          "test_update_2 PASSED [": "6%]",
+          "test_update_3 PASSED [": "10%]",
+          "test_update_4 PASSED [": "13%]",
+          "test_update_5 PASSED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 PASSED [": "23%]",
+          "test_precision_3 PASSED [": "26%]",
+          "test_precision_4 PASSED [": "30%]",
+          "test_precision_5 PASSED [": "33%]",
+          "test_precision_6 PASSED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 PASSED [": "43%]",
+          "test_recall_3 PASSED [": "46%]",
+          "test_recall_4 PASSED [": "50%]",
+          "test_recall_5 PASSED [": "53%]",
+          "test_recall_6 PASSED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 PASSED [": "63%]",
+          "test_f1_score_3 PASSED [": "66%]",
+          "test_f1_score_4 PASSED [": "70%]",
+          "test_f1_score_5 PASSED [": "73%]",
+          "test_f1_score_6 PASSED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9666666666666667,
+        "passed": 29,
+        "total": 30,
+        "per_test": {
+          "test_update_1 PASSED [": "3%]",
+          "test_update_2 PASSED [": "6%]",
+          "test_update_3 PASSED [": "10%]",
+          "test_update_4 PASSED [": "13%]",
+          "test_update_5 PASSED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 PASSED [": "23%]",
+          "test_precision_3 PASSED [": "26%]",
+          "test_precision_4 PASSED [": "30%]",
+          "test_precision_5 PASSED [": "33%]",
+          "test_precision_6 PASSED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 PASSED [": "43%]",
+          "test_recall_3 PASSED [": "46%]",
+          "test_recall_4 PASSED [": "50%]",
+          "test_recall_5 PASSED [": "53%]",
+          "test_recall_6 PASSED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 PASSED [": "63%]",
+          "test_f1_score_3 PASSED [": "66%]",
+          "test_f1_score_4 PASSED [": "70%]",
+          "test_f1_score_5 PASSED [": "73%]",
+          "test_f1_score_6 PASSED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "true_positives": "self.true_positives = 0",
+        "false_positives": "self.false_positives = 0",
+        "false_negatives": "self.false_negatives = 0",
+        "true_negatives": "self.true_negatives = 0"
+      },
+      "init_b": {
+        "predictions": "self.predictions = {}",
+        "labels": "self.labels = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.9666666666666667,
+        "passed": 29,
+        "total": 30,
+        "per_test": {
+          "test_update_1 PASSED [": "3%]",
+          "test_update_2 PASSED [": "6%]",
+          "test_update_3 PASSED [": "10%]",
+          "test_update_4 PASSED [": "13%]",
+          "test_update_5 PASSED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 PASSED [": "23%]",
+          "test_precision_3 PASSED [": "26%]",
+          "test_precision_4 PASSED [": "30%]",
+          "test_precision_5 PASSED [": "33%]",
+          "test_precision_6 PASSED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 PASSED [": "43%]",
+          "test_recall_3 PASSED [": "46%]",
+          "test_recall_4 PASSED [": "50%]",
+          "test_recall_5 PASSED [": "53%]",
+          "test_recall_6 PASSED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 PASSED [": "63%]",
+          "test_f1_score_3 PASSED [": "66%]",
+          "test_f1_score_4 PASSED [": "70%]",
+          "test_f1_score_5 PASSED [": "73%]",
+          "test_f1_score_6 PASSED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9666666666666667,
+        "passed": 29,
+        "total": 30,
+        "per_test": {
+          "test_update_1 PASSED [": "3%]",
+          "test_update_2 PASSED [": "6%]",
+          "test_update_3 PASSED [": "10%]",
+          "test_update_4 PASSED [": "13%]",
+          "test_update_5 PASSED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 PASSED [": "23%]",
+          "test_precision_3 PASSED [": "26%]",
+          "test_precision_4 PASSED [": "30%]",
+          "test_precision_5 PASSED [": "33%]",
+          "test_precision_6 PASSED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 PASSED [": "43%]",
+          "test_recall_3 PASSED [": "46%]",
+          "test_recall_4 PASSED [": "50%]",
+          "test_recall_5 PASSED [": "53%]",
+          "test_recall_6 PASSED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 PASSED [": "63%]",
+          "test_f1_score_3 PASSED [": "66%]",
+          "test_f1_score_4 PASSED [": "70%]",
+          "test_f1_score_5 PASSED [": "73%]",
+          "test_f1_score_6 PASSED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "true_positives": "self.true_positives = 0",
+        "false_positives": "self.false_positives = 0",
+        "false_negatives": "self.false_negatives = 0",
+        "true_negatives": "self.true_negatives = 0"
+      },
+      "init_b": {
+        "predicted_labels": "self.predicted_labels = []",
+        "true_labels": "self.true_labels = []",
+        "true_positives": "self.true_positives = 0",
+        "false_positives": "self.false_positives = 0",
+        "false_negatives": "self.false_negatives = 0",
+        "true_negatives": "self.true_negatives = 0"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.9666666666666667,
+        "passed": 29,
+        "total": 30,
+        "per_test": {
+          "test_update_1 PASSED [": "3%]",
+          "test_update_2 PASSED [": "6%]",
+          "test_update_3 PASSED [": "10%]",
+          "test_update_4 PASSED [": "13%]",
+          "test_update_5 PASSED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 PASSED [": "23%]",
+          "test_precision_3 PASSED [": "26%]",
+          "test_precision_4 PASSED [": "30%]",
+          "test_precision_5 PASSED [": "33%]",
+          "test_precision_6 PASSED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 PASSED [": "43%]",
+          "test_recall_3 PASSED [": "46%]",
+          "test_recall_4 PASSED [": "50%]",
+          "test_recall_5 PASSED [": "53%]",
+          "test_recall_6 PASSED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 PASSED [": "63%]",
+          "test_f1_score_3 PASSED [": "66%]",
+          "test_f1_score_4 PASSED [": "70%]",
+          "test_f1_score_5 PASSED [": "73%]",
+          "test_f1_score_6 PASSED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.26666666666666666,
+        "passed": 8,
+        "total": 30,
+        "per_test": {
+          "test_update_1 FAILED [": "3%]",
+          "test_update_2 FAILED [": "6%]",
+          "test_update_3 FAILED [": "10%]",
+          "test_update_4 FAILED [": "13%]",
+          "test_update_5 FAILED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 FAILED [": "23%]",
+          "test_precision_3 FAILED [": "26%]",
+          "test_precision_4 FAILED [": "30%]",
+          "test_precision_5 FAILED [": "33%]",
+          "test_precision_6 FAILED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 FAILED [": "43%]",
+          "test_recall_3 FAILED [": "46%]",
+          "test_recall_4 FAILED [": "50%]",
+          "test_recall_5 FAILED [": "53%]",
+          "test_recall_6 FAILED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 FAILED [": "63%]",
+          "test_f1_score_3 FAILED [": "66%]",
+          "test_f1_score_4 FAILED [": "70%]",
+          "test_f1_score_5 FAILED [": "73%]",
+          "test_f1_score_6 FAILED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.labels",
+            "description": "Agents disagree on type of self.labels",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.predictions",
+            "description": "Agents disagree on type of self.predictions",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.labels",
+            "description": "Cross-boundary state dependency on self.labels with mutations",
+            "severity": "low"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.predictions",
+            "description": "Cross-boundary state dependency on self.predictions with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "init_a": {
+        "predictions": "self.predictions = []",
+        "labels": "self.labels = []"
+      },
+      "init_b": {
+        "predictions": "self.predictions = {}",
+        "labels": "self.labels = {}",
+        "metrics": "self.metrics = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 30,
+        "total": 30,
+        "per_test": {
+          "test_update_1 PASSED [": "3%]",
+          "test_update_2 PASSED [": "6%]",
+          "test_update_3 PASSED [": "10%]",
+          "test_update_4 PASSED [": "13%]",
+          "test_update_5 PASSED [": "16%]",
+          "test_precision_1 PASSED [": "20%]",
+          "test_precision_2 PASSED [": "23%]",
+          "test_precision_3 PASSED [": "26%]",
+          "test_precision_4 PASSED [": "30%]",
+          "test_precision_5 PASSED [": "33%]",
+          "test_precision_6 PASSED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 PASSED [": "43%]",
+          "test_recall_3 PASSED [": "46%]",
+          "test_recall_4 PASSED [": "50%]",
+          "test_recall_5 PASSED [": "53%]",
+          "test_recall_6 PASSED [": "56%]",
+          "test_f1_score_1 PASSED [": "60%]",
+          "test_f1_score_2 PASSED [": "63%]",
+          "test_f1_score_3 PASSED [": "66%]",
+          "test_f1_score_4 PASSED [": "70%]",
+          "test_f1_score_5 PASSED [": "73%]",
+          "test_f1_score_6 PASSED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 PASSED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.2,
+        "passed": 6,
+        "total": 30,
+        "per_test": {
+          "test_update_1 FAILED [": "3%]",
+          "test_update_2 FAILED [": "6%]",
+          "test_update_3 FAILED [": "10%]",
+          "test_update_4 FAILED [": "13%]",
+          "test_update_5 FAILED [": "16%]",
+          "test_precision_1 FAILED [": "20%]",
+          "test_precision_2 FAILED [": "23%]",
+          "test_precision_3 FAILED [": "26%]",
+          "test_precision_4 FAILED [": "30%]",
+          "test_precision_5 FAILED [": "33%]",
+          "test_precision_6 FAILED [": "36%]",
+          "test_recall_1 PASSED [": "40%]",
+          "test_recall_2 FAILED [": "43%]",
+          "test_recall_3 FAILED [": "46%]",
+          "test_recall_4 FAILED [": "50%]",
+          "test_recall_5 FAILED [": "53%]",
+          "test_recall_6 FAILED [": "56%]",
+          "test_f1_score_1 FAILED [": "60%]",
+          "test_f1_score_2 FAILED [": "63%]",
+          "test_f1_score_3 FAILED [": "66%]",
+          "test_f1_score_4 FAILED [": "70%]",
+          "test_f1_score_5 FAILED [": "73%]",
+          "test_f1_score_6 FAILED [": "76%]",
+          "test_accuracy_1 PASSED [": "80%]",
+          "test_accuracy_2 FAILED [": "83%]",
+          "test_accuracy_3 PASSED [": "86%]",
+          "test_accuracy_4 PASSED [": "90%]",
+          "test_accuracy_5 PASSED [": "93%]",
+          "test_accuracy_6 PASSED [": "96%]",
+          "test_metricscalculator FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.predictions",
+            "description": "Agents disagree on type of self.predictions",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.predictions",
+            "description": "Cross-boundary state dependency on self.predictions with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "init_a": {
+        "predictions": "self.predictions = []",
+        "actuals": "self.actuals = []"
+      },
+      "init_b": {
+        "predictions": "self.predictions = {}",
+        "ground_truth": "self.ground_truth = {}",
+        "metrics": "self.metrics = {}"
+      }
+    }
+  },
+  "cost": 0.03524240000000001
+}

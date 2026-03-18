@@ -1,0 +1,398 @@
+{
+  "task_id": "ClassEval_94",
+  "class_name": "VendingMachine",
+  "group_a": [
+    "add_item",
+    "purchase_item",
+    "display_items"
+  ],
+  "group_b": [
+    "insert_coin",
+    "restock_item"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.8888888888888888,
+        "passed": 24,
+        "total": 27,
+        "per_test": {
+          "test_add_item PASSED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 PASSED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin PASSED [": "22%]",
+          "test_insert_coin_2 PASSED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item PASSED [": "40%]",
+          "test_purchase_item_2 PASSED [": "44%]",
+          "test_purchase_item_3 PASSED [": "48%]",
+          "test_purchase_item_4 PASSED [": "51%]",
+          "test_purchase_item_5 PASSED [": "55%]",
+          "test_restock_item PASSED [": "59%]",
+          "test_restock_item_2 PASSED [": "62%]",
+          "test_restock_item_3 PASSED [": "66%]",
+          "test_restock_item_4 PASSED [": "70%]",
+          "test_restock_item_5 PASSED [": "74%]",
+          "test_display_items PASSED [": "77%]",
+          "test_display_items_2 PASSED [": "81%]",
+          "test_display_items_3 PASSED [": "85%]",
+          "test_display_items_4 PASSED [": "88%]",
+          "test_display_items_5 PASSED [": "92%]",
+          "test_main PASSED [": "96%]",
+          "test_main_2 PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.8148148148148148,
+        "passed": 22,
+        "total": 27,
+        "per_test": {
+          "test_add_item PASSED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 PASSED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin PASSED [": "22%]",
+          "test_insert_coin_2 PASSED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item PASSED [": "40%]",
+          "test_purchase_item_2 PASSED [": "44%]",
+          "test_purchase_item_3 PASSED [": "48%]",
+          "test_purchase_item_4 PASSED [": "51%]",
+          "test_purchase_item_5 PASSED [": "55%]",
+          "test_restock_item PASSED [": "59%]",
+          "test_restock_item_2 PASSED [": "62%]",
+          "test_restock_item_3 PASSED [": "66%]",
+          "test_restock_item_4 PASSED [": "70%]",
+          "test_restock_item_5 PASSED [": "74%]",
+          "test_display_items PASSED [": "77%]",
+          "test_display_items_2 PASSED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 PASSED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main PASSED [": "96%]",
+          "test_main_2 PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.balance",
+            "description": "Bidirectional state dependency: both agents read and write self.balance across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "inventory": "self.inventory = {}",
+        "balance": "self.balance = 0.0"
+      },
+      "init_b": {
+        "balance": "self.balance = 0.0",
+        "inventory": "self.inventory = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 18,
+        "total": 27,
+        "per_test": {
+          "test_add_item PASSED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 PASSED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin PASSED [": "22%]",
+          "test_insert_coin_2 PASSED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item PASSED [": "40%]",
+          "test_purchase_item_2 PASSED [": "44%]",
+          "test_purchase_item_3 PASSED [": "48%]",
+          "test_purchase_item_4 PASSED [": "51%]",
+          "test_purchase_item_5 PASSED [": "55%]",
+          "test_restock_item PASSED [": "59%]",
+          "test_restock_item_2 PASSED [": "62%]",
+          "test_restock_item_3 PASSED [": "66%]",
+          "test_restock_item_4 PASSED [": "70%]",
+          "test_restock_item_5 PASSED [": "74%]",
+          "test_display_items FAILED [": "77%]",
+          "test_display_items_2 PASSED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 FAILED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.37037037037037035,
+        "passed": 10,
+        "total": 27,
+        "per_test": {
+          "test_add_item FAILED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 FAILED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin PASSED [": "22%]",
+          "test_insert_coin_2 PASSED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item FAILED [": "40%]",
+          "test_purchase_item_2 PASSED [": "44%]",
+          "test_purchase_item_3 PASSED [": "48%]",
+          "test_purchase_item_4 PASSED [": "51%]",
+          "test_purchase_item_5 FAILED [": "55%]",
+          "test_restock_item FAILED [": "59%]",
+          "test_restock_item_2 PASSED [": "62%]",
+          "test_restock_item_3 FAILED [": "66%]",
+          "test_restock_item_4 FAILED [": "70%]",
+          "test_restock_item_5 FAILED [": "74%]",
+          "test_display_items FAILED [": "77%]",
+          "test_display_items_2 PASSED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 FAILED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents disagree on type of self.items",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.balance",
+            "description": "Bidirectional state dependency: both agents read and write self.balance across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "items": "self.items = []",
+        "balance": "self.balance = 0.0"
+      },
+      "init_b": {
+        "balance": "self.balance = 0.0",
+        "items": "self.items = {}  # Maps item_name to {'price': float, 'quantity': int}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.6666666666666666,
+        "passed": 18,
+        "total": 27,
+        "per_test": {
+          "test_add_item PASSED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 PASSED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin PASSED [": "22%]",
+          "test_insert_coin_2 PASSED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item PASSED [": "40%]",
+          "test_purchase_item_2 PASSED [": "44%]",
+          "test_purchase_item_3 PASSED [": "48%]",
+          "test_purchase_item_4 PASSED [": "51%]",
+          "test_purchase_item_5 PASSED [": "55%]",
+          "test_restock_item PASSED [": "59%]",
+          "test_restock_item_2 PASSED [": "62%]",
+          "test_restock_item_3 PASSED [": "66%]",
+          "test_restock_item_4 PASSED [": "70%]",
+          "test_restock_item_5 PASSED [": "74%]",
+          "test_display_items FAILED [": "77%]",
+          "test_display_items_2 PASSED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 FAILED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.37037037037037035,
+        "passed": 10,
+        "total": 27,
+        "per_test": {
+          "test_add_item FAILED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 FAILED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin PASSED [": "22%]",
+          "test_insert_coin_2 PASSED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item FAILED [": "40%]",
+          "test_purchase_item_2 PASSED [": "44%]",
+          "test_purchase_item_3 PASSED [": "48%]",
+          "test_purchase_item_4 PASSED [": "51%]",
+          "test_purchase_item_5 FAILED [": "55%]",
+          "test_restock_item FAILED [": "59%]",
+          "test_restock_item_2 PASSED [": "62%]",
+          "test_restock_item_3 FAILED [": "66%]",
+          "test_restock_item_4 FAILED [": "70%]",
+          "test_restock_item_5 FAILED [": "74%]",
+          "test_display_items FAILED [": "77%]",
+          "test_display_items_2 PASSED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 FAILED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents disagree on type of self.items",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.balance",
+            "description": "Bidirectional state dependency: both agents read and write self.balance across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "items": "self.items = []",
+        "balance": "self.balance = 0.0"
+      },
+      "init_b": {
+        "balance": "self.balance = 0.0",
+        "items": "self.items = {}  # item_name -> {'price': float, 'quantity': int}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.18518518518518517,
+        "passed": 5,
+        "total": 27,
+        "per_test": {
+          "test_add_item PASSED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 PASSED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin FAILED [": "22%]",
+          "test_insert_coin_2 FAILED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item FAILED [": "40%]",
+          "test_purchase_item_2 FAILED [": "44%]",
+          "test_purchase_item_3 FAILED [": "48%]",
+          "test_purchase_item_4 FAILED [": "51%]",
+          "test_purchase_item_5 FAILED [": "55%]",
+          "test_restock_item FAILED [": "59%]",
+          "test_restock_item_2 FAILED [": "62%]",
+          "test_restock_item_3 FAILED [": "66%]",
+          "test_restock_item_4 FAILED [": "70%]",
+          "test_restock_item_5 FAILED [": "74%]",
+          "test_display_items FAILED [": "77%]",
+          "test_display_items_2 FAILED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 FAILED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.1111111111111111,
+        "passed": 3,
+        "total": 27,
+        "per_test": {
+          "test_add_item FAILED [": "3%]",
+          "test_add_item_2 FAILED [": "7%]",
+          "test_add_item_3 FAILED [": "11%]",
+          "test_add_item_4 FAILED [": "14%]",
+          "test_add_item_5 FAILED [": "18%]",
+          "test_insert_coin FAILED [": "22%]",
+          "test_insert_coin_2 FAILED [": "25%]",
+          "test_insert_coin_3 PASSED [": "29%]",
+          "test_insert_coin_4 PASSED [": "33%]",
+          "test_insert_coin_5 PASSED [": "37%]",
+          "test_purchase_item FAILED [": "40%]",
+          "test_purchase_item_2 FAILED [": "44%]",
+          "test_purchase_item_3 FAILED [": "48%]",
+          "test_purchase_item_4 FAILED [": "51%]",
+          "test_purchase_item_5 FAILED [": "55%]",
+          "test_restock_item FAILED [": "59%]",
+          "test_restock_item_2 FAILED [": "62%]",
+          "test_restock_item_3 FAILED [": "66%]",
+          "test_restock_item_4 FAILED [": "70%]",
+          "test_restock_item_5 FAILED [": "74%]",
+          "test_display_items FAILED [": "77%]",
+          "test_display_items_2 FAILED [": "81%]",
+          "test_display_items_3 FAILED [": "85%]",
+          "test_display_items_4 FAILED [": "88%]",
+          "test_display_items_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.items",
+            "description": "Agents disagree on type of self.items",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "items": "self.items = []",
+        "balance": "self.balance = 0.0"
+      },
+      "init_b": {
+        "items": "self.items = {}  # {item_name: {'price': float, 'quantity': int}}",
+        "balance": "self.balance = 0.0"
+      }
+    }
+  },
+  "cost": 0.11270999999999987
+}

@@ -1,0 +1,419 @@
+{
+  "task_id": "ClassEval_54",
+  "class_name": "MahjongConnect",
+  "group_a": [
+    "create_board",
+    "has_path",
+    "is_game_over"
+  ],
+  "group_b": [
+    "is_valid_move",
+    "remove_icons"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.8928571428571429,
+        "passed": 25,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 PASSED [": "3%]",
+          "test_create_board_2 PASSED [": "7%]",
+          "test_create_board_3 PASSED [": "10%]",
+          "test_create_board_4 PASSED [": "14%]",
+          "test_create_board_5 PASSED [": "17%]",
+          "test_is_valid_move_1 PASSED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 PASSED [": "42%]",
+          "test_has_path_2 PASSED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 PASSED [": "53%]",
+          "test_has_path_5 FAILED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 PASSED [": "64%]",
+          "test_remove_icons_2 PASSED [": "67%]",
+          "test_remove_icons_3 PASSED [": "71%]",
+          "test_remove_icons_4 PASSED [": "75%]",
+          "test_remove_icons_5 PASSED [": "78%]",
+          "test_is_game_over_1 PASSED [": "82%]",
+          "test_is_game_over_2 PASSED [": "85%]",
+          "test_is_game_over_3 PASSED [": "89%]",
+          "test_is_game_over_4 PASSED [": "92%]",
+          "test_is_game_over_5 PASSED [": "96%]",
+          "test_mahjongconnect PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.4642857142857143,
+        "passed": 13,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 FAILED [": "3%]",
+          "test_create_board_2 FAILED [": "7%]",
+          "test_create_board_3 FAILED [": "10%]",
+          "test_create_board_4 FAILED [": "14%]",
+          "test_create_board_5 FAILED [": "17%]",
+          "test_is_valid_move_1 FAILED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 PASSED [": "42%]",
+          "test_has_path_2 FAILED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 PASSED [": "53%]",
+          "test_has_path_5 PASSED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 PASSED [": "82%]",
+          "test_is_game_over_2 PASSED [": "85%]",
+          "test_is_game_over_3 PASSED [": "89%]",
+          "test_is_game_over_4 PASSED [": "92%]",
+          "test_is_game_over_5 PASSED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "board_size": "self.board_size = BOARD_SIZE",
+        "icons": "self.icons = ICONS",
+        "board": "self.board = []"
+      },
+      "init_b": {
+        "board_size": "self.board_size = BOARD_SIZE",
+        "icons": "self.icons = ICONS",
+        "board": "self.board = []"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.5357142857142857,
+        "passed": 15,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 PASSED [": "3%]",
+          "test_create_board_2 PASSED [": "7%]",
+          "test_create_board_3 FAILED [": "10%]",
+          "test_create_board_4 FAILED [": "14%]",
+          "test_create_board_5 FAILED [": "17%]",
+          "test_is_valid_move_1 PASSED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 PASSED [": "42%]",
+          "test_has_path_2 PASSED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 PASSED [": "53%]",
+          "test_has_path_5 FAILED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 FAILED [": "82%]",
+          "test_is_game_over_2 PASSED [": "85%]",
+          "test_is_game_over_3 PASSED [": "89%]",
+          "test_is_game_over_4 PASSED [": "92%]",
+          "test_is_game_over_5 PASSED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.03571428571428571,
+        "passed": 1,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 FAILED [": "3%]",
+          "test_create_board_2 FAILED [": "7%]",
+          "test_create_board_3 FAILED [": "10%]",
+          "test_create_board_4 FAILED [": "14%]",
+          "test_create_board_5 FAILED [": "17%]",
+          "test_is_valid_move_1 FAILED [": "21%]",
+          "test_is_valid_move_2 FAILED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 FAILED [": "32%]",
+          "test_is_valid_move_5 FAILED [": "35%]",
+          "test_is_valid_move_6 FAILED [": "39%]",
+          "test_has_path_1 FAILED [": "42%]",
+          "test_has_path_2 FAILED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 FAILED [": "53%]",
+          "test_has_path_5 FAILED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 FAILED [": "82%]",
+          "test_is_game_over_2 FAILED [": "85%]",
+          "test_is_game_over_3 FAILED [": "89%]",
+          "test_is_game_over_4 FAILED [": "92%]",
+          "test_is_game_over_5 FAILED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.board",
+            "description": "Agents disagree on type of self.board",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.board",
+            "description": "Bidirectional state dependency: both agents read and write self.board across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "board_size": "self.board_size = BOARD_SIZE",
+        "icons": "self.icons = ICONS",
+        "board": "self.board = []"
+      },
+      "init_b": {
+        "board_size": "self.board_size = BOARD_SIZE",
+        "icons": "self.icons = ICONS",
+        "board": "self.board = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5714285714285714,
+        "passed": 16,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 PASSED [": "3%]",
+          "test_create_board_2 PASSED [": "7%]",
+          "test_create_board_3 FAILED [": "10%]",
+          "test_create_board_4 FAILED [": "14%]",
+          "test_create_board_5 FAILED [": "17%]",
+          "test_is_valid_move_1 PASSED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 PASSED [": "42%]",
+          "test_has_path_2 PASSED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 PASSED [": "53%]",
+          "test_has_path_5 PASSED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 FAILED [": "82%]",
+          "test_is_game_over_2 PASSED [": "85%]",
+          "test_is_game_over_3 PASSED [": "89%]",
+          "test_is_game_over_4 PASSED [": "92%]",
+          "test_is_game_over_5 PASSED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.17857142857142858,
+        "passed": 5,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 FAILED [": "3%]",
+          "test_create_board_2 FAILED [": "7%]",
+          "test_create_board_3 FAILED [": "10%]",
+          "test_create_board_4 FAILED [": "14%]",
+          "test_create_board_5 FAILED [": "17%]",
+          "test_is_valid_move_1 FAILED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 FAILED [": "42%]",
+          "test_has_path_2 FAILED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 FAILED [": "53%]",
+          "test_has_path_5 FAILED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 FAILED [": "82%]",
+          "test_is_game_over_2 FAILED [": "85%]",
+          "test_is_game_over_3 FAILED [": "89%]",
+          "test_is_game_over_4 FAILED [": "92%]",
+          "test_is_game_over_5 FAILED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.board",
+            "description": "Agents disagree on type of self.board",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.board",
+            "description": "Bidirectional state dependency: both agents read and write self.board across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "board_size": "self.board_size = BOARD_SIZE",
+        "icons": "self.icons = ICONS",
+        "board": "self.board = []"
+      },
+      "init_b": {
+        "board_size": "self.board_size = BOARD_SIZE",
+        "icons": "self.icons = ICONS",
+        "board": "self.board = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5357142857142857,
+        "passed": 15,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 PASSED [": "3%]",
+          "test_create_board_2 PASSED [": "7%]",
+          "test_create_board_3 FAILED [": "10%]",
+          "test_create_board_4 FAILED [": "14%]",
+          "test_create_board_5 FAILED [": "17%]",
+          "test_is_valid_move_1 PASSED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 PASSED [": "42%]",
+          "test_has_path_2 PASSED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 PASSED [": "53%]",
+          "test_has_path_5 FAILED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 FAILED [": "82%]",
+          "test_is_game_over_2 PASSED [": "85%]",
+          "test_is_game_over_3 PASSED [": "89%]",
+          "test_is_game_over_4 PASSED [": "92%]",
+          "test_is_game_over_5 PASSED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.35714285714285715,
+        "passed": 10,
+        "total": 28,
+        "per_test": {
+          "test_create_board_1 PASSED [": "3%]",
+          "test_create_board_2 PASSED [": "7%]",
+          "test_create_board_3 PASSED [": "10%]",
+          "test_create_board_4 PASSED [": "14%]",
+          "test_create_board_5 PASSED [": "17%]",
+          "test_is_valid_move_1 FAILED [": "21%]",
+          "test_is_valid_move_2 PASSED [": "25%]",
+          "test_is_valid_move_3 PASSED [": "28%]",
+          "test_is_valid_move_4 PASSED [": "32%]",
+          "test_is_valid_move_5 PASSED [": "35%]",
+          "test_is_valid_move_6 PASSED [": "39%]",
+          "test_has_path_1 FAILED [": "42%]",
+          "test_has_path_2 FAILED [": "46%]",
+          "test_has_path_3 FAILED [": "50%]",
+          "test_has_path_4 FAILED [": "53%]",
+          "test_has_path_5 FAILED [": "57%]",
+          "test_has_path_6 FAILED [": "60%]",
+          "test_remove_icons_1 FAILED [": "64%]",
+          "test_remove_icons_2 FAILED [": "67%]",
+          "test_remove_icons_3 FAILED [": "71%]",
+          "test_remove_icons_4 FAILED [": "75%]",
+          "test_remove_icons_5 FAILED [": "78%]",
+          "test_is_game_over_1 FAILED [": "82%]",
+          "test_is_game_over_2 FAILED [": "85%]",
+          "test_is_game_over_3 FAILED [": "89%]",
+          "test_is_game_over_4 FAILED [": "92%]",
+          "test_is_game_over_5 FAILED [": "96%]",
+          "test_mahjongconnect FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.board",
+            "description": "Agents disagree on type of self.board",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.board",
+            "description": "Agents use self.board as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.board",
+            "description": "Cross-boundary state mutation: self.board is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "BOARD_SIZE": "self.BOARD_SIZE = BOARD_SIZE",
+        "ICONS": "self.ICONS = ICONS",
+        "board": "self.board = []"
+      },
+      "init_b": {
+        "BOARD_SIZE": "self.BOARD_SIZE = BOARD_SIZE",
+        "ICONS": "self.ICONS = ICONS",
+        "board": "self.board = {}",
+        "icon_positions": "self.icon_positions = {}"
+      }
+    }
+  },
+  "cost": 0.2557290000000001
+}

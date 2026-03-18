@@ -1,0 +1,5019 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "n_agents": 5,
+  "task_ids": [
+    "ClassEval_77",
+    "ClassEval_56",
+    "ClassEval_61",
+    "ClassEval_85",
+    "ClassEval_71",
+    "ClassEval_73",
+    "ClassEval_65",
+    "ClassEval_82",
+    "ClassEval_18",
+    "ClassEval_4"
+  ],
+  "total_cost": 0.642021,
+  "results": [
+    {
+      "task_id": "ClassEval_77",
+      "class_name": "Snake",
+      "n_tests": 21,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.6666666666666666,
+            "passed": 14,
+            "total": 21,
+            "elapsed": 10.531647205352783
+          },
+          "majority": {
+            "pass_rate": 1.0,
+            "passed": 21,
+            "total": 21,
+            "elapsed": 20.479997158050537,
+            "divergence": {
+              "overall_score": 0.09999999999999998,
+              "per_method": {
+                "move": 0.19999999999999996,
+                "random_food_position": 0.0,
+                "reset": 0.0,
+                "eat_food": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.19999999999999996
+                ],
+                [
+                  "eat_food",
+                  0.19999999999999996
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "reset",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 4,
+                "pass_rate": 1.0,
+                "passed": 21,
+                "total": 21
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 1.0,
+            "passed": 21,
+            "total": 21,
+            "elapsed": 20.479997158050537,
+            "divergence": {
+              "overall_score": 0.09999999999999998,
+              "per_method": {
+                "move": 0.19999999999999996,
+                "random_food_position": 0.0,
+                "reset": 0.0,
+                "eat_food": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.19999999999999996
+                ],
+                [
+                  "eat_food",
+                  0.19999999999999996
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "reset",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 1.0,
+            "passed": 21,
+            "total": 21,
+            "elapsed": 10.839293003082275
+          },
+          "majority": {
+            "pass_rate": 1.0,
+            "passed": 21,
+            "total": 21,
+            "elapsed": 15.085868120193481,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "move": 0.0,
+                "random_food_position": 0.0,
+                "reset": 0.0,
+                "eat_food": 0.0
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.0
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "reset",
+                  0.0
+                ],
+                [
+                  "eat_food",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 1.0,
+                "passed": 21,
+                "total": 21
+              },
+              {
+                "id": 1,
+                "pass_rate": 1.0,
+                "passed": 21,
+                "total": 21
+              },
+              {
+                "id": 2,
+                "pass_rate": 1.0,
+                "passed": 21,
+                "total": 21
+              },
+              {
+                "id": 3,
+                "pass_rate": 1.0,
+                "passed": 21,
+                "total": 21
+              },
+              {
+                "id": 4,
+                "pass_rate": 1.0,
+                "passed": 21,
+                "total": 21
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 1.0,
+            "passed": 21,
+            "total": 21,
+            "elapsed": 15.085868120193481,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "move": 0.0,
+                "random_food_position": 0.0,
+                "reset": 0.0,
+                "eat_food": 0.0
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.0
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "reset",
+                  0.0
+                ],
+                [
+                  "eat_food",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.6666666666666666,
+            "passed": 14,
+            "total": 21,
+            "elapsed": 6.09750509262085
+          },
+          "majority": {
+            "pass_rate": 0.6666666666666666,
+            "passed": 14,
+            "total": 21,
+            "elapsed": 9.875087976455688,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "move": 0.0,
+                "random_food_position": 0.0,
+                "reset": 0.0,
+                "eat_food": 0.0
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.0
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "reset",
+                  0.0
+                ],
+                [
+                  "eat_food",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6666666666666666,
+                "passed": 14,
+                "total": 21
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.6666666666666666,
+            "passed": 14,
+            "total": 21,
+            "elapsed": 9.875087976455688,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "move": 0.0,
+                "random_food_position": 0.0,
+                "reset": 0.0,
+                "eat_food": 0.0
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.0
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "reset",
+                  0.0
+                ],
+                [
+                  "eat_food",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.5238095238095238,
+            "passed": 11,
+            "total": 21,
+            "elapsed": 5.956313133239746
+          },
+          "majority": {
+            "pass_rate": 0.5238095238095238,
+            "passed": 11,
+            "total": 21,
+            "elapsed": 10.283397912979126,
+            "divergence": {
+              "overall_score": 0.09999999999999998,
+              "per_method": {
+                "move": 0.19999999999999996,
+                "random_food_position": 0.0,
+                "reset": 0.19999999999999996,
+                "eat_food": 0.0
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.19999999999999996
+                ],
+                [
+                  "reset",
+                  0.19999999999999996
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "eat_food",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.23809523809523808,
+                "passed": 5,
+                "total": 21
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.5238095238095238,
+                "passed": 11,
+                "total": 21
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.5238095238095238,
+                "passed": 11,
+                "total": 21
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.5238095238095238,
+                "passed": 11,
+                "total": 21
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.5238095238095238,
+                "passed": 11,
+                "total": 21
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.5238095238095238,
+            "passed": 11,
+            "total": 21,
+            "elapsed": 10.283397912979126,
+            "divergence": {
+              "overall_score": 0.09999999999999998,
+              "per_method": {
+                "move": 0.19999999999999996,
+                "random_food_position": 0.0,
+                "reset": 0.19999999999999996,
+                "eat_food": 0.0
+              },
+              "most_divergent": [
+                [
+                  "move",
+                  0.19999999999999996
+                ],
+                [
+                  "reset",
+                  0.19999999999999996
+                ],
+                [
+                  "random_food_position",
+                  0.0
+                ],
+                [
+                  "eat_food",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.053700000000000005
+    },
+    {
+      "task_id": "ClassEval_56",
+      "class_name": "MetricsCalculator",
+      "n_tests": 30,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 10.691731929779053
+          },
+          "majority": {
+            "pass_rate": 1.0,
+            "passed": 30,
+            "total": 30,
+            "elapsed": 15.286100149154663,
+            "divergence": {
+              "overall_score": 0.039999999999999994,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "accuracy",
+                  0.19999999999999996
+                ],
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 3,
+                "pass_rate": 1.0,
+                "passed": 30,
+                "total": 30
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 1.0,
+            "passed": 30,
+            "total": 30,
+            "elapsed": 15.286100149154663,
+            "divergence": {
+              "overall_score": 0.039999999999999994,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "accuracy",
+                  0.19999999999999996
+                ],
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 8.508220911026001
+          },
+          "majority": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 12.854243040084839,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.0
+              },
+              "most_divergent": [
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ],
+                [
+                  "accuracy",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 12.854243040084839,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.0
+              },
+              "most_divergent": [
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ],
+                [
+                  "accuracy",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 8.283761739730835
+          },
+          "majority": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 12.36720323562622,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.0
+              },
+              "most_divergent": [
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ],
+                [
+                  "accuracy",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 12.36720323562622,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.0
+              },
+              "most_divergent": [
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ],
+                [
+                  "accuracy",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 5.94507098197937
+          },
+          "majority": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 10.278326034545898,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.0
+              },
+              "most_divergent": [
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ],
+                [
+                  "accuracy",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.9666666666666667,
+                "passed": 29,
+                "total": 30
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.9666666666666667,
+            "passed": 29,
+            "total": 30,
+            "elapsed": 10.278326034545898,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "update": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "accuracy": 0.0
+              },
+              "most_divergent": [
+                [
+                  "update",
+                  0.0
+                ],
+                [
+                  "precision",
+                  0.0
+                ],
+                [
+                  "recall",
+                  0.0
+                ],
+                [
+                  "f1_score",
+                  0.0
+                ],
+                [
+                  "accuracy",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.057771
+    },
+    {
+      "task_id": "ClassEval_61",
+      "class_name": "MusicPlayer",
+      "n_tests": 42,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42,
+            "elapsed": 11.728201866149902
+          },
+          "majority": {
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42,
+            "elapsed": 18.274431943893433,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ],
+                [
+                  "shuffle",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42,
+            "elapsed": 18.274431943893433,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ],
+                [
+                  "shuffle",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.7142857142857143,
+            "passed": 30,
+            "total": 42,
+            "elapsed": 11.598918199539185
+          },
+          "majority": {
+            "pass_rate": 0.7142857142857143,
+            "passed": 30,
+            "total": 42,
+            "elapsed": 18.062724113464355,
+            "divergence": {
+              "overall_score": 0.024999999999999994,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "shuffle",
+                  0.19999999999999996
+                ],
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6904761904761905,
+                "passed": 29,
+                "total": 42
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.7142857142857143,
+                "passed": 30,
+                "total": 42
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.6904761904761905,
+                "passed": 29,
+                "total": 42
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6904761904761905,
+                "passed": 29,
+                "total": 42
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6904761904761905,
+                "passed": 29,
+                "total": 42
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.7142857142857143,
+            "passed": 30,
+            "total": 42,
+            "elapsed": 18.062724113464355,
+            "divergence": {
+              "overall_score": 0.024999999999999994,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "shuffle",
+                  0.19999999999999996
+                ],
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.7380952380952381,
+            "passed": 31,
+            "total": 42,
+            "elapsed": 9.014729022979736
+          },
+          "majority": {
+            "pass_rate": 0.7619047619047619,
+            "passed": 32,
+            "total": 42,
+            "elapsed": 16.52089285850525,
+            "divergence": {
+              "overall_score": 0.024999999999999994,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "shuffle",
+                  0.19999999999999996
+                ],
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.7142857142857143,
+                "passed": 30,
+                "total": 42
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.7142857142857143,
+                "passed": 30,
+                "total": 42
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.7619047619047619,
+                "passed": 32,
+                "total": 42
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.7380952380952381,
+                "passed": 31,
+                "total": 42
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.7619047619047619,
+            "passed": 32,
+            "total": 42,
+            "elapsed": 16.52089285850525,
+            "divergence": {
+              "overall_score": 0.024999999999999994,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "shuffle",
+                  0.19999999999999996
+                ],
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42,
+            "elapsed": 5.266292095184326
+          },
+          "majority": {
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42,
+            "elapsed": 13.502126932144165,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ],
+                [
+                  "shuffle",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.35714285714285715,
+                "passed": 15,
+                "total": 42
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.35714285714285715,
+                "passed": 15,
+                "total": 42
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.35714285714285715,
+                "passed": 15,
+                "total": 42
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.35714285714285715,
+                "passed": 15,
+                "total": 42
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.35714285714285715,
+                "passed": 15,
+                "total": 42
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.35714285714285715,
+            "passed": 15,
+            "total": 42,
+            "elapsed": 13.502126932144165,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_song": 0.0,
+                "remove_song": 0.0,
+                "play": 0.0,
+                "stop": 0.0,
+                "switch_song": 0.0,
+                "previous_song": 0.0,
+                "set_volume": 0.0,
+                "shuffle": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_song",
+                  0.0
+                ],
+                [
+                  "remove_song",
+                  0.0
+                ],
+                [
+                  "play",
+                  0.0
+                ],
+                [
+                  "stop",
+                  0.0
+                ],
+                [
+                  "switch_song",
+                  0.0
+                ],
+                [
+                  "previous_song",
+                  0.0
+                ],
+                [
+                  "set_volume",
+                  0.0
+                ],
+                [
+                  "shuffle",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.06251999999999999
+    },
+    {
+      "task_id": "ClassEval_85",
+      "class_name": "Thermostat",
+      "n_tests": 36,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0,
+            "elapsed": 39.115493059158325
+          },
+          "majority": {
+            "pass_rate": 0.9166666666666666,
+            "passed": 33,
+            "total": 36,
+            "elapsed": 254.4746778011322,
+            "divergence": {
+              "overall_score": 0.028571428571428564,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.0,
+                "auto_check_conflict": 0.0,
+                "simulate_operation": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "simulate_operation",
+                  0.19999999999999996
+                ],
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_set_mode",
+                  0.0
+                ],
+                [
+                  "auto_check_conflict",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 1,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.9166666666666666,
+                "passed": 33,
+                "total": 36
+              },
+              {
+                "id": 3,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 4,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.9166666666666666,
+            "passed": 33,
+            "total": 36,
+            "elapsed": 254.4746778011322,
+            "divergence": {
+              "overall_score": 0.028571428571428564,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.0,
+                "auto_check_conflict": 0.0,
+                "simulate_operation": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "simulate_operation",
+                  0.19999999999999996
+                ],
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_set_mode",
+                  0.0
+                ],
+                [
+                  "auto_check_conflict",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0,
+            "elapsed": 37.88117599487305
+          },
+          "majority": {
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0,
+            "elapsed": 372.2925000190735,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.0,
+                "auto_check_conflict": 0.0,
+                "simulate_operation": 0.0
+              },
+              "most_divergent": [
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_set_mode",
+                  0.0
+                ],
+                [
+                  "auto_check_conflict",
+                  0.0
+                ],
+                [
+                  "simulate_operation",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 1,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 2,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 3,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              },
+              {
+                "id": 4,
+                "pass_rate": 0,
+                "passed": 0,
+                "total": 0
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0,
+            "passed": 0,
+            "total": 0,
+            "elapsed": 372.2925000190735,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.0,
+                "auto_check_conflict": 0.0,
+                "simulate_operation": 0.0
+              },
+              "most_divergent": [
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_set_mode",
+                  0.0
+                ],
+                [
+                  "auto_check_conflict",
+                  0.0
+                ],
+                [
+                  "simulate_operation",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36,
+            "elapsed": 6.50266695022583
+          },
+          "majority": {
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36,
+            "elapsed": 12.32834506034851,
+            "divergence": {
+              "overall_score": 0.028571428571428564,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.0,
+                "auto_check_conflict": 0.19999999999999996,
+                "simulate_operation": 0.0
+              },
+              "most_divergent": [
+                [
+                  "auto_check_conflict",
+                  0.19999999999999996
+                ],
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_set_mode",
+                  0.0
+                ],
+                [
+                  "simulate_operation",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6666666666666666,
+                "passed": 24,
+                "total": 36
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36,
+            "elapsed": 12.32834506034851,
+            "divergence": {
+              "overall_score": 0.028571428571428564,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.0,
+                "auto_check_conflict": 0.19999999999999996,
+                "simulate_operation": 0.0
+              },
+              "most_divergent": [
+                [
+                  "auto_check_conflict",
+                  0.19999999999999996
+                ],
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_set_mode",
+                  0.0
+                ],
+                [
+                  "simulate_operation",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36,
+            "elapsed": 9.59867811203003
+          },
+          "majority": {
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36,
+            "elapsed": 62.78989386558533,
+            "divergence": {
+              "overall_score": 0.028571428571428564,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.19999999999999996,
+                "auto_check_conflict": 0.0,
+                "simulate_operation": 0.0
+              },
+              "most_divergent": [
+                [
+                  "auto_set_mode",
+                  0.19999999999999996
+                ],
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_check_conflict",
+                  0.0
+                ],
+                [
+                  "simulate_operation",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.5833333333333334,
+                "passed": 21,
+                "total": 36
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6944444444444444,
+                "passed": 25,
+                "total": 36
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.6944444444444444,
+            "passed": 25,
+            "total": 36,
+            "elapsed": 62.78989386558533,
+            "divergence": {
+              "overall_score": 0.028571428571428564,
+              "per_method": {
+                "get_target_temperature": 0.0,
+                "set_target_temperature": 0.0,
+                "get_mode": 0.0,
+                "set_mode": 0.0,
+                "auto_set_mode": 0.19999999999999996,
+                "auto_check_conflict": 0.0,
+                "simulate_operation": 0.0
+              },
+              "most_divergent": [
+                [
+                  "auto_set_mode",
+                  0.19999999999999996
+                ],
+                [
+                  "get_target_temperature",
+                  0.0
+                ],
+                [
+                  "set_target_temperature",
+                  0.0
+                ],
+                [
+                  "get_mode",
+                  0.0
+                ],
+                [
+                  "set_mode",
+                  0.0
+                ],
+                [
+                  "auto_check_conflict",
+                  0.0
+                ],
+                [
+                  "simulate_operation",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.048531
+    },
+    {
+      "task_id": "ClassEval_71",
+      "class_name": "PushBoxGame",
+      "n_tests": 16,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16,
+            "elapsed": 17.138824224472046
+          },
+          "majority": {
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16,
+            "elapsed": 19.993533849716187,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 1,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 2,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 3,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 4,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16,
+            "elapsed": 19.993533849716187,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16,
+            "elapsed": 12.882300853729248
+          },
+          "majority": {
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16,
+            "elapsed": 16.88576602935791,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 1,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 2,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 3,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              },
+              {
+                "id": 4,
+                "pass_rate": 1.0,
+                "passed": 16,
+                "total": 16
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 1.0,
+            "passed": 16,
+            "total": 16,
+            "elapsed": 16.88576602935791,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16,
+            "elapsed": 14.012063264846802
+          },
+          "majority": {
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16,
+            "elapsed": 17.076751232147217,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.1875,
+                "passed": 3,
+                "total": 16
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.1875,
+                "passed": 3,
+                "total": 16
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.1875,
+                "passed": 3,
+                "total": 16
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.1875,
+                "passed": 3,
+                "total": 16
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.1875,
+                "passed": 3,
+                "total": 16
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.1875,
+            "passed": 3,
+            "total": 16,
+            "elapsed": 17.076751232147217,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16,
+            "elapsed": 10.527408838272095
+          },
+          "majority": {
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16,
+            "elapsed": 14.188602924346924,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.25,
+                "passed": 4,
+                "total": 16
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.25,
+                "passed": 4,
+                "total": 16
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.25,
+                "passed": 4,
+                "total": 16
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.25,
+                "passed": 4,
+                "total": 16
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.25,
+                "passed": 4,
+                "total": 16
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.25,
+            "passed": 4,
+            "total": 16,
+            "elapsed": 14.188602924346924,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "init_game": 0.0,
+                "check_win": 0.0,
+                "move": 0.0
+              },
+              "most_divergent": [
+                [
+                  "init_game",
+                  0.0
+                ],
+                [
+                  "check_win",
+                  0.0
+                ],
+                [
+                  "move",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.082515
+    },
+    {
+      "task_id": "ClassEval_73",
+      "class_name": "RPGCharacter",
+      "n_tests": 26,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 8.903932332992554
+          },
+          "majority": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 15.60103988647461,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.0,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "gain_exp",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 15.60103988647461,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.0,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "gain_exp",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 6.9478068351745605
+          },
+          "majority": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 17.133366107940674,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.0,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "gain_exp",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 17.133366107940674,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.0,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "gain_exp",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 7.151788949966431
+          },
+          "majority": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 13.311018943786621,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.0,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "gain_exp",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.0,
+                "passed": 0,
+                "total": 2
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.0,
+            "passed": 0,
+            "total": 2,
+            "elapsed": 13.311018943786621,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.0,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "gain_exp",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.6153846153846154,
+            "passed": 16,
+            "total": 26,
+            "elapsed": 4.983060121536255
+          },
+          "majority": {
+            "pass_rate": 0.6153846153846154,
+            "passed": 16,
+            "total": 26,
+            "elapsed": 13.858702898025513,
+            "divergence": {
+              "overall_score": 0.08,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.4,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "gain_exp",
+                  0.4
+                ],
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6153846153846154,
+                "passed": 16,
+                "total": 26
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.5,
+                "passed": 13,
+                "total": 26
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.5,
+                "passed": 13,
+                "total": 26
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6153846153846154,
+                "passed": 16,
+                "total": 26
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6153846153846154,
+                "passed": 16,
+                "total": 26
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.6153846153846154,
+            "passed": 16,
+            "total": 26,
+            "elapsed": 13.858702898025513,
+            "divergence": {
+              "overall_score": 0.08,
+              "per_method": {
+                "attack": 0.0,
+                "heal": 0.0,
+                "gain_exp": 0.4,
+                "level_up": 0.0,
+                "is_alive": 0.0
+              },
+              "most_divergent": [
+                [
+                  "gain_exp",
+                  0.4
+                ],
+                [
+                  "attack",
+                  0.0
+                ],
+                [
+                  "heal",
+                  0.0
+                ],
+                [
+                  "level_up",
+                  0.0
+                ],
+                [
+                  "is_alive",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.053832
+    },
+    {
+      "task_id": "ClassEval_65",
+      "class_name": "NumberWordFormatter",
+      "n_tests": 28,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.6785714285714286,
+            "passed": 19,
+            "total": 28,
+            "elapsed": 17.469537019729614
+          },
+          "majority": {
+            "pass_rate": 0.8928571428571429,
+            "passed": 25,
+            "total": 28,
+            "elapsed": 36.740078926086426,
+            "divergence": {
+              "overall_score": 0.08,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.4,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.0
+              },
+              "most_divergent": [
+                [
+                  "format_string",
+                  0.4
+                ],
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ],
+                [
+                  "parse_more",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.8928571428571429,
+                "passed": 25,
+                "total": 28
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.8928571428571429,
+                "passed": 25,
+                "total": 28
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.8928571428571429,
+                "passed": 25,
+                "total": 28
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6785714285714286,
+                "passed": 19,
+                "total": 28
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6785714285714286,
+                "passed": 19,
+                "total": 28
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.8928571428571429,
+            "passed": 25,
+            "total": 28,
+            "elapsed": 36.740078926086426,
+            "divergence": {
+              "overall_score": 0.08,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.4,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.0
+              },
+              "most_divergent": [
+                [
+                  "format_string",
+                  0.4
+                ],
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ],
+                [
+                  "parse_more",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 13.73343300819397
+          },
+          "majority": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 19.771638870239258,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.0,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.0
+              },
+              "most_divergent": [
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "format_string",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ],
+                [
+                  "parse_more",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 19.771638870239258,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.0,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.0
+              },
+              "most_divergent": [
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "format_string",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ],
+                [
+                  "parse_more",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 14.447330951690674
+          },
+          "majority": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 18.691691875457764,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.0,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.0
+              },
+              "most_divergent": [
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "format_string",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ],
+                [
+                  "parse_more",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 18.691691875457764,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.0,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.0
+              },
+              "most_divergent": [
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "format_string",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ],
+                [
+                  "parse_more",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.35714285714285715,
+            "passed": 10,
+            "total": 28,
+            "elapsed": 8.905417919158936
+          },
+          "majority": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 14.68293285369873,
+            "divergence": {
+              "overall_score": 0.039999999999999994,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.0,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "parse_more",
+                  0.19999999999999996
+                ],
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "format_string",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.35714285714285715,
+                "passed": 10,
+                "total": 28
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.35714285714285715,
+                "passed": 10,
+                "total": 28
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.35714285714285715,
+                "passed": 10,
+                "total": 28
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.35714285714285715,
+                "passed": 10,
+                "total": 28
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.5,
+                "passed": 14,
+                "total": 28
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28,
+            "elapsed": 14.68293285369873,
+            "divergence": {
+              "overall_score": 0.039999999999999994,
+              "per_method": {
+                "format": 0.0,
+                "format_string": 0.0,
+                "trans_two": 0.0,
+                "trans_three": 0.0,
+                "parse_more": 0.19999999999999996
+              },
+              "most_divergent": [
+                [
+                  "parse_more",
+                  0.19999999999999996
+                ],
+                [
+                  "format",
+                  0.0
+                ],
+                [
+                  "format_string",
+                  0.0
+                ],
+                [
+                  "trans_two",
+                  0.0
+                ],
+                [
+                  "trans_three",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.11688
+    },
+    {
+      "task_id": "ClassEval_82",
+      "class_name": "StockPortfolioTracker",
+      "n_tests": 38,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38,
+            "elapsed": 12.019933223724365
+          },
+          "majority": {
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38,
+            "elapsed": 19.08857798576355,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.0,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.0,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "buy_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.7631578947368421,
+                "passed": 29,
+                "total": 38
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.7631578947368421,
+                "passed": 29,
+                "total": 38
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.7631578947368421,
+                "passed": 29,
+                "total": 38
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.7631578947368421,
+                "passed": 29,
+                "total": 38
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.7631578947368421,
+                "passed": 29,
+                "total": 38
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.7631578947368421,
+            "passed": 29,
+            "total": 38,
+            "elapsed": 19.08857798576355,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.0,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.0,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "buy_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38,
+            "elapsed": 10.235543727874756
+          },
+          "majority": {
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38,
+            "elapsed": 15.939270973205566,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.0,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.0,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "buy_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38,
+            "elapsed": 15.939270973205566,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.0,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.0,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "buy_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38,
+            "elapsed": 8.494599103927612
+          },
+          "majority": {
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38,
+            "elapsed": 14.712400197982788,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.0,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.0,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "buy_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.5263157894736842,
+                "passed": 20,
+                "total": 38
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.5263157894736842,
+            "passed": 20,
+            "total": 38,
+            "elapsed": 14.712400197982788,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.0,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.0,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "buy_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.15789473684210525,
+            "passed": 6,
+            "total": 38,
+            "elapsed": 5.674930095672607
+          },
+          "majority": {
+            "pass_rate": 0.3157894736842105,
+            "passed": 12,
+            "total": 38,
+            "elapsed": 17.583155155181885,
+            "divergence": {
+              "overall_score": 0.1142857142857143,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.4,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.4,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "buy_stock",
+                  0.4
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.4
+                ],
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.3157894736842105,
+                "passed": 12,
+                "total": 38
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.15789473684210525,
+                "passed": 6,
+                "total": 38
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.15789473684210525,
+                "passed": 6,
+                "total": 38
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.3157894736842105,
+                "passed": 12,
+                "total": 38
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.15789473684210525,
+                "passed": 6,
+                "total": 38
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.18421052631578946,
+            "passed": 7,
+            "total": 38,
+            "elapsed": 17.583155155181885,
+            "divergence": {
+              "overall_score": 0.1142857142857143,
+              "per_method": {
+                "add_stock": 0.0,
+                "remove_stock": 0.0,
+                "buy_stock": 0.4,
+                "sell_stock": 0.0,
+                "calculate_portfolio_value": 0.4,
+                "get_portfolio_summary": 0.0,
+                "get_stock_value": 0.0
+              },
+              "most_divergent": [
+                [
+                  "buy_stock",
+                  0.4
+                ],
+                [
+                  "calculate_portfolio_value",
+                  0.4
+                ],
+                [
+                  "add_stock",
+                  0.0
+                ],
+                [
+                  "remove_stock",
+                  0.0
+                ],
+                [
+                  "sell_stock",
+                  0.0
+                ],
+                [
+                  "get_portfolio_summary",
+                  0.0
+                ],
+                [
+                  "get_stock_value",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.07392599999999999
+    },
+    {
+      "task_id": "ClassEval_18",
+      "class_name": "CamelCaseMap",
+      "n_tests": 37,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 8.917111158370972
+          },
+          "majority": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 15.10867190361023,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 15.10867190361023,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 5.41646409034729
+          },
+          "majority": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 11.835313081741333,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 11.835313081741333,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 5.326444149017334
+          },
+          "majority": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 11.268807888031006,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.972972972972973,
+                "passed": 36,
+                "total": 37
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37,
+            "elapsed": 11.268807888031006,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37,
+            "elapsed": 3.7103302478790283
+          },
+          "majority": {
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37,
+            "elapsed": 9.801079988479614,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 1.0,
+                "passed": 37,
+                "total": 37
+              },
+              {
+                "id": 1,
+                "pass_rate": 1.0,
+                "passed": 37,
+                "total": 37
+              },
+              {
+                "id": 2,
+                "pass_rate": 1.0,
+                "passed": 37,
+                "total": 37
+              },
+              {
+                "id": 3,
+                "pass_rate": 1.0,
+                "passed": 37,
+                "total": 37
+              },
+              {
+                "id": 4,
+                "pass_rate": 1.0,
+                "passed": 37,
+                "total": 37
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37,
+            "elapsed": 9.801079988479614,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "__getitem__": 0.0,
+                "__setitem__": 0.0,
+                "__delitem__": 0.0,
+                "__iter__": 0.0,
+                "__len__": 0.0,
+                "_convert_key": 0.0,
+                "_to_camel_case": 0.0
+              },
+              "most_divergent": [
+                [
+                  "__getitem__",
+                  0.0
+                ],
+                [
+                  "__setitem__",
+                  0.0
+                ],
+                [
+                  "__delitem__",
+                  0.0
+                ],
+                [
+                  "__iter__",
+                  0.0
+                ],
+                [
+                  "__len__",
+                  0.0
+                ],
+                [
+                  "_convert_key",
+                  0.0
+                ],
+                [
+                  "_to_camel_case",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.039297
+    },
+    {
+      "task_id": "ClassEval_4",
+      "class_name": "AssessmentSystem",
+      "n_tests": 31,
+      "levels": {
+        "L0": {
+          "single": {
+            "pass_rate": 0.967741935483871,
+            "passed": 30,
+            "total": 31,
+            "elapsed": 11.09294319152832
+          },
+          "majority": {
+            "pass_rate": 0.967741935483871,
+            "passed": 30,
+            "total": 31,
+            "elapsed": 16.564388275146484,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.967741935483871,
+                "passed": 30,
+                "total": 31
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.967741935483871,
+                "passed": 30,
+                "total": 31
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.967741935483871,
+                "passed": 30,
+                "total": 31
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.967741935483871,
+                "passed": 30,
+                "total": 31
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.967741935483871,
+                "passed": 30,
+                "total": 31
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.967741935483871,
+            "passed": 30,
+            "total": 31,
+            "elapsed": 16.564388275146484,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L1": {
+          "single": {
+            "pass_rate": 0.7741935483870968,
+            "passed": 24,
+            "total": 31,
+            "elapsed": 8.111029148101807
+          },
+          "majority": {
+            "pass_rate": 0.7741935483870968,
+            "passed": 24,
+            "total": 31,
+            "elapsed": 13.640630960464478,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.7741935483870968,
+            "passed": 24,
+            "total": 31,
+            "elapsed": 13.640630960464478,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L2": {
+          "single": {
+            "pass_rate": 0.7741935483870968,
+            "passed": 24,
+            "total": 31,
+            "elapsed": 7.264055013656616
+          },
+          "majority": {
+            "pass_rate": 0.7741935483870968,
+            "passed": 24,
+            "total": 31,
+            "elapsed": 12.759059190750122,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.7741935483870968,
+                "passed": 24,
+                "total": 31
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.7741935483870968,
+            "passed": 24,
+            "total": 31,
+            "elapsed": 12.759059190750122,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        "L3": {
+          "single": {
+            "pass_rate": 0.6129032258064516,
+            "passed": 19,
+            "total": 31,
+            "elapsed": 5.5148820877075195
+          },
+          "majority": {
+            "pass_rate": 0.6129032258064516,
+            "passed": 19,
+            "total": 31,
+            "elapsed": 11.223721981048584,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            },
+            "individual_results": [
+              {
+                "id": 0,
+                "pass_rate": 0.6129032258064516,
+                "passed": 19,
+                "total": 31
+              },
+              {
+                "id": 1,
+                "pass_rate": 0.6129032258064516,
+                "passed": 19,
+                "total": 31
+              },
+              {
+                "id": 2,
+                "pass_rate": 0.6129032258064516,
+                "passed": 19,
+                "total": 31
+              },
+              {
+                "id": 3,
+                "pass_rate": 0.6129032258064516,
+                "passed": 19,
+                "total": 31
+              },
+              {
+                "id": 4,
+                "pass_rate": 0.6129032258064516,
+                "passed": 19,
+                "total": 31
+              }
+            ]
+          },
+          "divresolve": {
+            "pass_rate": 0.6129032258064516,
+            "passed": 19,
+            "total": 31,
+            "elapsed": 11.223721981048584,
+            "divergence": {
+              "overall_score": 0.0,
+              "per_method": {
+                "add_student": 0.0,
+                "add_course_score": 0.0,
+                "get_gpa": 0.0,
+                "get_all_students_with_fail_course": 0.0,
+                "get_course_average": 0.0,
+                "get_top_student": 0.0
+              },
+              "most_divergent": [
+                [
+                  "add_student",
+                  0.0
+                ],
+                [
+                  "add_course_score",
+                  0.0
+                ],
+                [
+                  "get_gpa",
+                  0.0
+                ],
+                [
+                  "get_all_students_with_fail_course",
+                  0.0
+                ],
+                [
+                  "get_course_average",
+                  0.0
+                ],
+                [
+                  "get_top_student",
+                  0.0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "cost": 0.053049000000000006
+    }
+  ]
+}

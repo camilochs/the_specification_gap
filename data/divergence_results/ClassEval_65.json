@@ -1,0 +1,472 @@
+{
+  "task_id": "ClassEval_65",
+  "class_name": "NumberWordFormatter",
+  "n_tests": 28,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.6785714285714286,
+        "passed": 19,
+        "total": 28,
+        "elapsed": 17.469537019729614
+      },
+      "majority": {
+        "pass_rate": 0.8928571428571429,
+        "passed": 25,
+        "total": 28,
+        "elapsed": 36.740078926086426,
+        "divergence": {
+          "overall_score": 0.08,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.4,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.0
+          },
+          "most_divergent": [
+            [
+              "format_string",
+              0.4
+            ],
+            [
+              "format",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ],
+            [
+              "parse_more",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.8928571428571429,
+            "passed": 25,
+            "total": 28
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.8928571428571429,
+            "passed": 25,
+            "total": 28
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.8928571428571429,
+            "passed": 25,
+            "total": 28
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.6785714285714286,
+            "passed": 19,
+            "total": 28
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.6785714285714286,
+            "passed": 19,
+            "total": 28
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.8928571428571429,
+        "passed": 25,
+        "total": 28,
+        "elapsed": 36.740078926086426,
+        "divergence": {
+          "overall_score": 0.08,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.4,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.0
+          },
+          "most_divergent": [
+            [
+              "format_string",
+              0.4
+            ],
+            [
+              "format",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ],
+            [
+              "parse_more",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 13.73343300819397
+      },
+      "majority": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 19.771638870239258,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.0,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.0
+          },
+          "most_divergent": [
+            [
+              "format",
+              0.0
+            ],
+            [
+              "format_string",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ],
+            [
+              "parse_more",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 19.771638870239258,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.0,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.0
+          },
+          "most_divergent": [
+            [
+              "format",
+              0.0
+            ],
+            [
+              "format_string",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ],
+            [
+              "parse_more",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 14.447330951690674
+      },
+      "majority": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 18.691691875457764,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.0,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.0
+          },
+          "most_divergent": [
+            [
+              "format",
+              0.0
+            ],
+            [
+              "format_string",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ],
+            [
+              "parse_more",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 18.691691875457764,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.0,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.0
+          },
+          "most_divergent": [
+            [
+              "format",
+              0.0
+            ],
+            [
+              "format_string",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ],
+            [
+              "parse_more",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.35714285714285715,
+        "passed": 10,
+        "total": 28,
+        "elapsed": 8.905417919158936
+      },
+      "majority": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 14.68293285369873,
+        "divergence": {
+          "overall_score": 0.039999999999999994,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.0,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "parse_more",
+              0.19999999999999996
+            ],
+            [
+              "format",
+              0.0
+            ],
+            [
+              "format_string",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.35714285714285715,
+            "passed": 10,
+            "total": 28
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.35714285714285715,
+            "passed": 10,
+            "total": 28
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.35714285714285715,
+            "passed": 10,
+            "total": 28
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.35714285714285715,
+            "passed": 10,
+            "total": 28
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.5,
+            "passed": 14,
+            "total": 28
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.5,
+        "passed": 14,
+        "total": 28,
+        "elapsed": 14.68293285369873,
+        "divergence": {
+          "overall_score": 0.039999999999999994,
+          "per_method": {
+            "format": 0.0,
+            "format_string": 0.0,
+            "trans_two": 0.0,
+            "trans_three": 0.0,
+            "parse_more": 0.19999999999999996
+          },
+          "most_divergent": [
+            [
+              "parse_more",
+              0.19999999999999996
+            ],
+            [
+              "format",
+              0.0
+            ],
+            [
+              "format_string",
+              0.0
+            ],
+            [
+              "trans_two",
+              0.0
+            ],
+            [
+              "trans_three",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.11688
+}

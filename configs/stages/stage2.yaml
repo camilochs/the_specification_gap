@@ -1,0 +1,28 @@
+# Stage 2: Core Baselines — same 20 tasks x B3, B4, A1 (~$11)
+# Goal: Fill in the B1 -> B3 -> B4 -> B5 progression and test ablation A1.
+tasks:
+  - data-sa-001
+  - data-sa-004
+  - data-sa-026
+  - data-sa-028
+  - di-text-001
+  - di-text-002
+  - dm-csv-001
+  - dm-csv-007
+  - dm-csv-010
+  - dm-csv-011
+  - ml-binary-009
+  - ml-binary-013
+  - ml-cluster-009
+  - ml-cluster-010
+  - ml-competition-001
+  - ml-competition-003
+  - ml-multi-003
+  - ml-regression-002
+  - ml-regression-004
+  - ml-regression-011
+
+baselines:
+  - b3_multi_no_contracts
+  - b4_multi_declaration
+  - a1_neural_only

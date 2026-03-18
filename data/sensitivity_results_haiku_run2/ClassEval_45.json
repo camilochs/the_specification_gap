@@ -1,0 +1,373 @@
+{
+  "task_id": "ClassEval_45",
+  "class_name": "ImageProcessor",
+  "group_a": [
+    "load_image",
+    "resize_image",
+    "adjust_brightness"
+  ],
+  "group_b": [
+    "save_image",
+    "rotate_image"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.image",
+            "description": "Bidirectional state dependency: both agents read and write self.image across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "image": "self.image = None"
+      },
+      "init_b": {
+        "image": "self.image = None"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.image",
+            "description": "Bidirectional state dependency: both agents read and write self.image across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "image": "self.image = None",
+        "image_path": "self.image_path = None"
+      },
+      "init_b": {
+        "image": "self.image = None",
+        "image_path": "self.image_path = None"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.image",
+            "description": "Bidirectional state dependency: both agents read and write self.image across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "image": "self.image = None",
+        "image_path": "self.image_path = None"
+      },
+      "init_b": {
+        "image": "self.image = None"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.image",
+            "description": "Bidirectional state dependency: both agents read and write self.image across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "image": "self.image = None",
+        "image_path": "self.image_path = None"
+      },
+      "init_b": {
+        "image": "self.image = None",
+        "image_path": "self.image_path = None"
+      }
+    }
+  },
+  "cost": 0.022397599999999795
+}

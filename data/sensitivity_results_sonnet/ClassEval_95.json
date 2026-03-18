@@ -1,0 +1,441 @@
+{
+  "task_id": "ClassEval_95",
+  "class_name": "Warehouse",
+  "group_a": [
+    "add_product",
+    "get_product_quantity",
+    "change_order_status"
+  ],
+  "group_b": [
+    "update_product_quantity",
+    "create_order",
+    "track_order"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 32,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 PASSED [": "3%]",
+          "test_add_product_2 PASSED [": "6%]",
+          "test_add_product_3 PASSED [": "9%]",
+          "test_add_product_4 PASSED [": "12%]",
+          "test_add_product_5 PASSED [": "15%]",
+          "test_add_product_6 PASSED [": "18%]",
+          "test_update_product_quantity_1 PASSED [": "21%]",
+          "test_update_product_quantity_2 PASSED [": "25%]",
+          "test_update_product_quantity_3 PASSED [": "28%]",
+          "test_update_product_quantity_4 PASSED [": "31%]",
+          "test_update_product_quantity_5 PASSED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 PASSED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 PASSED [": "59%]",
+          "test_create_order_4 PASSED [": "62%]",
+          "test_create_order_5 PASSED [": "65%]",
+          "test_change_order_status_1 PASSED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 PASSED [": "75%]",
+          "test_change_order_status_4 PASSED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 PASSED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 PASSED [": "90%]",
+          "test_track_order_4 PASSED [": "93%]",
+          "test_track_order_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 1.0,
+        "passed": 32,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 PASSED [": "3%]",
+          "test_add_product_2 PASSED [": "6%]",
+          "test_add_product_3 PASSED [": "9%]",
+          "test_add_product_4 PASSED [": "12%]",
+          "test_add_product_5 PASSED [": "15%]",
+          "test_add_product_6 PASSED [": "18%]",
+          "test_update_product_quantity_1 PASSED [": "21%]",
+          "test_update_product_quantity_2 PASSED [": "25%]",
+          "test_update_product_quantity_3 PASSED [": "28%]",
+          "test_update_product_quantity_4 PASSED [": "31%]",
+          "test_update_product_quantity_5 PASSED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 PASSED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 PASSED [": "59%]",
+          "test_create_order_4 PASSED [": "62%]",
+          "test_create_order_5 PASSED [": "65%]",
+          "test_change_order_status_1 PASSED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 PASSED [": "75%]",
+          "test_change_order_status_4 PASSED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 PASSED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 PASSED [": "90%]",
+          "test_track_order_4 PASSED [": "93%]",
+          "test_track_order_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "inventory": "self.inventory = {}",
+        "orders": "self.orders = {}"
+      },
+      "init_b": {
+        "inventory": "self.inventory = {}",
+        "orders": "self.orders = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 32,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 PASSED [": "3%]",
+          "test_add_product_2 PASSED [": "6%]",
+          "test_add_product_3 PASSED [": "9%]",
+          "test_add_product_4 PASSED [": "12%]",
+          "test_add_product_5 PASSED [": "15%]",
+          "test_add_product_6 PASSED [": "18%]",
+          "test_update_product_quantity_1 PASSED [": "21%]",
+          "test_update_product_quantity_2 PASSED [": "25%]",
+          "test_update_product_quantity_3 PASSED [": "28%]",
+          "test_update_product_quantity_4 PASSED [": "31%]",
+          "test_update_product_quantity_5 PASSED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 PASSED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 PASSED [": "59%]",
+          "test_create_order_4 PASSED [": "62%]",
+          "test_create_order_5 PASSED [": "65%]",
+          "test_change_order_status_1 PASSED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 PASSED [": "75%]",
+          "test_change_order_status_4 PASSED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 PASSED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 PASSED [": "90%]",
+          "test_track_order_4 PASSED [": "93%]",
+          "test_track_order_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.28125,
+        "passed": 9,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 FAILED [": "3%]",
+          "test_add_product_2 FAILED [": "6%]",
+          "test_add_product_3 FAILED [": "9%]",
+          "test_add_product_4 FAILED [": "12%]",
+          "test_add_product_5 FAILED [": "15%]",
+          "test_add_product_6 FAILED [": "18%]",
+          "test_update_product_quantity_1 FAILED [": "21%]",
+          "test_update_product_quantity_2 FAILED [": "25%]",
+          "test_update_product_quantity_3 FAILED [": "28%]",
+          "test_update_product_quantity_4 FAILED [": "31%]",
+          "test_update_product_quantity_5 FAILED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 FAILED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 FAILED [": "59%]",
+          "test_create_order_4 FAILED [": "62%]",
+          "test_create_order_5 FAILED [": "65%]",
+          "test_change_order_status_1 FAILED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 FAILED [": "75%]",
+          "test_change_order_status_4 FAILED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 FAILED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 FAILED [": "90%]",
+          "test_track_order_4 FAILED [": "93%]",
+          "test_track_order_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 3,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.orders",
+            "description": "Agents disagree on type of self.orders",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.inventory",
+            "description": "Agents disagree on type of self.inventory",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.inventory",
+            "description": "Agents use self.inventory as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.inventory",
+            "description": "Cross-boundary state mutation: self.inventory is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "inventory": "self.inventory = []  # list of dicts: {'product_id': int, 'name': str, 'quantity': int}",
+        "orders": "self.orders = []     # list of dicts: {'order_id': int, 'status': str, ...}"
+      },
+      "init_b": {
+        "inventory": "self.inventory = {}  # product_id -> quantity",
+        "orders": "self.orders = {}     # order_id -> order_data"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.5625,
+        "passed": 18,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 PASSED [": "3%]",
+          "test_add_product_2 PASSED [": "6%]",
+          "test_add_product_3 PASSED [": "9%]",
+          "test_add_product_4 PASSED [": "12%]",
+          "test_add_product_5 PASSED [": "15%]",
+          "test_add_product_6 FAILED [": "18%]",
+          "test_update_product_quantity_1 FAILED [": "21%]",
+          "test_update_product_quantity_2 FAILED [": "25%]",
+          "test_update_product_quantity_3 PASSED [": "28%]",
+          "test_update_product_quantity_4 FAILED [": "31%]",
+          "test_update_product_quantity_5 FAILED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 FAILED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 FAILED [": "59%]",
+          "test_create_order_4 FAILED [": "62%]",
+          "test_create_order_5 FAILED [": "65%]",
+          "test_change_order_status_1 PASSED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 PASSED [": "75%]",
+          "test_change_order_status_4 PASSED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 FAILED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 FAILED [": "90%]",
+          "test_track_order_4 FAILED [": "93%]",
+          "test_track_order_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.28125,
+        "passed": 9,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 FAILED [": "3%]",
+          "test_add_product_2 FAILED [": "6%]",
+          "test_add_product_3 FAILED [": "9%]",
+          "test_add_product_4 FAILED [": "12%]",
+          "test_add_product_5 FAILED [": "15%]",
+          "test_add_product_6 FAILED [": "18%]",
+          "test_update_product_quantity_1 FAILED [": "21%]",
+          "test_update_product_quantity_2 FAILED [": "25%]",
+          "test_update_product_quantity_3 FAILED [": "28%]",
+          "test_update_product_quantity_4 FAILED [": "31%]",
+          "test_update_product_quantity_5 FAILED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 FAILED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 FAILED [": "59%]",
+          "test_create_order_4 FAILED [": "62%]",
+          "test_create_order_5 FAILED [": "65%]",
+          "test_change_order_status_1 FAILED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 FAILED [": "75%]",
+          "test_change_order_status_4 FAILED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 FAILED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 FAILED [": "90%]",
+          "test_track_order_4 FAILED [": "93%]",
+          "test_track_order_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "type_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.orders",
+            "description": "Agents disagree on type of self.orders",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "inventory": "self.inventory = []  # List of product dictionaries",
+        "orders": "self.orders = []     # List of order dictionaries"
+      },
+      "init_b": {
+        "products": "self.products = {}  # product_id -> {'quantity': int}",
+        "orders": "self.orders = {}    # order_id -> {'product_id': int, 'quantity': int, 'status': str}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5625,
+        "passed": 18,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 PASSED [": "3%]",
+          "test_add_product_2 PASSED [": "6%]",
+          "test_add_product_3 PASSED [": "9%]",
+          "test_add_product_4 PASSED [": "12%]",
+          "test_add_product_5 PASSED [": "15%]",
+          "test_add_product_6 FAILED [": "18%]",
+          "test_update_product_quantity_1 FAILED [": "21%]",
+          "test_update_product_quantity_2 FAILED [": "25%]",
+          "test_update_product_quantity_3 PASSED [": "28%]",
+          "test_update_product_quantity_4 FAILED [": "31%]",
+          "test_update_product_quantity_5 FAILED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 FAILED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 FAILED [": "59%]",
+          "test_create_order_4 FAILED [": "62%]",
+          "test_create_order_5 FAILED [": "65%]",
+          "test_change_order_status_1 PASSED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 PASSED [": "75%]",
+          "test_change_order_status_4 PASSED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 FAILED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 FAILED [": "90%]",
+          "test_track_order_4 FAILED [": "93%]",
+          "test_track_order_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.28125,
+        "passed": 9,
+        "total": 32,
+        "per_test": {
+          "test_add_product_1 FAILED [": "3%]",
+          "test_add_product_2 FAILED [": "6%]",
+          "test_add_product_3 FAILED [": "9%]",
+          "test_add_product_4 FAILED [": "12%]",
+          "test_add_product_5 FAILED [": "15%]",
+          "test_add_product_6 FAILED [": "18%]",
+          "test_update_product_quantity_1 FAILED [": "21%]",
+          "test_update_product_quantity_2 FAILED [": "25%]",
+          "test_update_product_quantity_3 FAILED [": "28%]",
+          "test_update_product_quantity_4 FAILED [": "31%]",
+          "test_update_product_quantity_5 FAILED [": "34%]",
+          "test_get_product_quantity_1 PASSED [": "37%]",
+          "test_get_product_quantity_2 PASSED [": "40%]",
+          "test_get_product_quantity_3 PASSED [": "43%]",
+          "test_get_product_quantity_4 PASSED [": "46%]",
+          "test_get_product_quantity_5 PASSED [": "50%]",
+          "test_create_order_1 FAILED [": "53%]",
+          "test_create_order_2 PASSED [": "56%]",
+          "test_create_order_3 FAILED [": "59%]",
+          "test_create_order_4 FAILED [": "62%]",
+          "test_create_order_5 FAILED [": "65%]",
+          "test_change_order_status_1 FAILED [": "68%]",
+          "test_change_order_status_2 PASSED [": "71%]",
+          "test_change_order_status_3 FAILED [": "75%]",
+          "test_change_order_status_4 FAILED [": "78%]",
+          "test_change_order_status_5 PASSED [": "81%]",
+          "test_track_order_1 FAILED [": "84%]",
+          "test_track_order_2 PASSED [": "87%]",
+          "test_track_order_3 FAILED [": "90%]",
+          "test_track_order_4 FAILED [": "93%]",
+          "test_track_order_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.orders",
+            "description": "Agents disagree on type of self.orders",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.products",
+            "description": "Agents disagree on type of self.products",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "products": "self.products = []",
+        "orders": "self.orders = []"
+      },
+      "init_b": {
+        "products": "self.products = {}  # product_id -> {'name': str, 'quantity': int, 'price': float}",
+        "orders": "self.orders = {}    # order_id -> {'product_id': str, 'quantity': int, 'status': str}"
+      }
+    }
+  },
+  "cost": 0.11372399999999999
+}

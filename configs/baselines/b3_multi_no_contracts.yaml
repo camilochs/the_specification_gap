@@ -1,0 +1,7 @@
+baseline: "b3_multi_no_contracts"
+
+protocol:
+  max_rounds: 3
+  enable_contracts: false
+  enable_symbolic_verification: false
+  enable_neural_verification: false

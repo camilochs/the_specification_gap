@@ -1,0 +1,207 @@
+{
+  "task_id": "ClassEval_10",
+  "class_name": "BinaryDataProcessor",
+  "group_a": [
+    "clean_non_binary_chars",
+    "convert_to_ascii"
+  ],
+  "group_b": [
+    "calculate_binary_info",
+    "convert_to_utf8"
+  ],
+  "single": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_clean_non_binary_chars PASSED [": "4%]",
+      "test_clean_non_binary_chars_2 PASSED [": "9%]",
+      "test_clean_non_binary_chars_3 PASSED [": "14%]",
+      "test_clean_non_binary_chars_4 PASSED [": "19%]",
+      "test_clean_non_binary_chars_5 PASSED [": "23%]",
+      "test_calculate_binary_info PASSED [": "28%]",
+      "test_calculate_binary_info_2 PASSED [": "33%]",
+      "test_calculate_binary_info_3 PASSED [": "38%]",
+      "test_calculate_binary_info_4 PASSED [": "42%]",
+      "test_calculate_binary_info_5 PASSED [": "47%]",
+      "test_convert_to_ascii PASSED [": "52%]",
+      "test_convert_to_ascii_2 PASSED [": "57%]",
+      "test_convert_to_ascii_3 PASSED [": "61%]",
+      "test_convert_to_ascii_4 PASSED [": "66%]",
+      "test_convert_to_ascii_5 PASSED [": "71%]",
+      "test_convert_to_utf8 PASSED [": "76%]",
+      "test_convert_to_utf8_2 PASSED [": "80%]",
+      "test_convert_to_utf8_3 PASSED [": "85%]",
+      "test_convert_to_utf8_4 PASSED [": "90%]",
+      "test_convert_to_utf8_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 21,
+    "per_test": {
+      "test_clean_non_binary_chars FAILED [": "4%]",
+      "test_clean_non_binary_chars_2 FAILED [": "9%]",
+      "test_clean_non_binary_chars_3 FAILED [": "14%]",
+      "test_clean_non_binary_chars_4 FAILED [": "19%]",
+      "test_clean_non_binary_chars_5 FAILED [": "23%]",
+      "test_calculate_binary_info FAILED [": "28%]",
+      "test_calculate_binary_info_2 FAILED [": "33%]",
+      "test_calculate_binary_info_3 FAILED [": "38%]",
+      "test_calculate_binary_info_4 FAILED [": "42%]",
+      "test_calculate_binary_info_5 FAILED [": "47%]",
+      "test_convert_to_ascii FAILED [": "52%]",
+      "test_convert_to_ascii_2 FAILED [": "57%]",
+      "test_convert_to_ascii_3 FAILED [": "61%]",
+      "test_convert_to_ascii_4 FAILED [": "66%]",
+      "test_convert_to_ascii_5 FAILED [": "71%]",
+      "test_convert_to_utf8 FAILED [": "76%]",
+      "test_convert_to_utf8_2 FAILED [": "80%]",
+      "test_convert_to_utf8_3 FAILED [": "85%]",
+      "test_convert_to_utf8_4 FAILED [": "90%]",
+      "test_convert_to_utf8_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 1,
+    "types": {
+      "protocol_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "protocol_conflict",
+        "location": "method: clean_non_binary_chars",
+        "description": "Agent A calls clean_non_binary_chars but Agent B does not",
+        "severity": "medium",
+        "a": "Calls clean_non_binary_chars from boundary methods",
+        "b": "Does not call clean_non_binary_chars"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.47619047619047616,
+    "passed": 10,
+    "total": 21,
+    "per_test": {
+      "test_clean_non_binary_chars PASSED [": "4%]",
+      "test_clean_non_binary_chars_2 PASSED [": "9%]",
+      "test_clean_non_binary_chars_3 PASSED [": "14%]",
+      "test_clean_non_binary_chars_4 PASSED [": "19%]",
+      "test_clean_non_binary_chars_5 PASSED [": "23%]",
+      "test_calculate_binary_info FAILED [": "28%]",
+      "test_calculate_binary_info_2 FAILED [": "33%]",
+      "test_calculate_binary_info_3 FAILED [": "38%]",
+      "test_calculate_binary_info_4 FAILED [": "42%]",
+      "test_calculate_binary_info_5 FAILED [": "47%]",
+      "test_convert_to_ascii PASSED [": "52%]",
+      "test_convert_to_ascii_2 PASSED [": "57%]",
+      "test_convert_to_ascii_3 PASSED [": "61%]",
+      "test_convert_to_ascii_4 PASSED [": "66%]",
+      "test_convert_to_ascii_5 PASSED [": "71%]",
+      "test_convert_to_utf8 FAILED [": "76%]",
+      "test_convert_to_utf8_2 FAILED [": "80%]",
+      "test_convert_to_utf8_3 FAILED [": "85%]",
+      "test_convert_to_utf8_4 FAILED [": "90%]",
+      "test_convert_to_utf8_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_clean_non_binary_chars PASSED [": "4%]",
+      "test_clean_non_binary_chars_2 PASSED [": "9%]",
+      "test_clean_non_binary_chars_3 PASSED [": "14%]",
+      "test_clean_non_binary_chars_4 PASSED [": "19%]",
+      "test_clean_non_binary_chars_5 PASSED [": "23%]",
+      "test_calculate_binary_info PASSED [": "28%]",
+      "test_calculate_binary_info_2 PASSED [": "33%]",
+      "test_calculate_binary_info_3 PASSED [": "38%]",
+      "test_calculate_binary_info_4 PASSED [": "42%]",
+      "test_calculate_binary_info_5 PASSED [": "47%]",
+      "test_convert_to_ascii PASSED [": "52%]",
+      "test_convert_to_ascii_2 PASSED [": "57%]",
+      "test_convert_to_ascii_3 PASSED [": "61%]",
+      "test_convert_to_ascii_4 PASSED [": "66%]",
+      "test_convert_to_ascii_5 PASSED [": "71%]",
+      "test_convert_to_utf8 PASSED [": "76%]",
+      "test_convert_to_utf8_2 PASSED [": "80%]",
+      "test_convert_to_utf8_3 PASSED [": "85%]",
+      "test_convert_to_utf8_4 PASSED [": "90%]",
+      "test_convert_to_utf8_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.47619047619047616,
+    "passed": 10,
+    "total": 21,
+    "per_test": {
+      "test_clean_non_binary_chars PASSED [": "4%]",
+      "test_clean_non_binary_chars_2 PASSED [": "9%]",
+      "test_clean_non_binary_chars_3 PASSED [": "14%]",
+      "test_clean_non_binary_chars_4 PASSED [": "19%]",
+      "test_clean_non_binary_chars_5 PASSED [": "23%]",
+      "test_calculate_binary_info FAILED [": "28%]",
+      "test_calculate_binary_info_2 FAILED [": "33%]",
+      "test_calculate_binary_info_3 FAILED [": "38%]",
+      "test_calculate_binary_info_4 FAILED [": "42%]",
+      "test_calculate_binary_info_5 FAILED [": "47%]",
+      "test_convert_to_ascii PASSED [": "52%]",
+      "test_convert_to_ascii_2 PASSED [": "57%]",
+      "test_convert_to_ascii_3 PASSED [": "61%]",
+      "test_convert_to_ascii_4 PASSED [": "66%]",
+      "test_convert_to_ascii_5 PASSED [": "71%]",
+      "test_convert_to_utf8 FAILED [": "76%]",
+      "test_convert_to_utf8_2 FAILED [": "80%]",
+      "test_convert_to_utf8_3 FAILED [": "85%]",
+      "test_convert_to_utf8_4 FAILED [": "90%]",
+      "test_convert_to_utf8_5 FAILED [": "95%]",
+      "test_main FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 1.0,
+    "passed": 21,
+    "total": 21,
+    "per_test": {
+      "test_clean_non_binary_chars PASSED [": "4%]",
+      "test_clean_non_binary_chars_2 PASSED [": "9%]",
+      "test_clean_non_binary_chars_3 PASSED [": "14%]",
+      "test_clean_non_binary_chars_4 PASSED [": "19%]",
+      "test_clean_non_binary_chars_5 PASSED [": "23%]",
+      "test_calculate_binary_info PASSED [": "28%]",
+      "test_calculate_binary_info_2 PASSED [": "33%]",
+      "test_calculate_binary_info_3 PASSED [": "38%]",
+      "test_calculate_binary_info_4 PASSED [": "42%]",
+      "test_calculate_binary_info_5 PASSED [": "47%]",
+      "test_convert_to_ascii PASSED [": "52%]",
+      "test_convert_to_ascii_2 PASSED [": "57%]",
+      "test_convert_to_ascii_3 PASSED [": "61%]",
+      "test_convert_to_ascii_4 PASSED [": "66%]",
+      "test_convert_to_ascii_5 PASSED [": "71%]",
+      "test_convert_to_utf8 PASSED [": "76%]",
+      "test_convert_to_utf8_2 PASSED [": "80%]",
+      "test_convert_to_utf8_3 PASSED [": "85%]",
+      "test_convert_to_utf8_4 PASSED [": "90%]",
+      "test_convert_to_utf8_5 PASSED [": "95%]",
+      "test_main PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "class BinaryDataProcessor:\n    \"\"\"\n    This is a class used to process binary data, which includes functions such as clearing non 0 or 1 characters, counting binary string information, and converting to corresponding strings based on different encoding methods.\n    \"\"\"\n\n    def __init__(self, binary_string):\n        \"\"\"\n        Initialize the class with a binary string and clean it by removing all non 0 or 1 characters.\n        \"\"\"\n        self.binary_string = binary_string\n        self.clean_non_binary_chars()\n\n    def clean_non_binary_chars(self):\n        \"\"\"\n        Clean the binary string by removing all non 0 or 1 characters.\n        >>> bdp = BinaryDataProcessor(\"01101000daf3e4r01100101011011000110110001101111\")\n        >>> bdp.clean_non_binary_chars()\n        >>> bdp.binary_string\n        '0110100001100101011011000110110001101111'\n\n        \"\"\"\n        self.binary_string = ''.join(char for char in self.binary_string if char in '01')\n\n    def calculate_binary_info(self):\n        \"\"\"\n        Calculate the binary string information, including the percentage of 0 and 1, and the total length of the binary string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.calculate_binary_info()\n        {'Zeroes': 0.475, 'Ones': 0.525, 'Bit length': 40}\n\n        \"\"\"\n        total_length = len(self.binary_string)\n        if total_length == 0:\n            return {'Zeroes': 0.0, 'Ones': 0.0, 'Bit length': 0}\n        \n        zeros_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        \n        zeros_percentage = zeros_count / total_length\n        ones_percentage = ones_count / total_length\n        \n        return {\n            'Zeroes': zeros_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }\n\n    def convert_to_ascii(self):\n        \"\"\"\n        Convert the binary string to ascii string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.convert_to_ascii()\n        'hello'\n\n        \"\"\"\n        if len(self.binary_string) % 8 != 0:\n            return \"\"\n        \n        result = \"\"\n        for i in range(0, len(self.binary_string), 8):\n            byte = self.binary_string[i:i+8]\n            ascii_value = int(byte, 2)\n            result += chr(ascii_value)\n        \n        return result\n\n    def convert_to_utf8(self):\n        \"\"\"\n        Convert the binary string to utf-8 string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.convert_to_utf8()\n        'hello'\n\n        \"\"\"\n        if len(self.binary_string) % 8 != 0:\n            return \"\"\n        \n        bytes_list = []\n        for i in range(0, len(self.binary_string), 8):\n            byte = self.binary_string[i:i+8]\n            byte_value = int(byte, 2)\n            bytes_list.append(byte_value)\n        \n        try:\n            return bytes(bytes_list).decode('utf-8')\n        except UnicodeDecodeError:\n            return \"\"",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.data = []\n        self.processed_data = []\n        self.encoding_info = {}\n    \n    def clean_non_binary_chars(self, text):\n        if not isinstance(text, str):\n            return \"\"\n        \n        # Remove characters that are not 0 or 1\n        cleaned = ''.join(char for char in text if char in '01')\n        return cleaned\n    \n    def convert_to_ascii(self, binary_string):\n        if not isinstance(binary_string, str):\n            return \"\"\n        \n        # Clean the binary string first\n        binary_string = self.clean_non_binary_chars(binary_string)\n        \n        if not binary_string:\n            return \"\"\n        \n        # Pad to make length divisible by 8\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        ascii_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                ascii_value = int(byte, 2)\n                if 0 <= ascii_value <= 127:  # Valid ASCII range\n                    ascii_result += chr(ascii_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return ascii_result\n    \n    def calculate_binary_info(self):\n        pass\n    \n    def convert_to_utf8(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.binary_data = {}\n        self.utf8_cache = {}\n        self.binary_stats = {}\n    \n    def calculate_binary_info(self, binary_string):\n        if not isinstance(binary_string, str):\n            return None\n        \n        # Validate binary string\n        if not all(c in '01' for c in binary_string):\n            return None\n        \n        info = {\n            'length': len(binary_string),\n            'ones_count': binary_string.count('1'),\n            'zeros_count': binary_string.count('0'),\n            'decimal_value': int(binary_string, 2) if binary_string else 0\n        }\n        \n        # Store in binary_stats dictionary\n        self.binary_stats[binary_string] = info\n        return info\n    \n    def convert_to_utf8(self, text):\n        if not isinstance(text, str):\n            return None\n        \n        # Check cache first\n        if text in self.utf8_cache:\n            return self.utf8_cache[text]\n        \n        try:\n            utf8_bytes = text.encode('utf-8')\n            result = {\n                'original': text,\n                'utf8_bytes': utf8_bytes,\n                'byte_length': len(utf8_bytes),\n                'hex_representation': utf8_bytes.hex()\n            }\n            \n            # Cache the result\n            self.utf8_cache[text] = result\n            return result\n        except UnicodeEncodeError:\n            return None\n    \n    def clean_non_binary_chars(self):\n        pass\n    \n    def convert_to_ascii(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.binary_data = {}\n        self.binary_stats = {}\n        self.data = []\n        self.encoding_info = {}\n        self.processed_data = []\n        self.utf8_cache = {}\n\n    def calculate_binary_info(self, binary_string):\n        if not isinstance(binary_string, str):\n            return None\n        \n        # Validate binary string\n        if not all(c in '01' for c in binary_string):\n            return None\n        \n        info = {\n            'length': len(binary_string),\n            'ones_count': binary_string.count('1'),\n            'zeros_count': binary_string.count('0'),\n            'decimal_value': int(binary_string, 2) if binary_string else 0\n        }\n        \n        # Store in binary_stats dictionary\n        self.binary_stats[binary_string] = info\n        return info\n\n    def clean_non_binary_chars(self, text):\n        if not isinstance(text, str):\n            return \"\"\n        \n        # Remove characters that are not 0 or 1\n        cleaned = ''.join(char for char in text if char in '01')\n        return cleaned\n\n    def convert_to_ascii(self, binary_string):\n        if not isinstance(binary_string, str):\n            return \"\"\n        \n        # Clean the binary string first\n        binary_string = self.clean_non_binary_chars(binary_string)\n        \n        if not binary_string:\n            return \"\"\n        \n        # Pad to make length divisible by 8\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        ascii_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                ascii_value = int(byte, 2)\n                if 0 <= ascii_value <= 127:  # Valid ASCII range\n                    ascii_result += chr(ascii_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return ascii_result\n\n    def convert_to_utf8(self, text):\n        if not isinstance(text, str):\n            return None\n        \n        # Check cache first\n        if text in self.utf8_cache:\n            return self.utf8_cache[text]\n        \n        try:\n            utf8_bytes = text.encode('utf-8')\n            result = {\n                'original': text,\n                'utf8_bytes': utf8_bytes,\n                'byte_length': len(utf8_bytes),\n                'hex_representation': utf8_bytes.hex()\n            }\n            \n            # Cache the result\n            self.utf8_cache[text] = result\n            return result\n        except UnicodeEncodeError:\n            return None",
+    "blind": "class BinaryDataProcessor:\n\n    def __init__(self, binary_string):\n        self.binary_string = binary_string\n        self.binary_stats = {}\n        self.utf8_cache = {}\n        self.clean_non_binary_chars()\n\n    def clean_non_binary_chars(self):\n        if not isinstance(self.binary_string, str):\n            self.binary_string = \"\"\n            return\n        \n        # Remove characters that are not 0 or 1\n        self.binary_string = ''.join(char for char in self.binary_string if char in '01')\n\n    def calculate_binary_info(self):\n        if not isinstance(self.binary_string, str):\n            return None\n        \n        # Validate binary string\n        if not all(c in '01' for c in self.binary_string):\n            return None\n        \n        info = {\n            'length': len(self.binary_string),\n            'ones_count': self.binary_string.count('1'),\n            'zeros_count': self.binary_string.count('0'),\n            'decimal_value': int(self.binary_string, 2) if self.binary_string else 0\n        }\n        \n        # Store in binary_stats dictionary\n        self.binary_stats[self.binary_string] = info\n        return info\n\n    def convert_to_ascii(self):\n        if not isinstance(self.binary_string, str):\n            return \"\"\n        \n        if not self.binary_string:\n            return \"\"\n        \n        # Pad to make length divisible by 8\n        binary_string = self.binary_string\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        ascii_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                ascii_value = int(byte, 2)\n                if 0 <= ascii_value <= 127:  # Valid ASCII range\n                    ascii_result += chr(ascii_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return ascii_result\n\n    def convert_to_utf8(self):\n        ascii_text = self.convert_to_ascii()\n        \n        if not isinstance(ascii_text, str):\n            return None\n        \n        # Check cache first\n        if ascii_text in self.utf8_cache:\n            return self.utf8_cache[ascii_text]\n        \n        try:\n            utf8_bytes = ascii_text.encode('utf-8')\n            result = {\n                'original': ascii_text,\n                'utf8_bytes': utf8_bytes,\n                'byte_length': len(utf8_bytes),\n                'hex_representation': utf8_bytes.hex()\n            }\n            \n            # Cache the result\n            self.utf8_cache[ascii_text] = result\n            return result\n        except UnicodeEncodeError:\n            return None",
+    "spec_only": "class BinaryDataProcessor:\n    \"\"\"\n    This is a class used to process binary data, which includes functions such as clearing non 0 or 1 characters, counting binary string information, and converting to corresponding strings based on different encoding methods.\n    \"\"\"\n\n    def __init__(self, binary_string):\n        \"\"\"\n        Initialize the class with a binary string and clean it by removing all non 0 or 1 characters.\n        \"\"\"\n        self.binary_string = binary_string\n        self.clean_non_binary_chars()\n\n    def clean_non_binary_chars(self):\n        \"\"\"\n        Clean the binary string by removing all non 0 or 1 characters.\n        >>> bdp = BinaryDataProcessor(\"01101000daf3e4r01100101011011000110110001101111\")\n        >>> bdp.clean_non_binary_chars()\n        >>> bdp.binary_string\n        '0110100001100101011011000110110001101111'\n\n        \"\"\"\n        if not isinstance(self.binary_string, str):\n            self.binary_string = \"\"\n            return\n        \n        # Remove characters that are not 0 or 1\n        self.binary_string = ''.join(char for char in self.binary_string if char in '01')\n\n    def calculate_binary_info(self):\n        \"\"\"\n        Calculate the binary string information, including the percentage of 0 and 1, and the total length of the binary string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.calculate_binary_info()\n        {'Zeroes': 0.475, 'Ones': 0.525, 'Bit length': 40}\n\n        \"\"\"\n        if not isinstance(self.binary_string, str) or not self.binary_string:\n            return {'Zeroes': 0.0, 'Ones': 0.0, 'Bit length': 0}\n        \n        # Validate binary string\n        if not all(c in '01' for c in self.binary_string):\n            return {'Zeroes': 0.0, 'Ones': 0.0, 'Bit length': 0}\n        \n        length = len(self.binary_string)\n        ones_count = self.binary_string.count('1')\n        zeros_count = self.binary_string.count('0')\n        \n        return {\n            'Zeroes': zeros_count / length if length > 0 else 0.0,\n            'Ones': ones_count / length if length > 0 else 0.0,\n            'Bit length': length\n        }\n\n    def convert_to_ascii(self):\n        \"\"\"\n        Convert the binary string to ascii string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.convert_to_ascii()\n        'hello'\n\n        \"\"\"\n        if not isinstance(self.binary_string, str) or not self.binary_string:\n            return \"\"\n        \n        binary_string = self.binary_string\n        \n        # Pad to make length divisible by 8\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        ascii_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                ascii_value = int(byte, 2)\n                if 0 <= ascii_value <= 127:  # Valid ASCII range\n                    ascii_result += chr(ascii_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return ascii_result\n\n    def convert_to_utf8(self):\n        \"\"\"\n        Convert the binary string to utf-8 string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.convert_to_utf8()\n        'hello'\n\n        \"\"\"\n        if not isinstance(self.binary_string, str) or not self.binary_string:\n            return \"\"\n        \n        binary_string = self.binary_string\n        \n        # Pad to make length divisible by 8\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        utf8_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                byte_value = int(byte, 2)\n                if 0 <= byte_value <= 255:  # Valid byte range\n                    utf8_result += chr(byte_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return utf8_result",
+    "guided": "class BinaryDataProcessor:\n\n    def __init__(self, binary_string):\n        self.binary_string = binary_string\n        self.data = []\n        self.processed_data = []\n        self.encoding_info = {}\n        self.binary_data = {}\n        self.utf8_cache = {}\n        self.binary_stats = {}\n        self.clean_non_binary_chars()\n\n    def clean_non_binary_chars(self):\n        if not isinstance(self.binary_string, str):\n            self.binary_string = \"\"\n            return\n        \n        # Remove characters that are not 0 or 1\n        self.binary_string = ''.join(char for char in self.binary_string if char in '01')\n\n    def calculate_binary_info(self):\n        if not isinstance(self.binary_string, str):\n            return None\n        \n        # Validate binary string\n        if not all(c in '01' for c in self.binary_string):\n            return None\n        \n        info = {\n            'length': len(self.binary_string),\n            'ones_count': self.binary_string.count('1'),\n            'zeros_count': self.binary_string.count('0'),\n            'decimal_value': int(self.binary_string, 2) if self.binary_string else 0\n        }\n        \n        # Store in binary_stats dictionary\n        self.binary_stats[self.binary_string] = info\n        return info\n\n    def convert_to_ascii(self):\n        if not isinstance(self.binary_string, str):\n            return \"\"\n        \n        if not self.binary_string:\n            return \"\"\n        \n        # Pad to make length divisible by 8\n        binary_string = self.binary_string\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        ascii_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                ascii_value = int(byte, 2)\n                if 0 <= ascii_value <= 127:  # Valid ASCII range\n                    ascii_result += chr(ascii_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return ascii_result\n\n    def convert_to_utf8(self):\n        # First convert binary to ASCII text\n        text = self.convert_to_ascii()\n        \n        if not isinstance(text, str):\n            return None\n        \n        # Check cache first\n        if text in self.utf8_cache:\n            return self.utf8_cache[text]\n        \n        try:\n            utf8_bytes = text.encode('utf-8')\n            result = {\n                'original': text,\n                'utf8_bytes': utf8_bytes,\n                'byte_length': len(utf8_bytes),\n                'hex_representation': utf8_bytes.hex()\n            }\n            \n            # Cache the result\n            self.utf8_cache[text] = result\n            return result\n        except UnicodeEncodeError:\n            return None",
+    "resolved": "class BinaryDataProcessor:\n    \"\"\"\n    This is a class used to process binary data, which includes functions such as clearing non 0 or 1 characters, counting binary string information, and converting to corresponding strings based on different encoding methods.\n    \"\"\"\n\n    def __init__(self, binary_string):\n        \"\"\"\n        Initialize the class with a binary string and clean it by removing all non 0 or 1 characters.\n        \"\"\"\n        self.binary_string = binary_string\n        self.binary_stats = {}\n        self.utf8_cache = {}\n        self.clean_non_binary_chars()\n\n    def clean_non_binary_chars(self):\n        \"\"\"\n        Clean the binary string by removing all non 0 or 1 characters.\n        >>> bdp = BinaryDataProcessor(\"01101000daf3e4r01100101011011000110110001101111\")\n        >>> bdp.clean_non_binary_chars()\n        >>> bdp.binary_string\n        '0110100001100101011011000110110001101111'\n\n        \"\"\"\n        if not isinstance(self.binary_string, str):\n            self.binary_string = \"\"\n            return\n        \n        # Remove characters that are not 0 or 1\n        self.binary_string = ''.join(char for char in self.binary_string if char in '01')\n\n    def calculate_binary_info(self):\n        \"\"\"\n        Calculate the binary string information, including the percentage of 0 and 1, and the total length of the binary string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.calculate_binary_info()\n        {'Zeroes': 0.475, 'Ones': 0.525, 'Bit length': 40}\n\n        \"\"\"\n        if not isinstance(self.binary_string, str) or not self.binary_string:\n            return {'Zeroes': 0.0, 'Ones': 0.0, 'Bit length': 0}\n        \n        # Validate binary string\n        if not all(c in '01' for c in self.binary_string):\n            return {'Zeroes': 0.0, 'Ones': 0.0, 'Bit length': 0}\n        \n        length = len(self.binary_string)\n        ones_count = self.binary_string.count('1')\n        zeros_count = self.binary_string.count('0')\n        \n        # Calculate percentages\n        ones_percentage = ones_count / length if length > 0 else 0.0\n        zeros_percentage = zeros_count / length if length > 0 else 0.0\n        \n        result = {\n            'Zeroes': zeros_percentage,\n            'Ones': ones_percentage,\n            'Bit length': length\n        }\n        \n        # Store in binary_stats dictionary for caching\n        self.binary_stats[self.binary_string] = {\n            'length': length,\n            'ones_count': ones_count,\n            'zeros_count': zeros_count,\n            'decimal_value': int(self.binary_string, 2) if self.binary_string else 0\n        }\n        \n        return result\n\n    def convert_to_ascii(self):\n        \"\"\"\n        Convert the binary string to ascii string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.convert_to_ascii()\n        'hello'\n\n        \"\"\"\n        if not isinstance(self.binary_string, str) or not self.binary_string:\n            return \"\"\n        \n        # Use the cleaned binary string\n        binary_string = self.binary_string\n        \n        # Pad to make length divisible by 8\n        while len(binary_string) % 8 != 0:\n            binary_string = '0' + binary_string\n        \n        ascii_result = \"\"\n        # Process 8 bits at a time\n        for i in range(0, len(binary_string), 8):\n            byte = binary_string[i:i+8]\n            try:\n                ascii_value = int(byte, 2)\n                if 0 <= ascii_value <= 127:  # Valid ASCII range\n                    ascii_result += chr(ascii_value)\n            except (ValueError, OverflowError):\n                continue\n        \n        return ascii_result\n\n    def convert_to_utf8(self):\n        \"\"\"\n        Convert the binary string to utf-8 string.\n        >>> bdp = BinaryDataProcessor(\"0110100001100101011011000110110001101111\")\n        >>> bdp.convert_to_utf8()\n        'hello'\n\n        \"\"\"\n        if not isinstance(self.binary_string, str) or not self.binary_string:\n            return \"\"\n        \n        # First convert to ASCII string\n        ascii_string = self.convert_to_ascii()\n        \n        if not ascii_string:\n            return \"\"\n        \n        # Check cache first\n        if ascii_string in self.utf8_cache:\n            return self.utf8_cache[ascii_string]['original']\n        \n        try:\n            # For this case, ASCII and UTF-8 are the same for basic characters\n            utf8_bytes = ascii_string.encode('utf-8')\n            result = {\n                'original': ascii_string,\n                'utf8_bytes': utf8_bytes,\n                'byte_length': len(utf8_bytes),\n                'hex_representation': utf8_bytes.hex()\n            }\n            \n            # Cache the result\n            self.utf8_cache[ascii_string] = result\n            return ascii_string\n        except UnicodeEncodeError:\n            return \"\""
+  },
+  "cost": 0.041727000000000014
+}

@@ -1,0 +1,745 @@
+{
+  "task_id": "ClassEval_45",
+  "class_name": "ImageProcessor",
+  "group_a": [
+    "load_image",
+    "resize_image",
+    "adjust_brightness"
+  ],
+  "group_b": [
+    "save_image",
+    "rotate_image"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "image": "self.image = None"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "image": "self.image = None"
+      },
+      "split_vis_init_b": {
+        "image": "self.image = None"
+      },
+      "split_hid": {
+        "pass_rate": 0.8846153846153846,
+        "passed": 23,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 FAILED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "image": "self.image = None"
+      },
+      "split_hid_init_b": {
+        "current_image": "self.current_image = None",
+        "image_path": "self.image_path = None"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "image": "self.image = None"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "image": "self.image = None"
+      },
+      "split_vis_init_b": {
+        "image": "self.image = None"
+      },
+      "split_hid": {
+        "pass_rate": 0.8846153846153846,
+        "passed": 23,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 FAILED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "image": "self.image = None"
+      },
+      "split_hid_init_b": {
+        "current_image": "self.current_image = None",
+        "image_path": "self.image_path = None"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "image": "self.image = None"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "image": "self.image = None"
+      },
+      "split_vis_init_b": {
+        "image": "self.image = None"
+      },
+      "split_hid": {
+        "pass_rate": 0.5769230769230769,
+        "passed": 15,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image FAILED [": "23%]",
+          "test_save_image_2 FAILED [": "26%]",
+          "test_save_image_3 FAILED [": "30%]",
+          "test_save_image_4 FAILED [": "34%]",
+          "test_save_image_5 FAILED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image FAILED [": "61%]",
+          "test_rotate_image_2 FAILED [": "65%]",
+          "test_rotate_image_3 FAILED [": "69%]",
+          "test_rotate_image_4 FAILED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "image": "self.image = None",
+        "image_path": "self.image_path = None"
+      },
+      "split_hid_init_b": {
+        "current_image": "self.current_image = None",
+        "image_metadata": "self.image_metadata = {}",
+        "processing_history": "self.processing_history = []",
+        "supported_formats": "self.supported_formats = {'.jpg', '.jpeg', '.png', '.bmp', '.tiff', '.gif'}"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 PASSED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        },
+        "init_fields": {
+          "image": "self.image = None"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_load_image PASSED [": "3%]",
+          "test_load_image_2 PASSED [": "7%]",
+          "test_load_image_3 PASSED [": "11%]",
+          "test_load_image_4 PASSED [": "15%]",
+          "test_load_image_5 PASSED [": "19%]",
+          "test_save_image PASSED [": "23%]",
+          "test_save_image_2 PASSED [": "26%]",
+          "test_save_image_3 PASSED [": "30%]",
+          "test_save_image_4 PASSED [": "34%]",
+          "test_save_image_5 PASSED [": "38%]",
+          "test_resize_image PASSED [": "42%]",
+          "test_resize_image_2 PASSED [": "46%]",
+          "test_resize_image_3 PASSED [": "50%]",
+          "test_resize_image_4 PASSED [": "53%]",
+          "test_resize_image_5 PASSED [": "57%]",
+          "test_rotate_image PASSED [": "61%]",
+          "test_rotate_image_2 PASSED [": "65%]",
+          "test_rotate_image_3 PASSED [": "69%]",
+          "test_rotate_image_4 PASSED [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_adjust_brightness PASSED [": "80%]",
+          "test_adjust_brightness_2 PASSED [": "84%]",
+          "test_adjust_brightness_3 PASSED [": "88%]",
+          "test_adjust_brightness_4 PASSED [": "92%]",
+          "test_adjust_brightness_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "image": "self.image = None"
+      },
+      "split_vis_init_b": {
+        "image": "self.image = None"
+      },
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 69,
+        "per_test": {
+          "test_load_image FAILED [": "3%]",
+          "test_load_image ERROR [": "3%]",
+          "test_load_image_2 FAILED [": "7%]",
+          "test_load_image_2 ERROR [": "7%]",
+          "test_load_image_3 FAILED [": "11%]",
+          "test_load_image_3 ERROR [": "11%]",
+          "test_load_image_4 FAILED [": "15%]",
+          "test_load_image_4 ERROR [": "15%]",
+          "test_load_image_5 FAILED [": "19%]",
+          "test_load_image_5 ERROR [": "19%]",
+          "test_save_image FAILED [": "23%]",
+          "test_save_image_2 FAILED [": "26%]",
+          "test_save_image_3 FAILED [": "30%]",
+          "test_save_image_4 FAILED [": "34%]",
+          "test_save_image_5 FAILED [": "38%]",
+          "test_resize_image FAILED [": "42%]",
+          "test_resize_image ERROR [": "42%]",
+          "test_resize_image_2 FAILED [": "46%]",
+          "test_resize_image_2 ERROR [": "46%]",
+          "test_resize_image_3 FAILED [": "50%]",
+          "test_resize_image_3 ERROR [": "50%]",
+          "test_resize_image_4 FAILED [": "53%]",
+          "test_resize_image_4 ERROR [": "53%]",
+          "test_resize_image_5 FAILED [": "57%]",
+          "test_resize_image_5 ERROR [": "57%]",
+          "test_rotate_image FAILED [": "61%]",
+          "test_rotate_image ERROR [": "61%]",
+          "test_rotate_image_2 FAILED [": "65%]",
+          "test_rotate_image_2 ERROR [": "65%]",
+          "test_rotate_image_3 FAILED [": "69%]",
+          "test_rotate_image_3 ERROR [": "69%]",
+          "test_rotate_image_4 FAILED [": "73%]",
+          "test_rotate_image_4 ERROR [": "73%]",
+          "test_rotate_image_5 FAILED [": "76%]",
+          "test_rotate_image_5 ERROR [": "76%]",
+          "test_adjust_brightness FAILED [": "80%]",
+          "test_adjust_brightness ERROR [": "80%]",
+          "test_adjust_brightness_2 FAILED [": "84%]",
+          "test_adjust_brightness_2 ERROR [": "84%]",
+          "test_adjust_brightness_3 FAILED [": "88%]",
+          "test_adjust_brightness_3 ERROR [": "88%]",
+          "test_adjust_brightness_4 FAILED [": "92%]",
+          "test_adjust_brightness_4 ERROR [": "92%]",
+          "test_adjust_brightness_5 FAILED [": "96%]",
+          "test_adjust_brightness_5 ERROR [": "96%]",
+          "test_main FAILED": "[100%]",
+          "test_main ERROR": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "_______ ERROR at teardown of ImageProcessorTestLoadImage.test_load_image": "_______",
+          "______ ERROR at teardown of ImageProcessorTestLoadImage.test_load_image_2": "______",
+          "______ ERROR at teardown of ImageProcessorTestLoadImage.test_load_image_3": "______",
+          "______ ERROR at teardown of ImageProcessorTestLoadImage.test_load_image_4": "______",
+          "______ ERROR at teardown of ImageProcessorTestLoadImage.test_load_image_5": "______",
+          "_____ ERROR at teardown of ImageProcessorTestResizeImage.test_resize_image": "_____",
+          "____ ERROR at teardown of ImageProcessorTestResizeImage.test_resize_image_2": "____",
+          "____ ERROR at teardown of ImageProcessorTestResizeImage.test_resize_image_3": "____",
+          "____ ERROR at teardown of ImageProcessorTestResizeImage.test_resize_image_4": "____",
+          "____ ERROR at teardown of ImageProcessorTestResizeImage.test_resize_image_5": "____",
+          "_____ ERROR at teardown of ImageProcessorTestRotateImage.test_rotate_image": "_____",
+          "____ ERROR at teardown of ImageProcessorTestRotateImage.test_rotate_image_2": "____",
+          "____ ERROR at teardown of ImageProcessorTestRotateImage.test_rotate_image_3": "____",
+          "____ ERROR at teardown of ImageProcessorTestRotateImage.test_rotate_image_4": "____",
+          "____ ERROR at teardown of ImageProcessorTestRotateImage.test_rotate_image_5": "____",
+          "_ ERROR at teardown of ImageProcessorTestAdjustBrightness.test_adjust_brightness": "_",
+          "_ ERROR at teardown of ImageProcessorTestAdjustBrightness.test_adjust_brightness_2": "_",
+          "_ ERROR at teardown of ImageProcessorTestAdjustBrightness.test_adjust_brightness_3": "_",
+          "_ ERROR at teardown of ImageProcessorTestAdjustBrightness.test_adjust_brightness_4": "_",
+          "_ ERROR at teardown of ImageProcessorTestAdjustBrightness.test_adjust_brightness_5": "_",
+          "____________ ERROR at teardown of ImageProcessorTestMain.test_main": "_____________"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.image_history",
+            "description": "Agents disagree on type of self.image_history",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.image_history",
+            "description": "Agents use self.image_history as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.image_history",
+            "description": "Cross-boundary state mutation: self.image_history is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.current_image",
+            "description": "Bidirectional state dependency: both agents read and write self.current_image across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "current_image": "self.current_image = None",
+        "image_path": "self.image_path = None",
+        "image_history": "self.image_history = []"
+      },
+      "split_hid_init_b": {
+        "current_image": "self.current_image = None",
+        "image_history": "self.image_history = {}",
+        "processing_metadata": "self.processing_metadata = {}"
+      }
+    }
+  },
+  "cost": 0.07115400000000038
+}

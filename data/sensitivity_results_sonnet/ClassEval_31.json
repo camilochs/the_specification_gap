@@ -1,0 +1,286 @@
+{
+  "task_id": "ClassEval_31",
+  "class_name": "DataStatistics4",
+  "group_a": [
+    "correlation_coefficient",
+    "kurtosis"
+  ],
+  "group_b": [
+    "skewness",
+    "pdf"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.47619047619047616,
+        "passed": 10,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 PASSED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 PASSED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 PASSED [": "33%]",
+          "test_skewness_3 PASSED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 PASSED [": "47%]",
+          "test_kurtosis FAILED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf PASSED [": "76%]",
+          "test_pdf_2 PASSED [": "80%]",
+          "test_pdf_3 PASSED [": "85%]",
+          "test_pdf_4 PASSED [": "90%]",
+          "test_pdf_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5714285714285714,
+        "passed": 12,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 PASSED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 PASSED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 PASSED [": "33%]",
+          "test_skewness_3 PASSED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 PASSED [": "47%]",
+          "test_kurtosis PASSED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 PASSED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf PASSED [": "76%]",
+          "test_pdf_2 PASSED [": "80%]",
+          "test_pdf_3 PASSED [": "85%]",
+          "test_pdf_4 PASSED [": "90%]",
+          "test_pdf_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "data_cache": "self.data_cache = {}",
+        "calculations": "self.calculations = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.47619047619047616,
+        "passed": 10,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 PASSED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 PASSED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 PASSED [": "33%]",
+          "test_skewness_3 PASSED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 PASSED [": "47%]",
+          "test_kurtosis FAILED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf PASSED [": "76%]",
+          "test_pdf_2 PASSED [": "80%]",
+          "test_pdf_3 PASSED [": "85%]",
+          "test_pdf_4 PASSED [": "90%]",
+          "test_pdf_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 FAILED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 FAILED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 FAILED [": "33%]",
+          "test_skewness_3 FAILED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 FAILED [": "47%]",
+          "test_kurtosis FAILED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf FAILED [": "76%]",
+          "test_pdf_2 FAILED [": "80%]",
+          "test_pdf_3 FAILED [": "85%]",
+          "test_pdf_4 FAILED [": "90%]",
+          "test_pdf_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "data_cache": "self.data_cache = {}",
+        "statistics_cache": "self.statistics_cache = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.47619047619047616,
+        "passed": 10,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 PASSED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 PASSED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 PASSED [": "33%]",
+          "test_skewness_3 PASSED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 PASSED [": "47%]",
+          "test_kurtosis FAILED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf PASSED [": "76%]",
+          "test_pdf_2 PASSED [": "80%]",
+          "test_pdf_3 PASSED [": "85%]",
+          "test_pdf_4 PASSED [": "90%]",
+          "test_pdf_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 FAILED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 FAILED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 FAILED [": "33%]",
+          "test_skewness_3 FAILED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 FAILED [": "47%]",
+          "test_kurtosis FAILED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf FAILED [": "76%]",
+          "test_pdf_2 FAILED [": "80%]",
+          "test_pdf_3 FAILED [": "85%]",
+          "test_pdf_4 FAILED [": "90%]",
+          "test_pdf_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "data_records": "self.data_records = {}",
+        "calculation_cache": "self.calculation_cache = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5238095238095238,
+        "passed": 11,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 PASSED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 PASSED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 PASSED [": "33%]",
+          "test_skewness_3 PASSED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 PASSED [": "47%]",
+          "test_kurtosis PASSED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf PASSED [": "76%]",
+          "test_pdf_2 PASSED [": "80%]",
+          "test_pdf_3 PASSED [": "85%]",
+          "test_pdf_4 PASSED [": "90%]",
+          "test_pdf_5 PASSED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 21,
+        "per_test": {
+          "test_correlation_coefficient FAILED [": "4%]",
+          "test_correlation_coefficient_2 FAILED [": "9%]",
+          "test_correlation_coefficient_3 FAILED [": "14%]",
+          "test_correlation_coefficient_4 FAILED [": "19%]",
+          "test_correlation_coefficient_5 FAILED [": "23%]",
+          "test_skewness FAILED [": "28%]",
+          "test_skewness_2 FAILED [": "33%]",
+          "test_skewness_3 FAILED [": "38%]",
+          "test_skewness_4 FAILED [": "42%]",
+          "test_skewness_5 FAILED [": "47%]",
+          "test_kurtosis FAILED [": "52%]",
+          "test_kurtosis_2 FAILED [": "57%]",
+          "test_kurtosis_3 FAILED [": "61%]",
+          "test_kurtosis_4 FAILED [": "66%]",
+          "test_kurtosis_5 FAILED [": "71%]",
+          "test_pdf FAILED [": "76%]",
+          "test_pdf_2 FAILED [": "80%]",
+          "test_pdf_3 FAILED [": "85%]",
+          "test_pdf_4 FAILED [": "90%]",
+          "test_pdf_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "datasets": "self.datasets = {}"
+      }
+    }
+  },
+  "cost": 0.12638999999999978
+}

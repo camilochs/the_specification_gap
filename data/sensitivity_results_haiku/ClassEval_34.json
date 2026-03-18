@@ -1,0 +1,319 @@
+{
+  "task_id": "ClassEval_34",
+  "class_name": "DocFileHandler",
+  "group_a": [
+    "read_text",
+    "add_heading",
+    "_get_alignment_value"
+  ],
+  "group_b": [
+    "write_text",
+    "add_table"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 PASSED [": "4%]",
+          "test_read_text_2 PASSED [": "9%]",
+          "test_read_text_3 PASSED [": "14%]",
+          "test_read_text_4 PASSED [": "19%]",
+          "test_read_text_5 PASSED [": "23%]",
+          "test_write_text_1 PASSED [": "28%]",
+          "test_write_text_2 PASSED [": "33%]",
+          "test_write_text_3 PASSED [": "38%]",
+          "test_write_text_4 PASSED [": "42%]",
+          "test_write_text_5 PASSED [": "47%]",
+          "test_add_heading_1 PASSED [": "52%]",
+          "test_add_heading_2 PASSED [": "57%]",
+          "test_add_heading_3 PASSED [": "61%]",
+          "test_add_heading_4 PASSED [": "66%]",
+          "test_add_heading_5 PASSED [": "71%]",
+          "test_add_table_1 PASSED [": "76%]",
+          "test_add_table_2 PASSED [": "80%]",
+          "test_add_table_3 PASSED [": "85%]",
+          "test_add_table_4 PASSED [": "90%]",
+          "test_add_table_5 PASSED [": "95%]",
+          "test_DocFileHandler PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.3333333333333333,
+        "passed": 7,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 FAILED [": "4%]",
+          "test_read_text_2 FAILED [": "9%]",
+          "test_read_text_3 FAILED [": "14%]",
+          "test_read_text_4 FAILED [": "19%]",
+          "test_read_text_5 PASSED [": "23%]",
+          "test_write_text_1 FAILED [": "28%]",
+          "test_write_text_2 FAILED [": "33%]",
+          "test_write_text_3 FAILED [": "38%]",
+          "test_write_text_4 FAILED [": "42%]",
+          "test_write_text_5 PASSED [": "47%]",
+          "test_add_heading_1 FAILED [": "52%]",
+          "test_add_heading_2 FAILED [": "57%]",
+          "test_add_heading_3 FAILED [": "61%]",
+          "test_add_heading_4 FAILED [": "66%]",
+          "test_add_heading_5 FAILED [": "71%]",
+          "test_add_table_1 PASSED [": "76%]",
+          "test_add_table_2 PASSED [": "80%]",
+          "test_add_table_3 PASSED [": "85%]",
+          "test_add_table_4 PASSED [": "90%]",
+          "test_add_table_5 PASSED [": "95%]",
+          "test_DocFileHandler FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "file_path": "self.file_path = file_path",
+        "doc": "self.doc = Document()"
+      },
+      "init_b": {
+        "file_path": "self.file_path = file_path",
+        "document": "self.document = Document()"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 PASSED [": "4%]",
+          "test_read_text_2 PASSED [": "9%]",
+          "test_read_text_3 PASSED [": "14%]",
+          "test_read_text_4 PASSED [": "19%]",
+          "test_read_text_5 PASSED [": "23%]",
+          "test_write_text_1 PASSED [": "28%]",
+          "test_write_text_2 PASSED [": "33%]",
+          "test_write_text_3 PASSED [": "38%]",
+          "test_write_text_4 PASSED [": "42%]",
+          "test_write_text_5 PASSED [": "47%]",
+          "test_add_heading_1 PASSED [": "52%]",
+          "test_add_heading_2 PASSED [": "57%]",
+          "test_add_heading_3 PASSED [": "61%]",
+          "test_add_heading_4 PASSED [": "66%]",
+          "test_add_heading_5 PASSED [": "71%]",
+          "test_add_table_1 PASSED [": "76%]",
+          "test_add_table_2 PASSED [": "80%]",
+          "test_add_table_3 PASSED [": "85%]",
+          "test_add_table_4 PASSED [": "90%]",
+          "test_add_table_5 PASSED [": "95%]",
+          "test_DocFileHandler PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.09523809523809523,
+        "passed": 2,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 FAILED [": "4%]",
+          "test_read_text_2 FAILED [": "9%]",
+          "test_read_text_3 FAILED [": "14%]",
+          "test_read_text_4 FAILED [": "19%]",
+          "test_read_text_5 PASSED [": "23%]",
+          "test_write_text_1 FAILED [": "28%]",
+          "test_write_text_2 FAILED [": "33%]",
+          "test_write_text_3 FAILED [": "38%]",
+          "test_write_text_4 FAILED [": "42%]",
+          "test_write_text_5 PASSED [": "47%]",
+          "test_add_heading_1 FAILED [": "52%]",
+          "test_add_heading_2 FAILED [": "57%]",
+          "test_add_heading_3 FAILED [": "61%]",
+          "test_add_heading_4 FAILED [": "66%]",
+          "test_add_heading_5 FAILED [": "71%]",
+          "test_add_table_1 FAILED [": "76%]",
+          "test_add_table_2 FAILED [": "80%]",
+          "test_add_table_3 FAILED [": "85%]",
+          "test_add_table_4 FAILED [": "90%]",
+          "test_add_table_5 FAILED [": "95%]",
+          "test_DocFileHandler FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "file_path": "self.file_path = file_path",
+        "doc": "self.doc = Document()"
+      },
+      "init_b": {
+        "file_path": "self.file_path = file_path",
+        "document": "self.document = None"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 15,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 PASSED [": "4%]",
+          "test_read_text_2 PASSED [": "9%]",
+          "test_read_text_3 PASSED [": "14%]",
+          "test_read_text_4 PASSED [": "19%]",
+          "test_read_text_5 PASSED [": "23%]",
+          "test_write_text_1 FAILED [": "28%]",
+          "test_write_text_2 FAILED [": "33%]",
+          "test_write_text_3 FAILED [": "38%]",
+          "test_write_text_4 FAILED [": "42%]",
+          "test_write_text_5 FAILED [": "47%]",
+          "test_add_heading_1 PASSED [": "52%]",
+          "test_add_heading_2 PASSED [": "57%]",
+          "test_add_heading_3 PASSED [": "61%]",
+          "test_add_heading_4 PASSED [": "66%]",
+          "test_add_heading_5 PASSED [": "71%]",
+          "test_add_table_1 PASSED [": "76%]",
+          "test_add_table_2 PASSED [": "80%]",
+          "test_add_table_3 PASSED [": "85%]",
+          "test_add_table_4 PASSED [": "90%]",
+          "test_add_table_5 PASSED [": "95%]",
+          "test_DocFileHandler FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmppge77x29.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "file_path": "self.file_path = file_path",
+        "document": "self.document = Document(file_path)",
+        "alignment_map": "self.alignment_map = {"
+      },
+      "init_b": {
+        "file_path": "self.file_path = file_path",
+        "document": "self.document = Document(file_path) if file_path else Document()",
+        "content_records": "self.content_records = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 15,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 PASSED [": "4%]",
+          "test_read_text_2 PASSED [": "9%]",
+          "test_read_text_3 PASSED [": "14%]",
+          "test_read_text_4 PASSED [": "19%]",
+          "test_read_text_5 PASSED [": "23%]",
+          "test_write_text_1 FAILED [": "28%]",
+          "test_write_text_2 FAILED [": "33%]",
+          "test_write_text_3 FAILED [": "38%]",
+          "test_write_text_4 FAILED [": "42%]",
+          "test_write_text_5 FAILED [": "47%]",
+          "test_add_heading_1 PASSED [": "52%]",
+          "test_add_heading_2 PASSED [": "57%]",
+          "test_add_heading_3 PASSED [": "61%]",
+          "test_add_heading_4 PASSED [": "66%]",
+          "test_add_heading_5 PASSED [": "71%]",
+          "test_add_table_1 PASSED [": "76%]",
+          "test_add_table_2 PASSED [": "80%]",
+          "test_add_table_3 PASSED [": "85%]",
+          "test_add_table_4 PASSED [": "90%]",
+          "test_add_table_5 PASSED [": "95%]",
+          "test_DocFileHandler FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 21,
+        "per_test": {
+          "test_read_text_1 FAILED [": "4%]",
+          "test_read_text_2 FAILED [": "9%]",
+          "test_read_text_3 FAILED [": "14%]",
+          "test_read_text_4 FAILED [": "19%]",
+          "test_read_text_5 FAILED [": "23%]",
+          "test_write_text_1 FAILED [": "28%]",
+          "test_write_text_2 FAILED [": "33%]",
+          "test_write_text_3 FAILED [": "38%]",
+          "test_write_text_4 FAILED [": "42%]",
+          "test_write_text_5 FAILED [": "47%]",
+          "test_add_heading_1 FAILED [": "52%]",
+          "test_add_heading_2 FAILED [": "57%]",
+          "test_add_heading_3 FAILED [": "61%]",
+          "test_add_heading_4 FAILED [": "66%]",
+          "test_add_heading_5 FAILED [": "71%]",
+          "test_add_table_1 FAILED [": "76%]",
+          "test_add_table_2 FAILED [": "80%]",
+          "test_add_table_3 FAILED [": "85%]",
+          "test_add_table_4 FAILED [": "90%]",
+          "test_add_table_5 FAILED [": "95%]",
+          "test_DocFileHandler FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 4,
+        "types": {
+          "type_conflict": 3,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.tables",
+            "description": "Agents disagree on type of self.tables",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.headings",
+            "description": "Agents disagree on type of self.headings",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.paragraphs",
+            "description": "Agents disagree on type of self.paragraphs",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.headings",
+            "description": "Cross-boundary state dependency on self.headings with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "init_a": {
+        "file_path": "self.file_path = file_path",
+        "content": "self.content = []",
+        "paragraphs": "self.paragraphs = []",
+        "headings": "self.headings = []",
+        "tables": "self.tables = []"
+      },
+      "init_b": {
+        "file_path": "self.file_path = file_path",
+        "paragraphs": "self.paragraphs = {}",
+        "tables": "self.tables = {}",
+        "headings": "self.headings = {}",
+        "paragraph_count": "self.paragraph_count = 0",
+        "table_count": "self.table_count = 0",
+        "heading_count": "self.heading_count = 0"
+      }
+    }
+  },
+  "cost": 0.03692079999999992
+}

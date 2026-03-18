@@ -1,0 +1,12 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "total_tasks": 100,
+  "levels": {
+    "L0": "Full \u2014 original ClassEval skeleton",
+    "L1": "No examples \u2014 doctest >>> lines removed",
+    "L2": "Vague \u2014 LLM-simplified docstrings (edge cases, algorithms removed)",
+    "L3": "Minimal \u2014 all docstrings removed"
+  },
+  "cost": 0.7756469999999999,
+  "errors": []
+}

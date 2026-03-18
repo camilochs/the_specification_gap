@@ -1,0 +1,351 @@
+{
+  "task_id": "ClassEval_73",
+  "class_name": "RPGCharacter",
+  "group_a": [
+    "attack",
+    "gain_exp",
+    "is_alive"
+  ],
+  "group_b": [
+    "heal",
+    "level_up"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_attack PASSED [": "3%]",
+          "test_attack_2 PASSED [": "7%]",
+          "test_attack_3 PASSED [": "11%]",
+          "test_attack_4 PASSED [": "15%]",
+          "test_attack_5 PASSED [": "19%]",
+          "test_heal_1 PASSED [": "23%]",
+          "test_heal_2 PASSED [": "26%]",
+          "test_heal_3 PASSED [": "30%]",
+          "test_heal_4 PASSED [": "34%]",
+          "test_heal_5 PASSED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 PASSED [": "46%]",
+          "test_gain_exp_3 PASSED [": "50%]",
+          "test_gain_exp_4 PASSED [": "53%]",
+          "test_gain_exp_5 PASSED [": "57%]",
+          "test_level_up_1 PASSED [": "61%]",
+          "test_level_up_2 PASSED [": "65%]",
+          "test_level_up_3 PASSED [": "69%]",
+          "test_level_up_4 PASSED [": "73%]",
+          "test_level_up_5 PASSED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_attack PASSED [": "3%]",
+          "test_attack_2 PASSED [": "7%]",
+          "test_attack_3 PASSED [": "11%]",
+          "test_attack_4 PASSED [": "15%]",
+          "test_attack_5 PASSED [": "19%]",
+          "test_heal_1 PASSED [": "23%]",
+          "test_heal_2 PASSED [": "26%]",
+          "test_heal_3 PASSED [": "30%]",
+          "test_heal_4 PASSED [": "34%]",
+          "test_heal_5 PASSED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 PASSED [": "46%]",
+          "test_gain_exp_3 PASSED [": "50%]",
+          "test_gain_exp_4 PASSED [": "53%]",
+          "test_gain_exp_5 PASSED [": "57%]",
+          "test_level_up_1 PASSED [": "61%]",
+          "test_level_up_2 PASSED [": "65%]",
+          "test_level_up_3 PASSED [": "69%]",
+          "test_level_up_4 PASSED [": "73%]",
+          "test_level_up_5 PASSED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "hp": "self.hp = hp",
+        "attack_power": "self.attack_power = attack_power",
+        "defense": "self.defense = defense",
+        "level": "self.level = level",
+        "exp": "self.exp = 0"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "hp": "self.hp = hp",
+        "max_hp": "self.max_hp = 100",
+        "attack_power": "self.attack_power = attack_power",
+        "defense": "self.defense = defense",
+        "level": "self.level = level",
+        "experience": "self.experience = 0"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_attack PASSED [": "3%]",
+          "test_attack_2 PASSED [": "7%]",
+          "test_attack_3 PASSED [": "11%]",
+          "test_attack_4 PASSED [": "15%]",
+          "test_attack_5 PASSED [": "19%]",
+          "test_heal_1 PASSED [": "23%]",
+          "test_heal_2 PASSED [": "26%]",
+          "test_heal_3 PASSED [": "30%]",
+          "test_heal_4 PASSED [": "34%]",
+          "test_heal_5 PASSED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 PASSED [": "46%]",
+          "test_gain_exp_3 PASSED [": "50%]",
+          "test_gain_exp_4 PASSED [": "53%]",
+          "test_gain_exp_5 PASSED [": "57%]",
+          "test_level_up_1 PASSED [": "61%]",
+          "test_level_up_2 PASSED [": "65%]",
+          "test_level_up_3 PASSED [": "69%]",
+          "test_level_up_4 PASSED [": "73%]",
+          "test_level_up_5 PASSED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_attack PASSED [": "3%]",
+          "test_attack_2 PASSED [": "7%]",
+          "test_attack_3 PASSED [": "11%]",
+          "test_attack_4 PASSED [": "15%]",
+          "test_attack_5 PASSED [": "19%]",
+          "test_heal_1 PASSED [": "23%]",
+          "test_heal_2 PASSED [": "26%]",
+          "test_heal_3 PASSED [": "30%]",
+          "test_heal_4 PASSED [": "34%]",
+          "test_heal_5 PASSED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 FAILED [": "46%]",
+          "test_gain_exp_3 FAILED [": "50%]",
+          "test_gain_exp_4 FAILED [": "53%]",
+          "test_gain_exp_5 FAILED [": "57%]",
+          "test_level_up_1 FAILED [": "61%]",
+          "test_level_up_2 PASSED [": "65%]",
+          "test_level_up_3 FAILED [": "69%]",
+          "test_level_up_4 FAILED [": "73%]",
+          "test_level_up_5 FAILED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "hp": "self.hp = hp",
+        "attack_power": "self.attack_power = attack_power",
+        "defense": "self.defense = defense",
+        "level": "self.level = level",
+        "exp": "self.exp = 0"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "hp": "self.hp = hp",
+        "max_hp": "self.max_hp = 100",
+        "attack_power": "self.attack_power = attack_power",
+        "defense": "self.defense = defense",
+        "level": "self.level = level",
+        "exp": "self.exp = 0"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.46153846153846156,
+        "passed": 12,
+        "total": 26,
+        "per_test": {
+          "test_attack PASSED [": "3%]",
+          "test_attack_2 PASSED [": "7%]",
+          "test_attack_3 PASSED [": "11%]",
+          "test_attack_4 PASSED [": "15%]",
+          "test_attack_5 PASSED [": "19%]",
+          "test_heal_1 FAILED [": "23%]",
+          "test_heal_2 FAILED [": "26%]",
+          "test_heal_3 FAILED [": "30%]",
+          "test_heal_4 FAILED [": "34%]",
+          "test_heal_5 FAILED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 FAILED [": "46%]",
+          "test_gain_exp_3 PASSED [": "50%]",
+          "test_gain_exp_4 FAILED [": "53%]",
+          "test_gain_exp_5 FAILED [": "57%]",
+          "test_level_up_1 FAILED [": "61%]",
+          "test_level_up_2 FAILED [": "65%]",
+          "test_level_up_3 FAILED [": "69%]",
+          "test_level_up_4 FAILED [": "73%]",
+          "test_level_up_5 FAILED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmplnzh17y9.py": "________________________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "health": "self.health = 100",
+        "max_health": "self.max_health = 100",
+        "experience": "self.experience = 0",
+        "level": "self.level = 1",
+        "attack_power": "self.attack_power = 10"
+      },
+      "init_b": {
+        "health": "self.health = 100",
+        "max_health": "self.max_health = 100",
+        "level": "self.level = 1",
+        "experience": "self.experience = 0",
+        "experience_to_level": "self.experience_to_level = 100",
+        "stats": "self.stats = {"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.2692307692307692,
+        "passed": 7,
+        "total": 26,
+        "per_test": {
+          "test_attack FAILED [": "3%]",
+          "test_attack_2 FAILED [": "7%]",
+          "test_attack_3 FAILED [": "11%]",
+          "test_attack_4 FAILED [": "15%]",
+          "test_attack_5 FAILED [": "19%]",
+          "test_heal_1 FAILED [": "23%]",
+          "test_heal_2 FAILED [": "26%]",
+          "test_heal_3 FAILED [": "30%]",
+          "test_heal_4 FAILED [": "34%]",
+          "test_heal_5 FAILED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 FAILED [": "46%]",
+          "test_gain_exp_3 PASSED [": "50%]",
+          "test_gain_exp_4 FAILED [": "53%]",
+          "test_gain_exp_5 FAILED [": "57%]",
+          "test_level_up_1 FAILED [": "61%]",
+          "test_level_up_2 FAILED [": "65%]",
+          "test_level_up_3 FAILED [": "69%]",
+          "test_level_up_4 FAILED [": "73%]",
+          "test_level_up_5 FAILED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.3076923076923077,
+        "passed": 8,
+        "total": 26,
+        "per_test": {
+          "test_attack FAILED [": "3%]",
+          "test_attack_2 FAILED [": "7%]",
+          "test_attack_3 FAILED [": "11%]",
+          "test_attack_4 FAILED [": "15%]",
+          "test_attack_5 FAILED [": "19%]",
+          "test_heal_1 FAILED [": "23%]",
+          "test_heal_2 FAILED [": "26%]",
+          "test_heal_3 PASSED [": "30%]",
+          "test_heal_4 FAILED [": "34%]",
+          "test_heal_5 FAILED [": "38%]",
+          "test_gain_exp_1 PASSED [": "42%]",
+          "test_gain_exp_2 FAILED [": "46%]",
+          "test_gain_exp_3 PASSED [": "50%]",
+          "test_gain_exp_4 FAILED [": "53%]",
+          "test_gain_exp_5 FAILED [": "57%]",
+          "test_level_up_1 FAILED [": "61%]",
+          "test_level_up_2 FAILED [": "65%]",
+          "test_level_up_3 FAILED [": "69%]",
+          "test_level_up_4 FAILED [": "73%]",
+          "test_level_up_5 FAILED [": "76%]",
+          "test_is_alive_1 PASSED [": "80%]",
+          "test_is_alive_2 PASSED [": "84%]",
+          "test_is_alive_3 PASSED [": "88%]",
+          "test_is_alive_4 PASSED [": "92%]",
+          "test_is_alive_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "name": "self.name = name",
+        "hp": "self.hp = hp",
+        "max_hp": "self.max_hp = hp",
+        "attack_power": "self.attack_power = attack_power",
+        "defense": "self.defense = defense",
+        "level": "self.level = level",
+        "exp": "self.exp = 0",
+        "exp_to_level_up": "self.exp_to_level_up = 100"
+      },
+      "init_b": {
+        "name": "self.name = name",
+        "hp": "self.hp = hp",
+        "max_hp": "self.max_hp = hp",
+        "attack_power": "self.attack_power = attack_power",
+        "defense": "self.defense = defense",
+        "level": "self.level = level"
+      }
+    }
+  },
+  "cost": 0.025711200000000045
+}

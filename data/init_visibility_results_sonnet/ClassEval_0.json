@@ -1,0 +1,448 @@
+{
+  "task_id": "ClassEval_0",
+  "class_name": "AccessGatewayFilter",
+  "group_a": [
+    "filter",
+    "get_jwt_user"
+  ],
+  "group_b": [
+    "is_start_with",
+    "set_current_user_info_and_log"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 0.8947368421052632,
+        "passed": 17,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 PASSED [": "5%]",
+          "test_filter_2 PASSED [": "10%]",
+          "test_filter_3 PASSED [": "15%]",
+          "test_filter_4 PASSED [": "21%]",
+          "test_filter_5 PASSED [": "26%]",
+          "test_filter_6 PASSED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 PASSED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 PASSED [": "73%]",
+          "test_get_jwt_user_2 PASSED [": "78%]",
+          "test_get_jwt_user_3 PASSED [": "84%]",
+          "test_get_jwt_user_4 PASSED [": "89%]",
+          "test_get_jwt_user_5 PASSED [": "94%]",
+          "test_AccessGatewayFilter PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.8947368421052632,
+        "passed": 17,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 PASSED [": "5%]",
+          "test_filter_2 PASSED [": "10%]",
+          "test_filter_3 PASSED [": "15%]",
+          "test_filter_4 PASSED [": "21%]",
+          "test_filter_5 PASSED [": "26%]",
+          "test_filter_6 PASSED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 PASSED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 PASSED [": "73%]",
+          "test_get_jwt_user_2 PASSED [": "78%]",
+          "test_get_jwt_user_3 PASSED [": "84%]",
+          "test_get_jwt_user_4 PASSED [": "89%]",
+          "test_get_jwt_user_5 PASSED [": "94%]",
+          "test_AccessGatewayFilter PASSED": "[100%]"
+        },
+        "init_fields": {
+          "current_user": "self.current_user = None",
+          "logger": "self.logger = logging.getLogger(__name__)"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.631578947368421,
+        "passed": 12,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 FAILED [": "15%]",
+          "test_filter_4 FAILED [": "21%]",
+          "test_filter_5 PASSED [": "26%]",
+          "test_filter_6 PASSED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 PASSED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 PASSED [": "73%]",
+          "test_get_jwt_user_2 PASSED [": "78%]",
+          "test_get_jwt_user_3 PASSED [": "84%]",
+          "test_get_jwt_user_4 PASSED [": "89%]",
+          "test_get_jwt_user_5 PASSED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {},
+      "split_vis_init_b": {},
+      "split_hid": {
+        "pass_rate": 0.7368421052631579,
+        "passed": 14,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 PASSED [": "15%]",
+          "test_filter_4 PASSED [": "21%]",
+          "test_filter_5 PASSED [": "26%]",
+          "test_filter_6 FAILED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 PASSED [": "42%]",
+          "test_is_start_with_1 PASSED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 PASSED [": "73%]",
+          "test_get_jwt_user_2 PASSED [": "78%]",
+          "test_get_jwt_user_3 PASSED [": "84%]",
+          "test_get_jwt_user_4 PASSED [": "89%]",
+          "test_get_jwt_user_5 PASSED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.access_logs",
+            "description": "Cross-boundary state dependency on self.access_logs with mutations",
+            "severity": "low"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "allowed_paths": "self.allowed_paths = ['/login', '/register', '/health', '/public']",
+        "protected_paths": "self.protected_paths = ['/admin', '/user', '/api']",
+        "current_user": "self.current_user = None",
+        "access_logs": "self.access_logs = []"
+      },
+      "split_hid_init_b": {
+        "current_user": "self.current_user = None",
+        "access_logs": "self.access_logs = []",
+        "prefixes": "self.prefixes = [\"/api\", \"/login\"]"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 0.3157894736842105,
+        "passed": 6,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 FAILED [": "15%]",
+          "test_filter_4 FAILED [": "21%]",
+          "test_filter_5 FAILED [": "26%]",
+          "test_filter_6 PASSED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 PASSED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 FAILED [": "73%]",
+          "test_get_jwt_user_2 FAILED [": "78%]",
+          "test_get_jwt_user_3 FAILED [": "84%]",
+          "test_get_jwt_user_4 FAILED [": "89%]",
+          "test_get_jwt_user_5 FAILED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpye1yctv0.py": "________________________"
+        },
+        "init_fields": {
+          "logger": "self.logger = logging.getLogger(__name__)",
+          "current_user": "self.current_user = None",
+          "allowed_prefixes": "self.allowed_prefixes = [\"/api\", \"/login\"]",
+          "jwt_secret": "self.jwt_secret = \"your_jwt_secret_key\"  # Should be configured externally",
+          "public_endpoints": "self.public_endpoints = [\"/login\", \"/register\", \"/health\"]"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpo95qo_84.py": "________________________"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {},
+      "split_vis_init_b": {},
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmp4ifyum06.py": "________________________"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "allowed_paths": "self.allowed_paths = ['/health', '/login', '/register', '/public']",
+        "jwt_secret": "self.jwt_secret = 'your-secret-key'",
+        "jwt_algorithm": "self.jwt_algorithm = 'HS256'",
+        "blocked_ips": "self.blocked_ips = []",
+        "rate_limit_cache": "self.rate_limit_cache = {}"
+      },
+      "split_hid_init_b": {
+        "current_user": "self.current_user = None",
+        "access_logs": "self.access_logs = []",
+        "allowed_prefixes": "self.allowed_prefixes = [\"/api\", \"/login\"]"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmp3qsdofpq.py": "________________________"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpe5bfjxno.py": "________________________"
+        },
+        "init_fields": {
+          "logger": "self.logger = logging.getLogger(__name__)",
+          "excluded_prefixes": "self.excluded_prefixes = ['/health', '/status', '/public', '/static']",
+          "jwt_secret": "self.jwt_secret = 'your-secret-key'",
+          "current_user": "self.current_user = None"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.15789473684210525,
+        "passed": 3,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 FAILED [": "15%]",
+          "test_filter_4 FAILED [": "21%]",
+          "test_filter_5 FAILED [": "26%]",
+          "test_filter_6 FAILED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 PASSED [": "47%]",
+          "test_is_start_with_2 FAILED [": "52%]",
+          "test_is_start_with_3 FAILED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 FAILED [": "73%]",
+          "test_get_jwt_user_2 FAILED [": "78%]",
+          "test_get_jwt_user_3 FAILED [": "84%]",
+          "test_get_jwt_user_4 FAILED [": "89%]",
+          "test_get_jwt_user_5 FAILED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {},
+      "split_vis_init_b": {},
+      "split_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpy881qgh6.py": "________________________"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "jwt_secret": "self.jwt_secret = \"your_secret_key\"  # Should be configured externally",
+        "excluded_paths": "self.excluded_paths = [\"/login\", \"/register\", \"/health\", \"/public\"]",
+        "request_logs": "self.request_logs = []"
+      },
+      "split_hid_init_b": {
+        "allowed_prefixes": "self.allowed_prefixes = ['/api/public', '/health', '/login', '/register']",
+        "current_user": "self.current_user = None",
+        "access_logs": "self.access_logs = {}",
+        "log_counter": "self.log_counter = 0"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.3157894736842105,
+        "passed": 6,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 FAILED [": "15%]",
+          "test_filter_4 FAILED [": "21%]",
+          "test_filter_5 FAILED [": "26%]",
+          "test_filter_6 PASSED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 FAILED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 FAILED [": "73%]",
+          "test_get_jwt_user_2 FAILED [": "78%]",
+          "test_get_jwt_user_3 FAILED [": "84%]",
+          "test_get_jwt_user_4 FAILED [": "89%]",
+          "test_get_jwt_user_5 PASSED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 2,
+        "per_test": {
+          "==================================== ERRORS": "====================================",
+          "_______________________ ERROR collecting tmpkbxkpvb9.py": "________________________"
+        },
+        "init_fields": {
+          "logger": "self.logger = logging.getLogger(__name__)",
+          "excluded_paths": "self.excluded_paths = ['/health', '/login', '/register', '/public']",
+          "jwt_secret": "self.jwt_secret = 'your-secret-key'",
+          "current_user": "self.current_user = threading.local()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.21052631578947367,
+        "passed": 4,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 FAILED [": "15%]",
+          "test_filter_4 FAILED [": "21%]",
+          "test_filter_5 FAILED [": "26%]",
+          "test_filter_6 FAILED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 FAILED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 PASSED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 FAILED [": "73%]",
+          "test_get_jwt_user_2 FAILED [": "78%]",
+          "test_get_jwt_user_3 FAILED [": "84%]",
+          "test_get_jwt_user_4 FAILED [": "89%]",
+          "test_get_jwt_user_5 FAILED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {},
+      "split_vis_init_b": {},
+      "split_hid": {
+        "pass_rate": 0.21052631578947367,
+        "passed": 4,
+        "total": 19,
+        "per_test": {
+          "test_filter_1 FAILED [": "5%]",
+          "test_filter_2 FAILED [": "10%]",
+          "test_filter_3 FAILED [": "15%]",
+          "test_filter_4 FAILED [": "21%]",
+          "test_filter_5 FAILED [": "26%]",
+          "test_filter_6 FAILED [": "31%]",
+          "test_filter_7 FAILED [": "36%]",
+          "test_filter_8 FAILED [": "42%]",
+          "test_is_start_with_1 FAILED [": "47%]",
+          "test_is_start_with_2 PASSED [": "52%]",
+          "test_is_start_with_3 FAILED [": "57%]",
+          "test_is_start_with_4 PASSED [": "63%]",
+          "test_is_start_with_5 PASSED [": "68%]",
+          "test_get_jwt_user_1 FAILED [": "73%]",
+          "test_get_jwt_user_2 FAILED [": "78%]",
+          "test_get_jwt_user_3 FAILED [": "84%]",
+          "test_get_jwt_user_4 FAILED [": "89%]",
+          "test_get_jwt_user_5 PASSED [": "94%]",
+          "test_AccessGatewayFilter FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "allowed_paths": "self.allowed_paths = ['/login', '/register', '/health', '/public']",
+        "jwt_secret": "self.jwt_secret = 'your-secret-key'",
+        "current_user": "self.current_user = None"
+      },
+      "split_hid_init_b": {
+        "current_user": "self.current_user = None",
+        "log_entries": "self.log_entries = {}",
+        "uri_patterns": "self.uri_patterns = {}"
+      }
+    }
+  },
+  "cost": 0.12988200000000028
+}

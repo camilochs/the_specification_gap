@@ -1,0 +1,363 @@
+{
+  "task_id": "ClassEval_60",
+  "class_name": "MovieTicketDB",
+  "group_a": [
+    "create_table",
+    "search_tickets_by_customer"
+  ],
+  "group_b": [
+    "insert_ticket",
+    "delete_ticket"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_insert_ticket_1 PASSED [": "6%]",
+          "test_insert_ticket_2 PASSED [": "12%]",
+          "test_insert_ticket_3 PASSED [": "18%]",
+          "test_insert_ticket_4 PASSED [": "25%]",
+          "test_insert_ticket_5 PASSED [": "31%]",
+          "test_search_tickets_by_customer_1 PASSED [": "37%]",
+          "test_search_tickets_by_customer_2 PASSED [": "43%]",
+          "test_search_tickets_by_customer_3 PASSED [": "50%]",
+          "test_search_tickets_by_customer_4 PASSED [": "56%]",
+          "test_search_tickets_by_customer_5 PASSED [": "62%]",
+          "test_delete_ticket_1 PASSED [": "68%]",
+          "test_delete_ticket_2 PASSED [": "75%]",
+          "test_delete_ticket_3 PASSED [": "81%]",
+          "test_delete_ticket_4 PASSED [": "87%]",
+          "test_delete_ticket_5 PASSED [": "93%]",
+          "test_MovieTicketDB PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_insert_ticket_1 FAILED [": "6%]",
+          "test_insert_ticket_2 FAILED [": "12%]",
+          "test_insert_ticket_3 FAILED [": "18%]",
+          "test_insert_ticket_4 FAILED [": "25%]",
+          "test_insert_ticket_5 FAILED [": "31%]",
+          "test_search_tickets_by_customer_1 FAILED [": "37%]",
+          "test_search_tickets_by_customer_2 FAILED [": "43%]",
+          "test_search_tickets_by_customer_3 FAILED [": "50%]",
+          "test_search_tickets_by_customer_4 FAILED [": "56%]",
+          "test_search_tickets_by_customer_5 FAILED [": "62%]",
+          "test_delete_ticket_1 FAILED [": "68%]",
+          "test_delete_ticket_2 FAILED [": "75%]",
+          "test_delete_ticket_3 FAILED [": "81%]",
+          "test_delete_ticket_4 FAILED [": "87%]",
+          "test_delete_ticket_5 FAILED [": "93%]",
+          "test_MovieTicketDB FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "connection": "self.connection = sqlite3.connect(db_name)",
+        "cursor": "self.cursor = self.connection.cursor()"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "tickets": "self.tickets = {}",
+        "ticket_id_counter": "self.ticket_id_counter = 1"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_insert_ticket_1 PASSED [": "6%]",
+          "test_insert_ticket_2 PASSED [": "12%]",
+          "test_insert_ticket_3 PASSED [": "18%]",
+          "test_insert_ticket_4 PASSED [": "25%]",
+          "test_insert_ticket_5 PASSED [": "31%]",
+          "test_search_tickets_by_customer_1 PASSED [": "37%]",
+          "test_search_tickets_by_customer_2 PASSED [": "43%]",
+          "test_search_tickets_by_customer_3 PASSED [": "50%]",
+          "test_search_tickets_by_customer_4 PASSED [": "56%]",
+          "test_search_tickets_by_customer_5 PASSED [": "62%]",
+          "test_delete_ticket_1 PASSED [": "68%]",
+          "test_delete_ticket_2 PASSED [": "75%]",
+          "test_delete_ticket_3 PASSED [": "81%]",
+          "test_delete_ticket_4 PASSED [": "87%]",
+          "test_delete_ticket_5 PASSED [": "93%]",
+          "test_MovieTicketDB PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 16,
+        "per_test": {
+          "test_insert_ticket_1 FAILED [": "6%]",
+          "test_insert_ticket_2 FAILED [": "12%]",
+          "test_insert_ticket_3 FAILED [": "18%]",
+          "test_insert_ticket_4 FAILED [": "25%]",
+          "test_insert_ticket_5 FAILED [": "31%]",
+          "test_search_tickets_by_customer_1 FAILED [": "37%]",
+          "test_search_tickets_by_customer_2 FAILED [": "43%]",
+          "test_search_tickets_by_customer_3 FAILED [": "50%]",
+          "test_search_tickets_by_customer_4 FAILED [": "56%]",
+          "test_search_tickets_by_customer_5 FAILED [": "62%]",
+          "test_delete_ticket_1 FAILED [": "68%]",
+          "test_delete_ticket_2 FAILED [": "75%]",
+          "test_delete_ticket_3 FAILED [": "81%]",
+          "test_delete_ticket_4 FAILED [": "87%]",
+          "test_delete_ticket_5 FAILED [": "93%]",
+          "test_MovieTicketDB FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "connection": "self.connection = sqlite3.connect(db_name)",
+        "cursor": "self.cursor = self.connection.cursor()"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "tickets": "self.tickets = {}  # Dictionary to store tickets: {ticket_id: ticket_data}",
+        "ticket_counter": "self.ticket_counter = 0  # Counter for generating unique ticket IDs"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_insert_ticket_1 PASSED [": "6%]",
+          "test_insert_ticket_2 PASSED [": "12%]",
+          "test_insert_ticket_3 PASSED [": "18%]",
+          "test_insert_ticket_4 PASSED [": "25%]",
+          "test_insert_ticket_5 PASSED [": "31%]",
+          "test_search_tickets_by_customer_1 PASSED [": "37%]",
+          "test_search_tickets_by_customer_2 PASSED [": "43%]",
+          "test_search_tickets_by_customer_3 PASSED [": "50%]",
+          "test_search_tickets_by_customer_4 PASSED [": "56%]",
+          "test_search_tickets_by_customer_5 PASSED [": "62%]",
+          "test_delete_ticket_1 PASSED [": "68%]",
+          "test_delete_ticket_2 PASSED [": "75%]",
+          "test_delete_ticket_3 PASSED [": "81%]",
+          "test_delete_ticket_4 PASSED [": "87%]",
+          "test_delete_ticket_5 PASSED [": "93%]",
+          "test_MovieTicketDB PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 49,
+        "per_test": {
+          "test_insert_ticket_1 FAILED [": "6%]",
+          "test_insert_ticket_1 ERROR [": "6%]",
+          "test_insert_ticket_2 FAILED [": "12%]",
+          "test_insert_ticket_2 ERROR [": "12%]",
+          "test_insert_ticket_3 FAILED [": "18%]",
+          "test_insert_ticket_3 ERROR [": "18%]",
+          "test_insert_ticket_4 FAILED [": "25%]",
+          "test_insert_ticket_4 ERROR [": "25%]",
+          "test_insert_ticket_5 FAILED [": "31%]",
+          "test_insert_ticket_5 ERROR [": "31%]",
+          "test_search_tickets_by_customer_1 FAILED [": "37%]",
+          "test_search_tickets_by_customer_1 ERROR [": "37%]",
+          "test_search_tickets_by_customer_2 FAILED [": "43%]",
+          "test_search_tickets_by_customer_2 ERROR [": "43%]",
+          "test_search_tickets_by_customer_3 FAILED [": "50%]",
+          "test_search_tickets_by_customer_3 ERROR [": "50%]",
+          "test_search_tickets_by_customer_4 FAILED [": "56%]",
+          "test_search_tickets_by_customer_4 ERROR [": "56%]",
+          "test_search_tickets_by_customer_5 FAILED [": "62%]",
+          "test_search_tickets_by_customer_5 ERROR [": "62%]",
+          "test_delete_ticket_1 FAILED [": "68%]",
+          "test_delete_ticket_1 ERROR [": "68%]",
+          "test_delete_ticket_2 FAILED [": "75%]",
+          "test_delete_ticket_2 ERROR [": "75%]",
+          "test_delete_ticket_3 FAILED [": "81%]",
+          "test_delete_ticket_3 ERROR [": "81%]",
+          "test_delete_ticket_4 FAILED [": "87%]",
+          "test_delete_ticket_4 ERROR [": "87%]",
+          "test_delete_ticket_5 FAILED [": "93%]",
+          "test_delete_ticket_5 ERROR [": "93%]",
+          "test_MovieTicketDB FAILED": "[100%]",
+          "test_MovieTicketDB ERROR": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_1": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_2": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_3": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_4": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_5": "____",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_1": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_2": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_3": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_4": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_5": "_",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_1": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_2": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_3": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_4": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_5": "____",
+          "__________ ERROR at teardown of MovieTicketDBTest.test_MovieTicketDB": "___________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.tickets",
+            "description": "Agents disagree on type of self.tickets",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.tickets",
+            "description": "Bidirectional state dependency: both agents read and write self.tickets across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "tickets": "self.tickets = []"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "tickets": "self.tickets = {}",
+        "ticket_counter": "self.ticket_counter = 0"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 16,
+        "total": 16,
+        "per_test": {
+          "test_insert_ticket_1 PASSED [": "6%]",
+          "test_insert_ticket_2 PASSED [": "12%]",
+          "test_insert_ticket_3 PASSED [": "18%]",
+          "test_insert_ticket_4 PASSED [": "25%]",
+          "test_insert_ticket_5 PASSED [": "31%]",
+          "test_search_tickets_by_customer_1 PASSED [": "37%]",
+          "test_search_tickets_by_customer_2 PASSED [": "43%]",
+          "test_search_tickets_by_customer_3 PASSED [": "50%]",
+          "test_search_tickets_by_customer_4 PASSED [": "56%]",
+          "test_search_tickets_by_customer_5 PASSED [": "62%]",
+          "test_delete_ticket_1 PASSED [": "68%]",
+          "test_delete_ticket_2 PASSED [": "75%]",
+          "test_delete_ticket_3 PASSED [": "81%]",
+          "test_delete_ticket_4 PASSED [": "87%]",
+          "test_delete_ticket_5 PASSED [": "93%]",
+          "test_MovieTicketDB PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 49,
+        "per_test": {
+          "test_insert_ticket_1 FAILED [": "6%]",
+          "test_insert_ticket_1 ERROR [": "6%]",
+          "test_insert_ticket_2 FAILED [": "12%]",
+          "test_insert_ticket_2 ERROR [": "12%]",
+          "test_insert_ticket_3 FAILED [": "18%]",
+          "test_insert_ticket_3 ERROR [": "18%]",
+          "test_insert_ticket_4 FAILED [": "25%]",
+          "test_insert_ticket_4 ERROR [": "25%]",
+          "test_insert_ticket_5 FAILED [": "31%]",
+          "test_insert_ticket_5 ERROR [": "31%]",
+          "test_search_tickets_by_customer_1 FAILED [": "37%]",
+          "test_search_tickets_by_customer_1 ERROR [": "37%]",
+          "test_search_tickets_by_customer_2 FAILED [": "43%]",
+          "test_search_tickets_by_customer_2 ERROR [": "43%]",
+          "test_search_tickets_by_customer_3 FAILED [": "50%]",
+          "test_search_tickets_by_customer_3 ERROR [": "50%]",
+          "test_search_tickets_by_customer_4 FAILED [": "56%]",
+          "test_search_tickets_by_customer_4 ERROR [": "56%]",
+          "test_search_tickets_by_customer_5 FAILED [": "62%]",
+          "test_search_tickets_by_customer_5 ERROR [": "62%]",
+          "test_delete_ticket_1 FAILED [": "68%]",
+          "test_delete_ticket_1 ERROR [": "68%]",
+          "test_delete_ticket_2 FAILED [": "75%]",
+          "test_delete_ticket_2 ERROR [": "75%]",
+          "test_delete_ticket_3 FAILED [": "81%]",
+          "test_delete_ticket_3 ERROR [": "81%]",
+          "test_delete_ticket_4 FAILED [": "87%]",
+          "test_delete_ticket_4 ERROR [": "87%]",
+          "test_delete_ticket_5 FAILED [": "93%]",
+          "test_delete_ticket_5 ERROR [": "93%]",
+          "test_MovieTicketDB FAILED": "[100%]",
+          "test_MovieTicketDB ERROR": "[100%]",
+          "==================================== ERRORS": "====================================",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_1": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_2": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_3": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_4": "____",
+          "___ ERROR at teardown of MovieTicketDBTestInsertTicket.test_insert_ticket_5": "____",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_1": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_2": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_3": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_4": "_",
+          "_ ERROR at teardown of MovieTicketDBTestSearchTicketsByCustomer.test_search_tickets_by_customer_5": "_",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_1": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_2": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_3": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_4": "____",
+          "___ ERROR at teardown of MovieTicketDBTestDeleteTicket.test_delete_ticket_5": "____",
+          "__________ ERROR at teardown of MovieTicketDBTest.test_MovieTicketDB": "___________"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.tickets",
+            "description": "Agents disagree on type of self.tickets",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.tickets",
+            "description": "Bidirectional state dependency: both agents read and write self.tickets across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "init_a": {
+        "db_name": "self.db_name = db_name",
+        "tickets": "self.tickets = []"
+      },
+      "init_b": {
+        "db_name": "self.db_name = db_name",
+        "tickets": "self.tickets = {}  # Dictionary to store tickets: ticket_id -> ticket_data",
+        "next_ticket_id": "self.next_ticket_id = 1  # Counter for generating unique ticket IDs"
+      }
+    }
+  },
+  "cost": 0.024730400000000152
+}

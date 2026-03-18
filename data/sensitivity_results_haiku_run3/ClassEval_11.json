@@ -1,0 +1,286 @@
+{
+  "task_id": "ClassEval_11",
+  "class_name": "BitStatusUtil",
+  "group_a": [
+    "add",
+    "remove"
+  ],
+  "group_b": [
+    "has",
+    "check"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 PASSED [": "80%]",
+          "test_check_3 PASSED [": "85%]",
+          "test_check_4 PASSED [": "90%]",
+          "test_check_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 PASSED [": "80%]",
+          "test_check_3 PASSED [": "85%]",
+          "test_check_4 PASSED [": "90%]",
+          "test_check_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {}
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 PASSED [": "80%]",
+          "test_check_3 PASSED [": "85%]",
+          "test_check_4 PASSED [": "90%]",
+          "test_check_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 PASSED [": "80%]",
+          "test_check_3 PASSED [": "85%]",
+          "test_check_4 PASSED [": "90%]",
+          "test_check_5 PASSED [": "95%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "protocol_conflict",
+            "location": "method: check",
+            "description": "Agent B calls check but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {},
+      "init_b": {}
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.7619047619047619,
+        "passed": 16,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 FAILED [": "80%]",
+          "test_check_3 FAILED [": "85%]",
+          "test_check_4 FAILED [": "90%]",
+          "test_check_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.7619047619047619,
+        "passed": 16,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 FAILED [": "80%]",
+          "test_check_3 FAILED [": "85%]",
+          "test_check_4 FAILED [": "90%]",
+          "test_check_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {}
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.7619047619047619,
+        "passed": 16,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has PASSED [": "28%]",
+          "test_has_2 PASSED [": "33%]",
+          "test_has_3 PASSED [": "38%]",
+          "test_has_4 PASSED [": "42%]",
+          "test_has_5 PASSED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 FAILED [": "80%]",
+          "test_check_3 FAILED [": "85%]",
+          "test_check_4 FAILED [": "90%]",
+          "test_check_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5238095238095238,
+        "passed": 11,
+        "total": 21,
+        "per_test": {
+          "test_add PASSED [": "4%]",
+          "test_add_2 PASSED [": "9%]",
+          "test_add_3 PASSED [": "14%]",
+          "test_add_4 PASSED [": "19%]",
+          "test_add_5 PASSED [": "23%]",
+          "test_has FAILED [": "28%]",
+          "test_has_2 FAILED [": "33%]",
+          "test_has_3 FAILED [": "38%]",
+          "test_has_4 FAILED [": "42%]",
+          "test_has_5 FAILED [": "47%]",
+          "test_remove PASSED [": "52%]",
+          "test_remove_2 PASSED [": "57%]",
+          "test_remove_3 PASSED [": "61%]",
+          "test_remove_4 PASSED [": "66%]",
+          "test_remove_5 PASSED [": "71%]",
+          "test_check PASSED [": "76%]",
+          "test_check_2 FAILED [": "80%]",
+          "test_check_3 FAILED [": "85%]",
+          "test_check_4 FAILED [": "90%]",
+          "test_check_5 FAILED [": "95%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "states": "self.states = {}"
+      }
+    }
+  },
+  "cost": 0.018726400000000032
+}

@@ -1,0 +1,642 @@
+{
+  "task_id": "ClassEval_28",
+  "class_name": "DatabaseProcessor",
+  "group_a": [
+    "create_table",
+    "search_database"
+  ],
+  "group_b": [
+    "insert_into_database",
+    "delete_from_database"
+  ],
+  "levels": {
+    "L0": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 PASSED [": "28%]",
+          "test_insert_into_database_2 PASSED [": "33%]",
+          "test_insert_into_database_3 PASSED [": "38%]",
+          "test_insert_into_database_4 PASSED [": "42%]",
+          "test_insert_into_database_5 PASSED [": "47%]",
+          "test_search_database_1 PASSED [": "52%]",
+          "test_search_database_2 PASSED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 PASSED [": "76%]",
+          "test_delete_from_database_2 PASSED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 PASSED [": "90%]",
+          "test_delete_from_database_5 PASSED [": "95%]",
+          "test_DatabaseProcessor PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 PASSED [": "28%]",
+          "test_insert_into_database_2 PASSED [": "33%]",
+          "test_insert_into_database_3 PASSED [": "38%]",
+          "test_insert_into_database_4 PASSED [": "42%]",
+          "test_insert_into_database_5 PASSED [": "47%]",
+          "test_search_database_1 PASSED [": "52%]",
+          "test_search_database_2 PASSED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 PASSED [": "76%]",
+          "test_delete_from_database_2 PASSED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 PASSED [": "90%]",
+          "test_delete_from_database_5 PASSED [": "95%]",
+          "test_DatabaseProcessor PASSED": "[100%]"
+        },
+        "init_fields": {
+          "database_name": "self.database_name = database_name",
+          "connection": "self.connection = sqlite3.connect(database_name)",
+          "cursor": "self.cursor = self.connection.cursor()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.42857142857142855,
+        "passed": 9,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "database_name": "self.database_name = database_name"
+      },
+      "split_vis_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.19047619047619047,
+        "passed": 4,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 FAILED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.tables",
+            "description": "Agents disagree on type of self.tables",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.tables",
+            "description": "Agents use self.tables as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.tables",
+            "description": "Cross-boundary state mutation: self.tables is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = []"
+      },
+      "split_hid_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      }
+    },
+    "L1": {
+      "single_vis": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 PASSED [": "28%]",
+          "test_insert_into_database_2 PASSED [": "33%]",
+          "test_insert_into_database_3 PASSED [": "38%]",
+          "test_insert_into_database_4 PASSED [": "42%]",
+          "test_insert_into_database_5 PASSED [": "47%]",
+          "test_search_database_1 PASSED [": "52%]",
+          "test_search_database_2 PASSED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 PASSED [": "76%]",
+          "test_delete_from_database_2 PASSED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 PASSED [": "90%]",
+          "test_delete_from_database_5 PASSED [": "95%]",
+          "test_DatabaseProcessor PASSED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 1.0,
+        "passed": 21,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 PASSED [": "28%]",
+          "test_insert_into_database_2 PASSED [": "33%]",
+          "test_insert_into_database_3 PASSED [": "38%]",
+          "test_insert_into_database_4 PASSED [": "42%]",
+          "test_insert_into_database_5 PASSED [": "47%]",
+          "test_search_database_1 PASSED [": "52%]",
+          "test_search_database_2 PASSED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 PASSED [": "76%]",
+          "test_delete_from_database_2 PASSED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 PASSED [": "90%]",
+          "test_delete_from_database_5 PASSED [": "95%]",
+          "test_DatabaseProcessor PASSED": "[100%]"
+        },
+        "init_fields": {
+          "database_name": "self.database_name = database_name",
+          "connection": "self.connection = sqlite3.connect(database_name)",
+          "cursor": "self.cursor = self.connection.cursor()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.42857142857142855,
+        "passed": 9,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 0,
+        "types": {}
+      },
+      "split_vis_init_a": {
+        "database_name": "self.database_name = database_name"
+      },
+      "split_vis_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.42857142857142855,
+        "passed": 9,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 PASSED [": "61%]",
+          "test_search_database_4 PASSED [": "66%]",
+          "test_search_database_5 PASSED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "split_hid_init_a": {
+        "database_name": "self.database_name = database_name",
+        "connection": "self.connection = sqlite3.connect(database_name)",
+        "cursor": "self.cursor = self.connection.cursor()"
+      },
+      "split_hid_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      }
+    },
+    "L2": {
+      "single_vis": {
+        "pass_rate": 0.2857142857142857,
+        "passed": 6,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.2857142857142857,
+        "passed": 6,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 PASSED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "init_fields": {
+          "database_name": "self.database_name = database_name",
+          "connection": "self.connection = sqlite3.connect(database_name)",
+          "cursor": "self.cursor = self.connection.cursor()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.19047619047619047,
+        "passed": 4,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 FAILED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_vis_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.19047619047619047,
+        "passed": 4,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 FAILED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.tables",
+            "description": "Bidirectional state dependency: both agents read and write self.tables across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_hid_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      }
+    },
+    "L3": {
+      "single_vis": {
+        "pass_rate": 0.23809523809523808,
+        "passed": 5,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "single_hid": {
+        "pass_rate": 0.23809523809523808,
+        "passed": 5,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 PASSED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "init_fields": {
+          "database_name": "self.database_name = database_name",
+          "connection": "self.connection = sqlite3.connect(database_name)",
+          "cursor": "self.cursor = self.connection.cursor()"
+        }
+      },
+      "split_vis": {
+        "pass_rate": 0.19047619047619047,
+        "passed": 4,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 FAILED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        }
+      },
+      "split_vis_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        }
+      },
+      "split_vis_init_a": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_vis_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_hid": {
+        "pass_rate": 0.19047619047619047,
+        "passed": 4,
+        "total": 21,
+        "per_test": {
+          "test_create_table_1 FAILED [": "4%]",
+          "test_create_table_2 PASSED [": "9%]",
+          "test_create_table_3 PASSED [": "14%]",
+          "test_create_table_4 PASSED [": "19%]",
+          "test_create_table_5 PASSED [": "23%]",
+          "test_insert_into_database_1 FAILED [": "28%]",
+          "test_insert_into_database_2 FAILED [": "33%]",
+          "test_insert_into_database_3 FAILED [": "38%]",
+          "test_insert_into_database_4 FAILED [": "42%]",
+          "test_insert_into_database_5 FAILED [": "47%]",
+          "test_search_database_1 FAILED [": "52%]",
+          "test_search_database_2 FAILED [": "57%]",
+          "test_search_database_3 FAILED [": "61%]",
+          "test_search_database_4 FAILED [": "66%]",
+          "test_search_database_5 FAILED [": "71%]",
+          "test_delete_from_database_1 FAILED [": "76%]",
+          "test_delete_from_database_2 FAILED [": "80%]",
+          "test_delete_from_database_3 FAILED [": "85%]",
+          "test_delete_from_database_4 FAILED [": "90%]",
+          "test_delete_from_database_5 FAILED [": "95%]",
+          "test_DatabaseProcessor FAILED": "[100%]"
+        },
+        "reused": true
+      },
+      "split_hid_conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "state_conflict",
+            "location": "field: self.tables",
+            "description": "Bidirectional state dependency: both agents read and write self.tables across boundary",
+            "severity": "high"
+          }
+        ]
+      },
+      "split_hid_init_a": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      },
+      "split_hid_init_b": {
+        "database_name": "self.database_name = database_name",
+        "tables": "self.tables = {}"
+      }
+    }
+  },
+  "cost": 0.11003700000000016
+}

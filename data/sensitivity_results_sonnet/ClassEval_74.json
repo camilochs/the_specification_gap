@@ -1,0 +1,429 @@
+{
+  "task_id": "ClassEval_74",
+  "class_name": "Server",
+  "group_a": [
+    "add_white_list",
+    "recv",
+    "show"
+  ],
+  "group_b": [
+    "del_white_list",
+    "send"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.7692307692307693,
+        "passed": 20,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 PASSED [": "7%]",
+          "test_add_white_list_3 PASSED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 PASSED [": "19%]",
+          "test_del_white_list_1 PASSED [": "23%]",
+          "test_del_white_list_2 PASSED [": "26%]",
+          "test_del_white_list_3 PASSED [": "30%]",
+          "test_del_white_list_4 PASSED [": "34%]",
+          "test_del_white_list_5 PASSED [": "38%]",
+          "test_recv_1 PASSED [": "42%]",
+          "test_recv_2 PASSED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 PASSED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 PASSED [": "76%]",
+          "test_show_1 PASSED [": "80%]",
+          "test_show_2 PASSED [": "84%]",
+          "test_show_3 PASSED [": "88%]",
+          "test_show_4 PASSED [": "92%]",
+          "test_show_5 PASSED [": "96%]",
+          "test_server PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5,
+        "passed": 13,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 PASSED [": "7%]",
+          "test_add_white_list_3 PASSED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 PASSED [": "19%]",
+          "test_del_white_list_1 FAILED [": "23%]",
+          "test_del_white_list_2 PASSED [": "26%]",
+          "test_del_white_list_3 PASSED [": "30%]",
+          "test_del_white_list_4 PASSED [": "34%]",
+          "test_del_white_list_5 PASSED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 FAILED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 PASSED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 PASSED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 PASSED [": "84%]",
+          "test_show_3 PASSED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.white_list",
+            "description": "Agents disagree on type of self.white_list",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.white_list",
+            "description": "Agents use self.white_list as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.white_list",
+            "description": "Cross-boundary state mutation: self.white_list is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "white_list": "self.white_list = []",
+        "send_info": "self.send_info = None",
+        "receive_info": "self.receive_info = None"
+      },
+      "init_b": {
+        "white_list": "self.white_list = {}",
+        "send_struct": "self.send_struct = {}",
+        "messages": "self.messages = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.46153846153846156,
+        "passed": 12,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 PASSED [": "7%]",
+          "test_add_white_list_3 PASSED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 PASSED [": "19%]",
+          "test_del_white_list_1 PASSED [": "23%]",
+          "test_del_white_list_2 PASSED [": "26%]",
+          "test_del_white_list_3 PASSED [": "30%]",
+          "test_del_white_list_4 PASSED [": "34%]",
+          "test_del_white_list_5 PASSED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 PASSED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 FAILED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 FAILED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 FAILED [": "84%]",
+          "test_show_3 PASSED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.38461538461538464,
+        "passed": 10,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 PASSED [": "7%]",
+          "test_add_white_list_3 PASSED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 PASSED [": "19%]",
+          "test_del_white_list_1 FAILED [": "23%]",
+          "test_del_white_list_2 PASSED [": "26%]",
+          "test_del_white_list_3 PASSED [": "30%]",
+          "test_del_white_list_4 PASSED [": "34%]",
+          "test_del_white_list_5 PASSED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 FAILED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 FAILED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 FAILED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 FAILED [": "84%]",
+          "test_show_3 PASSED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "white_list": "self.white_list = []",
+        "send_messages": "self.send_messages = []",
+        "receive_messages": "self.receive_messages = []"
+      },
+      "init_b": {
+        "whitelist": "self.whitelist = {}",
+        "messages": "self.messages = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.19230769230769232,
+        "passed": 5,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 FAILED [": "7%]",
+          "test_add_white_list_3 FAILED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 FAILED [": "19%]",
+          "test_del_white_list_1 PASSED [": "23%]",
+          "test_del_white_list_2 FAILED [": "26%]",
+          "test_del_white_list_3 FAILED [": "30%]",
+          "test_del_white_list_4 FAILED [": "34%]",
+          "test_del_white_list_5 FAILED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 PASSED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 FAILED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 FAILED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 FAILED [": "84%]",
+          "test_show_3 PASSED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.11538461538461539,
+        "passed": 3,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 FAILED [": "7%]",
+          "test_add_white_list_3 FAILED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 FAILED [": "19%]",
+          "test_del_white_list_1 FAILED [": "23%]",
+          "test_del_white_list_2 FAILED [": "26%]",
+          "test_del_white_list_3 FAILED [": "30%]",
+          "test_del_white_list_4 FAILED [": "34%]",
+          "test_del_white_list_5 FAILED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 FAILED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 FAILED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 FAILED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 FAILED [": "84%]",
+          "test_show_3 PASSED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 6,
+        "types": {
+          "type_conflict": 4,
+          "state_conflict": 2
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.messages",
+            "description": "Agents disagree on type of self.messages",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.sent_messages",
+            "description": "Agents disagree on type of self.sent_messages",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.white_list",
+            "description": "Agents disagree on type of self.white_list",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.white_list",
+            "description": "Agents use self.white_list as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.messages",
+            "description": "Cross-boundary state dependency on self.messages with mutations",
+            "severity": "low"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.white_list",
+            "description": "Cross-boundary state mutation: self.white_list is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "white_list": "self.white_list = []",
+        "messages": "self.messages = []",
+        "sent_messages": "self.sent_messages = []"
+      },
+      "init_b": {
+        "white_list": "self.white_list = {}",
+        "messages": "self.messages = {}",
+        "sent_messages": "self.sent_messages = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.11538461538461539,
+        "passed": 3,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 FAILED [": "7%]",
+          "test_add_white_list_3 FAILED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 FAILED [": "19%]",
+          "test_del_white_list_1 PASSED [": "23%]",
+          "test_del_white_list_2 FAILED [": "26%]",
+          "test_del_white_list_3 FAILED [": "30%]",
+          "test_del_white_list_4 FAILED [": "34%]",
+          "test_del_white_list_5 FAILED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 FAILED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 FAILED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 FAILED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 FAILED [": "84%]",
+          "test_show_3 FAILED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.07692307692307693,
+        "passed": 2,
+        "total": 26,
+        "per_test": {
+          "test_add_white_list_1 PASSED [": "3%]",
+          "test_add_white_list_2 FAILED [": "7%]",
+          "test_add_white_list_3 FAILED [": "11%]",
+          "test_add_white_list_4 PASSED [": "15%]",
+          "test_add_white_list_5 FAILED [": "19%]",
+          "test_del_white_list_1 FAILED [": "23%]",
+          "test_del_white_list_2 FAILED [": "26%]",
+          "test_del_white_list_3 FAILED [": "30%]",
+          "test_del_white_list_4 FAILED [": "34%]",
+          "test_del_white_list_5 FAILED [": "38%]",
+          "test_recv_1 FAILED [": "42%]",
+          "test_recv_2 FAILED [": "46%]",
+          "test_recv_3 FAILED [": "50%]",
+          "test_recv_4 FAILED [": "53%]",
+          "test_recv_5 FAILED [": "57%]",
+          "test_send_1 FAILED [": "61%]",
+          "test_send_2 FAILED [": "65%]",
+          "test_send_3 FAILED [": "69%]",
+          "test_send_4 FAILED [": "73%]",
+          "test_send_5 FAILED [": "76%]",
+          "test_show_1 FAILED [": "80%]",
+          "test_show_2 FAILED [": "84%]",
+          "test_show_3 FAILED [": "88%]",
+          "test_show_4 FAILED [": "92%]",
+          "test_show_5 FAILED [": "96%]",
+          "test_server FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.white_list",
+            "description": "Agents disagree on type of self.white_list",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.white_list",
+            "description": "Agents use self.white_list as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.white_list",
+            "description": "Cross-boundary state mutation: self.white_list is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "white_list": "self.white_list = []",
+        "received_messages": "self.received_messages = []"
+      },
+      "init_b": {
+        "white_list": "self.white_list = {}",
+        "messages": "self.messages = {}"
+      }
+    }
+  },
+  "cost": 0.08727599999999999
+}

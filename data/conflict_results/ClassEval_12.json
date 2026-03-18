@@ -1,0 +1,197 @@
+{
+  "task_id": "ClassEval_12",
+  "class_name": "BlackjackGame",
+  "group_a": [
+    "create_deck",
+    "check_winner"
+  ],
+  "group_b": [
+    "calculate_hand_value"
+  ],
+  "single": {
+    "pass_rate": 0.9444444444444444,
+    "passed": 17,
+    "total": 18,
+    "per_test": {
+      "test_create_deck_1 PASSED [": "5%]",
+      "test_create_deck_2 PASSED [": "11%]",
+      "test_create_deck_3 PASSED [": "16%]",
+      "test_create_deck_4 PASSED [": "22%]",
+      "test_create_deck_5 PASSED [": "27%]",
+      "test_calculate_hand_value_1 PASSED [": "33%]",
+      "test_calculate_hand_value_2 PASSED [": "38%]",
+      "test_calculate_hand_value_3 PASSED [": "44%]",
+      "test_calculate_hand_value_4 PASSED [": "50%]",
+      "test_calculate_hand_value_5 PASSED [": "55%]",
+      "test_calculate_hand_value_6 FAILED [": "61%]",
+      "test_check_winner_1 PASSED [": "66%]",
+      "test_check_winner_2 PASSED [": "72%]",
+      "test_check_winner_3 PASSED [": "77%]",
+      "test_check_winner_4 PASSED [": "83%]",
+      "test_check_winner_5 PASSED [": "88%]",
+      "test_check_winner_6 PASSED [": "94%]",
+      "test_main_1 PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 18,
+    "per_test": {
+      "test_create_deck_1 FAILED [": "5%]",
+      "test_create_deck_2 FAILED [": "11%]",
+      "test_create_deck_3 FAILED [": "16%]",
+      "test_create_deck_4 FAILED [": "22%]",
+      "test_create_deck_5 FAILED [": "27%]",
+      "test_calculate_hand_value_1 FAILED [": "33%]",
+      "test_calculate_hand_value_2 FAILED [": "38%]",
+      "test_calculate_hand_value_3 FAILED [": "44%]",
+      "test_calculate_hand_value_4 FAILED [": "50%]",
+      "test_calculate_hand_value_5 FAILED [": "55%]",
+      "test_calculate_hand_value_6 FAILED [": "61%]",
+      "test_check_winner_1 FAILED [": "66%]",
+      "test_check_winner_2 FAILED [": "72%]",
+      "test_check_winner_3 FAILED [": "77%]",
+      "test_check_winner_4 FAILED [": "83%]",
+      "test_check_winner_5 FAILED [": "88%]",
+      "test_check_winner_6 FAILED [": "94%]",
+      "test_main_1 FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 2,
+    "types": {
+      "type_conflict": 1,
+      "state_conflict": 1
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.deck",
+        "description": "Agents disagree on type of self.deck",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "state_conflict",
+        "location": "field: self.deck",
+        "description": "Cross-boundary state dependency on self.deck with mutations",
+        "severity": "low",
+        "a": "Operations: ['append']",
+        "b": "Operations: read/write only"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.05555555555555555,
+    "passed": 1,
+    "total": 18,
+    "per_test": {
+      "test_create_deck_1 PASSED [": "5%]",
+      "test_create_deck_2 FAILED [": "11%]",
+      "test_create_deck_3 FAILED [": "16%]",
+      "test_create_deck_4 FAILED [": "22%]",
+      "test_create_deck_5 FAILED [": "27%]",
+      "test_calculate_hand_value_1 FAILED [": "33%]",
+      "test_calculate_hand_value_2 FAILED [": "38%]",
+      "test_calculate_hand_value_3 FAILED [": "44%]",
+      "test_calculate_hand_value_4 FAILED [": "50%]",
+      "test_calculate_hand_value_5 FAILED [": "55%]",
+      "test_calculate_hand_value_6 FAILED [": "61%]",
+      "test_check_winner_1 FAILED [": "66%]",
+      "test_check_winner_2 FAILED [": "72%]",
+      "test_check_winner_3 FAILED [": "77%]",
+      "test_check_winner_4 FAILED [": "83%]",
+      "test_check_winner_5 FAILED [": "88%]",
+      "test_check_winner_6 FAILED [": "94%]",
+      "test_main_1 FAILED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.05555555555555555,
+    "passed": 1,
+    "total": 18,
+    "per_test": {
+      "test_create_deck_1 PASSED [": "5%]",
+      "test_create_deck_2 FAILED [": "11%]",
+      "test_create_deck_3 FAILED [": "16%]",
+      "test_create_deck_4 FAILED [": "22%]",
+      "test_create_deck_5 FAILED [": "27%]",
+      "test_calculate_hand_value_1 FAILED [": "33%]",
+      "test_calculate_hand_value_2 FAILED [": "38%]",
+      "test_calculate_hand_value_3 FAILED [": "44%]",
+      "test_calculate_hand_value_4 FAILED [": "50%]",
+      "test_calculate_hand_value_5 FAILED [": "55%]",
+      "test_calculate_hand_value_6 FAILED [": "61%]",
+      "test_check_winner_1 FAILED [": "66%]",
+      "test_check_winner_2 FAILED [": "72%]",
+      "test_check_winner_3 FAILED [": "77%]",
+      "test_check_winner_4 FAILED [": "83%]",
+      "test_check_winner_5 FAILED [": "88%]",
+      "test_check_winner_6 FAILED [": "94%]",
+      "test_main_1 FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.8888888888888888,
+    "passed": 16,
+    "total": 18,
+    "per_test": {
+      "test_create_deck_1 PASSED [": "5%]",
+      "test_create_deck_2 PASSED [": "11%]",
+      "test_create_deck_3 PASSED [": "16%]",
+      "test_create_deck_4 PASSED [": "22%]",
+      "test_create_deck_5 PASSED [": "27%]",
+      "test_calculate_hand_value_1 PASSED [": "33%]",
+      "test_calculate_hand_value_2 PASSED [": "38%]",
+      "test_calculate_hand_value_3 PASSED [": "44%]",
+      "test_calculate_hand_value_4 PASSED [": "50%]",
+      "test_calculate_hand_value_5 PASSED [": "55%]",
+      "test_calculate_hand_value_6 FAILED [": "61%]",
+      "test_check_winner_1 PASSED [": "66%]",
+      "test_check_winner_2 PASSED [": "72%]",
+      "test_check_winner_3 PASSED [": "77%]",
+      "test_check_winner_4 FAILED [": "83%]",
+      "test_check_winner_5 PASSED [": "88%]",
+      "test_check_winner_6 PASSED [": "94%]",
+      "test_main_1 PASSED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "import random\nclass BlackjackGame:\n    \"\"\"\n    This is a class representing a game of blackjack, which includes creating a deck, calculating the value of a hand, and determine the winner based on the hand values of the player and dealer.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the Blackjack Game with the attribute deck, player_hand and dealer_hand.\n        While initializing deck attribute, call the create_deck method to generate.\n        The deck stores 52 rondom order poker with the Jokers removed, format is ['AS', '2S', ...].\n        player_hand is a list which stores player's hand cards.\n        dealer_hand is is a list which stores dealer's hand cards.\n        \"\"\"\n        self.deck = self.create_deck()\n        self.player_hand = []\n        self.dealer_hand = []\n\n    def create_deck(self):\n        \"\"\"\n        Create a deck of 52 cards, which stores 52 rondom order poker with the Jokers removed.\n        :return: a list of 52 rondom order poker with the Jokers removed, format is ['AS', '2S', ...].\n        >>> black_jack_game = BlackjackGame()\n        >>> black_jack_game.create_deck()\n        ['QD', '9D', 'JC', 'QH', '2S', 'JH', '7D', '6H', '9S', '5C', '7H', 'QS', '5H',\n        '6C', '7C', '3D', '10C', 'AD', '4C', '5D', 'AH', '2D', 'QC', 'KH', '9C', '9H',\n        '4H', 'JS', '6S', '8H', '8C', '4S', '3H', '10H', '7S', '6D', '3C', 'KC', '3S',\n        '2H', '10D', 'KS', '4D', 'AC', '10S', '2C', 'KD', '5S', 'JD', '8S', 'AS', '8D']\n        \"\"\"\n        suits = ['S', 'H', 'D', 'C']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        deck = []\n        for suit in suits:\n            for rank in ranks:\n                deck.append(rank + suit)\n        random.shuffle(deck)\n        return deck\n\n    def calculate_hand_value(self, hand):\n        \"\"\"\n        Calculate the value of the poker cards stored in hand list according to the rules of the Blackjack Game.\n        If the card is a digit, its value is added to the total hand value.\n        Value of J, Q, or K is 10, while Aces are worth 11.\n        If the total hand value exceeds 21 and there are Aces present, one Ace is treated as having a value of 1 instead of 11,\n        until the hand value is less than or equal to 21, or all Aces have been counted as value of 1.\n        :param hand: list\n        :return: the value of the poker cards stored in hand list, a number.\n        >>> black_jack_game.calculate_hand_value(['QD', '9D', 'JC', 'QH', 'AS'])\n        40\n        \"\"\"\n        total_value = 0\n        aces = 0\n        \n        for card in hand:\n            rank = card[:-1]  # Remove suit\n            if rank in ['J', 'Q', 'K']:\n                total_value += 10\n            elif rank == 'A':\n                total_value += 11\n                aces += 1\n            else:\n                total_value += int(rank)\n        \n        # Adjust for Aces if total exceeds 21\n        while total_value > 21 and aces > 0:\n            total_value -= 10  # Convert Ace from 11 to 1\n            aces -= 1\n            \n        return total_value\n\n    def check_winner(self, player_hand, dealer_hand):\n        \"\"\"\n        Determines the winner of a game by comparing the hand values of the player and dealer.\n        rule:\n        If both players have hand values that are equal to or less than 21, the winner is the one whose hand value is closer to 21.\n        Otherwise, the winner is the one with the lower hand value.\n        :param player_hand: list\n        :param dealer_hand: list\n        :return: the result of the game, only two certain str: 'Dealer wins' or 'Player wins'\n        >>> black_jack_game.check_winner(['QD', '9D', 'JC', 'QH', 'AS'], ['QD', '9D', 'JC', 'QH', '2S'])\n        'Player wins'\n        \"\"\"\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value <= 21 and dealer_value <= 21:\n            # Both are 21 or under, winner is closer to 21\n            if player_value > dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        else:\n            # At least one is over 21, winner has lower value\n            if player_value < dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.deck = []\n        self.players = []\n        self.dealer_hand = []\n        self.game_active = False\n    \n    def create_deck(self):\n        suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        self.deck = []\n        for suit in suits:\n            for rank in ranks:\n                card = {'suit': suit, 'rank': rank}\n                self.deck.append(card)\n        return self.deck\n    \n    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value > 21:\n            return 'dealer'\n        elif dealer_value > 21:\n            return 'player'\n        elif player_value > dealer_value:\n            return 'player'\n        elif dealer_value > player_value:\n            return 'dealer'\n        else:\n            return 'tie'\n    \n    def calculate_hand_value(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.hands = {}\n        self.deck = {}\n        self.game_state = {}\n    \n    def calculate_hand_value(self, hand_id):\n        if hand_id not in self.hands:\n            return 0\n        \n        hand = self.hands[hand_id]\n        total = 0\n        aces = 0\n        \n        for card in hand:\n            if card['rank'] in ['J', 'Q', 'K']:\n                total += 10\n            elif card['rank'] == 'A':\n                aces += 1\n                total += 11\n            else:\n                total += int(card['rank'])\n        \n        # Adjust for aces\n        while total > 21 and aces > 0:\n            total -= 10\n            aces -= 1\n        \n        return total\n    \n    def create_deck(self):\n        pass\n    \n    def check_winner(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.dealer_hand = []\n        self.deck = []\n        self.game_active = False\n        self.game_state = {}\n        self.hands = {}\n        self.players = []\n\n    def calculate_hand_value(self, hand_id):\n        if hand_id not in self.hands:\n            return 0\n        \n        hand = self.hands[hand_id]\n        total = 0\n        aces = 0\n        \n        for card in hand:\n            if card['rank'] in ['J', 'Q', 'K']:\n                total += 10\n            elif card['rank'] == 'A':\n                aces += 1\n                total += 11\n            else:\n                total += int(card['rank'])\n        \n        # Adjust for aces\n        while total > 21 and aces > 0:\n            total -= 10\n            aces -= 1\n        \n        return total\n\n    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value > 21:\n            return 'dealer'\n        elif dealer_value > 21:\n            return 'player'\n        elif player_value > dealer_value:\n            return 'player'\n        elif dealer_value > player_value:\n            return 'dealer'\n        else:\n            return 'tie'\n\n    def create_deck(self):\n        suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        self.deck = []\n        for suit in suits:\n            for rank in ranks:\n                card = {'suit': suit, 'rank': rank}\n                self.deck.append(card)\n        return self.deck",
+    "blind": "import random\n\nclass BlackjackGame:\n\n    def __init__(self):\n        self.deck = self.create_deck()\n        self.player_hand = []\n        self.dealer_hand = []\n\n    def create_deck(self):\n        suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        deck = []\n        for suit in suits:\n            for rank in ranks:\n                card = {'suit': suit, 'rank': rank}\n                deck.append(card)\n        return deck\n\n    def calculate_hand_value(self, hand):\n        total = 0\n        aces = 0\n        \n        for card in hand:\n            if card['rank'] in ['J', 'Q', 'K']:\n                total += 10\n            elif card['rank'] == 'A':\n                aces += 1\n                total += 11\n            else:\n                total += int(card['rank'])\n        \n        # Adjust for aces\n        while total > 21 and aces > 0:\n            total -= 10\n            aces -= 1\n        \n        return total\n\n    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value > 21:\n            return 'dealer'\n        elif dealer_value > 21:\n            return 'player'\n        elif player_value > dealer_value:\n            return 'player'\n        elif dealer_value > player_value:\n            return 'dealer'\n        else:\n            return 'tie'",
+    "guided": "import random\n\nclass BlackjackGame:\n    def __init__(self):\n        self.deck = self.create_deck()\n        self.player_hand = []\n        self.dealer_hand = []\n\n    def create_deck(self):\n        suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        deck = []\n        for suit in suits:\n            for rank in ranks:\n                card = {'suit': suit, 'rank': rank}\n                deck.append(card)\n        return deck\n\n    def calculate_hand_value(self, hand):\n        total = 0\n        aces = 0\n        \n        for card in hand:\n            if card['rank'] in ['J', 'Q', 'K']:\n                total += 10\n            elif card['rank'] == 'A':\n                aces += 1\n                total += 11\n            else:\n                total += int(card['rank'])\n        \n        # Adjust for aces\n        while total > 21 and aces > 0:\n            total -= 10\n            aces -= 1\n        \n        return total\n\n    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value > 21:\n            return 'dealer'\n        elif dealer_value > 21:\n            return 'player'\n        elif player_value > dealer_value:\n            return 'player'\n        elif dealer_value > player_value:\n            return 'dealer'\n        else:\n            return 'tie'",
+    "resolved": "import random\n\nclass BlackjackGame:\n    \"\"\"\n    This is a class representing a game of blackjack, which includes creating a deck, calculating the value of a hand, and determine the winner based on the hand values of the player and dealer.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the Blackjack Game with the attribute deck, player_hand and dealer_hand.\n        While initializing deck attribute, call the create_deck method to generate.\n        The deck stores 52 rondom order poker with the Jokers removed, format is ['AS', '2S', ...].\n        player_hand is a list which stores player's hand cards.\n        dealer_hand is is a list which stores dealer's hand cards.\n        \"\"\"\n        self.deck = self.create_deck()\n        self.player_hand = []\n        self.dealer_hand = []\n\n    def create_deck(self):\n        \"\"\"\n        Create a deck of 52 cards, which stores 52 rondom order poker with the Jokers removed.\n        :return: a list of 52 rondom order poker with the Jokers removed, format is ['AS', '2S', ...].\n        \"\"\"\n        suits = ['S', 'H', 'D', 'C']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        deck = []\n        for suit in suits:\n            for rank in ranks:\n                card = rank + suit\n                deck.append(card)\n        random.shuffle(deck)\n        return deck\n\n    def calculate_hand_value(self, hand):\n        \"\"\"\n        Calculate the value of the poker cards stored in hand list according to the rules of the Blackjack Game.\n        If the card is a digit, its value is added to the total hand value.\n        Value of J, Q, or K is 10, while Aces are worth 11.\n        If the total hand value exceeds 21 and there are Aces present, one Ace is treated as having a value of 1 instead of 11,\n        until the hand value is less than or equal to 21, or all Aces have been counted as value of 1.\n        :param hand: list\n        :return: the value of the poker cards stored in hand list, a number.\n        \"\"\"\n        total = 0\n        aces = 0\n        \n        for card in hand:\n            rank = card[:-1]  # Remove suit from card string\n            if rank in ['J', 'Q', 'K']:\n                total += 10\n            elif rank == 'A':\n                aces += 1\n                total += 11\n            else:\n                total += int(rank)\n        \n        # Adjust for aces\n        while total > 21 and aces > 0:\n            total -= 10\n            aces -= 1\n        \n        return total\n\n    def check_winner(self, player_hand, dealer_hand):\n        \"\"\"\n        Determines the winner of a game by comparing the hand values of the player and dealer.\n        rule:\n        If both players have hand values that are equal to or less than 21, the winner is the one whose hand value is closer to 21.\n        Otherwise, the winner is the one with the lower hand value.\n        :param player_hand: list\n        :param dealer_hand: list\n        :return: the result of the game, only two certain str: 'Dealer wins' or 'Player wins'\n        \"\"\"\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value > 21 and dealer_value > 21:\n            # Both bust - dealer wins by default\n            return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        elif player_value > dealer_value:\n            return 'Player wins'\n        elif dealer_value > player_value:\n            return 'Dealer wins'\n        else:\n            # Tie - dealer wins by default\n            return 'Dealer wins'",
+    "spec_only": "import random\n\nclass BlackjackGame:\n    \"\"\"\n    This is a class representing a game of blackjack, which includes creating a deck, calculating the value of a hand, and determine the winner based on the hand values of the player and dealer.\n    \"\"\"\n\n    def __init__(self):\n        \"\"\"\n        Initialize the Blackjack Game with the attribute deck, player_hand and dealer_hand.\n        While initializing deck attribute, call the create_deck method to generate.\n        The deck stores 52 rondom order poker with the Jokers removed, format is ['AS', '2S', ...].\n        player_hand is a list which stores player's hand cards.\n        dealer_hand is is a list which stores dealer's hand cards.\n        \"\"\"\n        self.deck = self.create_deck()\n        self.player_hand = []\n        self.dealer_hand = []\n\n    def create_deck(self):\n        \"\"\"\n        Create a deck of 52 cards, which stores 52 rondom order poker with the Jokers removed.\n        :return: a list of 52 rondom order poker with the Jokers removed, format is ['AS', '2S', ...].\n        \"\"\"\n        suits = ['S', 'H', 'D', 'C']\n        ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']\n        deck = []\n        for suit in suits:\n            for rank in ranks:\n                card = rank + suit\n                deck.append(card)\n        random.shuffle(deck)\n        return deck\n\n    def calculate_hand_value(self, hand):\n        \"\"\"\n        Calculate the value of the poker cards stored in hand list according to the rules of the Blackjack Game.\n        If the card is a digit, its value is added to the total hand value.\n        Value of J, Q, or K is 10, while Aces are worth 11.\n        If the total hand value exceeds 21 and there are Aces present, one Ace is treated as having a value of 1 instead of 11,\n        until the hand value is less than or equal to 21, or all Aces have been counted as value of 1.\n        :param hand: list\n        :return: the value of the poker cards stored in hand list, a number.\n        \"\"\"\n        total = 0\n        aces = 0\n        \n        for card in hand:\n            rank = card[:-1]  # Remove suit (last character)\n            \n            if rank in ['J', 'Q', 'K']:\n                total += 10\n            elif rank == 'A':\n                aces += 1\n                total += 11\n            else:\n                total += int(rank)\n        \n        # Adjust for aces\n        while total > 21 and aces > 0:\n            total -= 10\n            aces -= 1\n        \n        return total\n\n    def check_winner(self, player_hand, dealer_hand):\n        \"\"\"\n        Determines the winner of a game by comparing the hand values of the player and dealer.\n        rule:\n        If both players have hand values that are equal to or less than 21, the winner is the one whose hand value is closer to 21.\n        Otherwise, the winner is the one with the lower hand value.\n        :param player_hand: list\n        :param dealer_hand: list\n        :return: the result of the game, only two certain str: 'Dealer wins' or 'Player wins'\n        \"\"\"\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        \n        if player_value <= 21 and dealer_value <= 21:\n            # Both hands are valid, winner is closer to 21\n            if player_value > dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        else:\n            # At least one hand is over 21, winner has lower value\n            if player_value < dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'"
+  },
+  "cost": 0.07302599999999998,
+  "spec_only": {
+    "pass_rate": 0.9444444444444444,
+    "passed": 17,
+    "total": 18,
+    "per_test": {
+      "test_create_deck_1 PASSED [": "5%]",
+      "test_create_deck_2 PASSED [": "11%]",
+      "test_create_deck_3 PASSED [": "16%]",
+      "test_create_deck_4 PASSED [": "22%]",
+      "test_create_deck_5 PASSED [": "27%]",
+      "test_calculate_hand_value_1 PASSED [": "33%]",
+      "test_calculate_hand_value_2 PASSED [": "38%]",
+      "test_calculate_hand_value_3 PASSED [": "44%]",
+      "test_calculate_hand_value_4 PASSED [": "50%]",
+      "test_calculate_hand_value_5 PASSED [": "55%]",
+      "test_calculate_hand_value_6 FAILED [": "61%]",
+      "test_check_winner_1 PASSED [": "66%]",
+      "test_check_winner_2 PASSED [": "72%]",
+      "test_check_winner_3 PASSED [": "77%]",
+      "test_check_winner_4 PASSED [": "83%]",
+      "test_check_winner_5 PASSED [": "88%]",
+      "test_check_winner_6 PASSED [": "94%]",
+      "test_main_1 PASSED": "[100%]"
+    }
+  }
+}

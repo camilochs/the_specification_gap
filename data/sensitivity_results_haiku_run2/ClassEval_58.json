@@ -1,0 +1,286 @@
+{
+  "task_id": "ClassEval_58",
+  "class_name": "MinesweeperGame",
+  "group_a": [
+    "generate_mine_sweeper_map",
+    "check_won"
+  ],
+  "group_b": [
+    "generate_playerMap",
+    "sweep"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "split": {
+        "pass_rate": 0.45454545454545453,
+        "passed": 10,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap PASSED [": "27%]",
+          "test_generate_playerMap_2 PASSED [": "31%]",
+          "test_generate_playerMap_3 PASSED [": "36%]",
+          "test_generate_playerMap_4 PASSED [": "40%]",
+          "test_generate_playerMap_5 PASSED [": "45%]",
+          "test_check_won PASSED [": "50%]",
+          "test_check_won_2 PASSED [": "54%]",
+          "test_check_won_3 PASSED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 PASSED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 1,
+        "types": {
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = []",
+        "player_map": "self.player_map = []"
+      },
+      "init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "minesweeper_map": "self.minesweeper_map = []",
+        "player_map": "self.player_map = []"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "split": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 1,
+          "state_conflict": 1,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.player_map",
+            "description": "Cross-boundary state dependency on self.player_map with mutations",
+            "severity": "low"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "board": "self.board = []",
+        "player_map": "self.player_map = []"
+      },
+      "init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "player_map": "self.player_map = None",
+        "mine_map": "self.mine_map = None",
+        "revealed": "self.revealed = {}  # Dictionary to track revealed positions: {(x, y): True/False}",
+        "game_over": "self.game_over = False",
+        "won": "self.won = False"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 FAILED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.mine_map",
+            "description": "Agents disagree on type of self.mine_map",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "mine_map": "self.mine_map = []",
+        "player_map": "self.player_map = []"
+      },
+      "init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "mine_map": "self.mine_map = {}  # Dictionary to store mine positions",
+        "player_map": "self.player_map = {}  # Dictionary to store player's revealed map",
+        "swept_positions": "self.swept_positions = {}  # Dictionary to track swept positions",
+        "game_over": "self.game_over = False",
+        "won": "self.won = False"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0,
+        "passed": 0,
+        "total": 0,
+        "per_test": {}
+      },
+      "split": {
+        "pass_rate": 0.045454545454545456,
+        "passed": 1,
+        "total": 22,
+        "per_test": {
+          "test_generate_mine_sweeper_map FAILED [": "4%]",
+          "test_generate_mine_sweeper_map_2 FAILED [": "9%]",
+          "test_generate_mine_sweeper_map_3 FAILED [": "13%]",
+          "test_generate_mine_sweeper_map_4 FAILED [": "18%]",
+          "test_generate_mine_sweeper_map_5 FAILED [": "22%]",
+          "test_generate_playerMap FAILED [": "27%]",
+          "test_generate_playerMap_2 FAILED [": "31%]",
+          "test_generate_playerMap_3 FAILED [": "36%]",
+          "test_generate_playerMap_4 FAILED [": "40%]",
+          "test_generate_playerMap_5 FAILED [": "45%]",
+          "test_check_won FAILED [": "50%]",
+          "test_check_won_2 FAILED [": "54%]",
+          "test_check_won_3 FAILED [": "59%]",
+          "test_check_won_4 PASSED [": "63%]",
+          "test_check_won_5 FAILED [": "68%]",
+          "test_sweep FAILED [": "72%]",
+          "test_sweep_2 FAILED [": "77%]",
+          "test_sweep_3 FAILED [": "81%]",
+          "test_sweep_4 FAILED [": "86%]",
+          "test_sweep_5 FAILED [": "90%]",
+          "test_minesweeper_main FAILED [": "95%]",
+          "test_minesweeper_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 2,
+        "types": {
+          "type_conflict": 1,
+          "protocol_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.player_map",
+            "description": "Agents disagree on type of self.player_map",
+            "severity": "high"
+          },
+          {
+            "type": "protocol_conflict",
+            "location": "method: check_won",
+            "description": "Agent B calls check_won but Agent A does not",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "board": "self.board = []",
+        "player_map": "self.player_map = []"
+      },
+      "init_b": {
+        "n": "self.n = n",
+        "k": "self.k = k",
+        "mine_map": "self.mine_map = {}  # Maps (x, y) to True if mine, False if not",
+        "player_map": "self.player_map = {}  # Maps (x, y) to revealed state and adjacent mine count",
+        "game_over": "self.game_over = False",
+        "won": "self.won = False"
+      }
+    }
+  },
+  "cost": 0.05257679999999976
+}

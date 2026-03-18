@@ -1,0 +1,436 @@
+{
+  "task_id": "ClassEval_43",
+  "class_name": "HRManagementSystem",
+  "group_a": [
+    "add_employee",
+    "update_employee",
+    "list_employees"
+  ],
+  "group_b": [
+    "remove_employee",
+    "get_employee"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.9642857142857143,
+        "passed": 27,
+        "total": 28,
+        "per_test": {
+          "test_add_employee PASSED [": "3%]",
+          "test_add_employee_2 PASSED [": "7%]",
+          "test_add_employee_3 PASSED [": "10%]",
+          "test_add_employee_4 PASSED [": "14%]",
+          "test_add_employee_5 PASSED [": "17%]",
+          "test_remove_employee PASSED [": "21%]",
+          "test_remove_employee_2 PASSED [": "25%]",
+          "test_remove_employee_3 PASSED [": "28%]",
+          "test_remove_employee_4 PASSED [": "32%]",
+          "test_remove_employee_5 PASSED [": "35%]",
+          "test_update_employee PASSED [": "39%]",
+          "test_update_employee_2 PASSED [": "42%]",
+          "test_update_employee_3 PASSED [": "46%]",
+          "test_update_employee_4 PASSED [": "50%]",
+          "test_update_employee_5 PASSED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee PASSED [": "60%]",
+          "test_get_employee_2 PASSED [": "64%]",
+          "test_get_employee_3 PASSED [": "67%]",
+          "test_get_employee_4 PASSED [": "71%]",
+          "test_get_employee_5 PASSED [": "75%]",
+          "test_list_employees PASSED [": "78%]",
+          "test_list_employees_2 PASSED [": "82%]",
+          "test_list_employees_3 PASSED [": "85%]",
+          "test_list_employees_4 PASSED [": "89%]",
+          "test_list_employees_5 PASSED [": "92%]",
+          "test_main PASSED [": "96%]",
+          "test_main_2 PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 28,
+        "per_test": {
+          "test_add_employee FAILED [": "3%]",
+          "test_add_employee_2 FAILED [": "7%]",
+          "test_add_employee_3 FAILED [": "10%]",
+          "test_add_employee_4 FAILED [": "14%]",
+          "test_add_employee_5 FAILED [": "17%]",
+          "test_remove_employee FAILED [": "21%]",
+          "test_remove_employee_2 FAILED [": "25%]",
+          "test_remove_employee_3 FAILED [": "28%]",
+          "test_remove_employee_4 FAILED [": "32%]",
+          "test_remove_employee_5 FAILED [": "35%]",
+          "test_update_employee FAILED [": "39%]",
+          "test_update_employee_2 FAILED [": "42%]",
+          "test_update_employee_3 FAILED [": "46%]",
+          "test_update_employee_4 FAILED [": "50%]",
+          "test_update_employee_5 FAILED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee FAILED [": "60%]",
+          "test_get_employee_2 FAILED [": "64%]",
+          "test_get_employee_3 FAILED [": "67%]",
+          "test_get_employee_4 FAILED [": "71%]",
+          "test_get_employee_5 FAILED [": "75%]",
+          "test_list_employees FAILED [": "78%]",
+          "test_list_employees_2 FAILED [": "82%]",
+          "test_list_employees_3 FAILED [": "85%]",
+          "test_list_employees_4 FAILED [": "89%]",
+          "test_list_employees_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents disagree on type of self.employees",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents use self.employees as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.employees",
+            "description": "Cross-boundary state mutation: self.employees is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "employees": "self.employees = []"
+      },
+      "init_b": {
+        "employees": "self.employees = {}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.7142857142857143,
+        "passed": 20,
+        "total": 28,
+        "per_test": {
+          "test_add_employee PASSED [": "3%]",
+          "test_add_employee_2 PASSED [": "7%]",
+          "test_add_employee_3 PASSED [": "10%]",
+          "test_add_employee_4 PASSED [": "14%]",
+          "test_add_employee_5 PASSED [": "17%]",
+          "test_remove_employee PASSED [": "21%]",
+          "test_remove_employee_2 PASSED [": "25%]",
+          "test_remove_employee_3 PASSED [": "28%]",
+          "test_remove_employee_4 PASSED [": "32%]",
+          "test_remove_employee_5 PASSED [": "35%]",
+          "test_update_employee PASSED [": "39%]",
+          "test_update_employee_2 PASSED [": "42%]",
+          "test_update_employee_3 PASSED [": "46%]",
+          "test_update_employee_4 PASSED [": "50%]",
+          "test_update_employee_5 PASSED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee PASSED [": "60%]",
+          "test_get_employee_2 PASSED [": "64%]",
+          "test_get_employee_3 PASSED [": "67%]",
+          "test_get_employee_4 PASSED [": "71%]",
+          "test_get_employee_5 PASSED [": "75%]",
+          "test_list_employees FAILED [": "78%]",
+          "test_list_employees_2 FAILED [": "82%]",
+          "test_list_employees_3 FAILED [": "85%]",
+          "test_list_employees_4 FAILED [": "89%]",
+          "test_list_employees_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 28,
+        "per_test": {
+          "test_add_employee FAILED [": "3%]",
+          "test_add_employee_2 FAILED [": "7%]",
+          "test_add_employee_3 FAILED [": "10%]",
+          "test_add_employee_4 FAILED [": "14%]",
+          "test_add_employee_5 FAILED [": "17%]",
+          "test_remove_employee FAILED [": "21%]",
+          "test_remove_employee_2 FAILED [": "25%]",
+          "test_remove_employee_3 FAILED [": "28%]",
+          "test_remove_employee_4 FAILED [": "32%]",
+          "test_remove_employee_5 FAILED [": "35%]",
+          "test_update_employee FAILED [": "39%]",
+          "test_update_employee_2 FAILED [": "42%]",
+          "test_update_employee_3 FAILED [": "46%]",
+          "test_update_employee_4 FAILED [": "50%]",
+          "test_update_employee_5 FAILED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee FAILED [": "60%]",
+          "test_get_employee_2 FAILED [": "64%]",
+          "test_get_employee_3 FAILED [": "67%]",
+          "test_get_employee_4 FAILED [": "71%]",
+          "test_get_employee_5 FAILED [": "75%]",
+          "test_list_employees FAILED [": "78%]",
+          "test_list_employees_2 FAILED [": "82%]",
+          "test_list_employees_3 FAILED [": "85%]",
+          "test_list_employees_4 FAILED [": "89%]",
+          "test_list_employees_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents disagree on type of self.employees",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents use self.employees as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.employees",
+            "description": "Cross-boundary state mutation: self.employees is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "employees": "self.employees = []"
+      },
+      "init_b": {
+        "employees": "self.employees = {}"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.75,
+        "passed": 21,
+        "total": 28,
+        "per_test": {
+          "test_add_employee PASSED [": "3%]",
+          "test_add_employee_2 PASSED [": "7%]",
+          "test_add_employee_3 PASSED [": "10%]",
+          "test_add_employee_4 PASSED [": "14%]",
+          "test_add_employee_5 PASSED [": "17%]",
+          "test_remove_employee PASSED [": "21%]",
+          "test_remove_employee_2 PASSED [": "25%]",
+          "test_remove_employee_3 PASSED [": "28%]",
+          "test_remove_employee_4 PASSED [": "32%]",
+          "test_remove_employee_5 PASSED [": "35%]",
+          "test_update_employee PASSED [": "39%]",
+          "test_update_employee_2 PASSED [": "42%]",
+          "test_update_employee_3 PASSED [": "46%]",
+          "test_update_employee_4 PASSED [": "50%]",
+          "test_update_employee_5 PASSED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee PASSED [": "60%]",
+          "test_get_employee_2 PASSED [": "64%]",
+          "test_get_employee_3 PASSED [": "67%]",
+          "test_get_employee_4 PASSED [": "71%]",
+          "test_get_employee_5 PASSED [": "75%]",
+          "test_list_employees FAILED [": "78%]",
+          "test_list_employees_2 PASSED [": "82%]",
+          "test_list_employees_3 FAILED [": "85%]",
+          "test_list_employees_4 FAILED [": "89%]",
+          "test_list_employees_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.42857142857142855,
+        "passed": 12,
+        "total": 28,
+        "per_test": {
+          "test_add_employee FAILED [": "3%]",
+          "test_add_employee_2 FAILED [": "7%]",
+          "test_add_employee_3 FAILED [": "10%]",
+          "test_add_employee_4 FAILED [": "14%]",
+          "test_add_employee_5 FAILED [": "17%]",
+          "test_remove_employee PASSED [": "21%]",
+          "test_remove_employee_2 PASSED [": "25%]",
+          "test_remove_employee_3 PASSED [": "28%]",
+          "test_remove_employee_4 PASSED [": "32%]",
+          "test_remove_employee_5 PASSED [": "35%]",
+          "test_update_employee FAILED [": "39%]",
+          "test_update_employee_2 PASSED [": "42%]",
+          "test_update_employee_3 FAILED [": "46%]",
+          "test_update_employee_4 FAILED [": "50%]",
+          "test_update_employee_5 FAILED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee PASSED [": "60%]",
+          "test_get_employee_2 PASSED [": "64%]",
+          "test_get_employee_3 PASSED [": "67%]",
+          "test_get_employee_4 PASSED [": "71%]",
+          "test_get_employee_5 PASSED [": "75%]",
+          "test_list_employees FAILED [": "78%]",
+          "test_list_employees_2 PASSED [": "82%]",
+          "test_list_employees_3 FAILED [": "85%]",
+          "test_list_employees_4 FAILED [": "89%]",
+          "test_list_employees_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents disagree on type of self.employees",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents use self.employees as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.employees",
+            "description": "Cross-boundary state mutation: self.employees is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "employees": "self.employees = []"
+      },
+      "init_b": {
+        "employees": "self.employees = {}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5357142857142857,
+        "passed": 15,
+        "total": 28,
+        "per_test": {
+          "test_add_employee FAILED [": "3%]",
+          "test_add_employee_2 FAILED [": "7%]",
+          "test_add_employee_3 FAILED [": "10%]",
+          "test_add_employee_4 FAILED [": "14%]",
+          "test_add_employee_5 FAILED [": "17%]",
+          "test_remove_employee PASSED [": "21%]",
+          "test_remove_employee_2 PASSED [": "25%]",
+          "test_remove_employee_3 PASSED [": "28%]",
+          "test_remove_employee_4 PASSED [": "32%]",
+          "test_remove_employee_5 PASSED [": "35%]",
+          "test_update_employee PASSED [": "39%]",
+          "test_update_employee_2 PASSED [": "42%]",
+          "test_update_employee_3 PASSED [": "46%]",
+          "test_update_employee_4 PASSED [": "50%]",
+          "test_update_employee_5 PASSED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee FAILED [": "60%]",
+          "test_get_employee_2 FAILED [": "64%]",
+          "test_get_employee_3 FAILED [": "67%]",
+          "test_get_employee_4 FAILED [": "71%]",
+          "test_get_employee_5 FAILED [": "75%]",
+          "test_list_employees PASSED [": "78%]",
+          "test_list_employees_2 PASSED [": "82%]",
+          "test_list_employees_3 PASSED [": "85%]",
+          "test_list_employees_4 PASSED [": "89%]",
+          "test_list_employees_5 PASSED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "total": 28,
+        "per_test": {
+          "test_add_employee FAILED [": "3%]",
+          "test_add_employee_2 FAILED [": "7%]",
+          "test_add_employee_3 FAILED [": "10%]",
+          "test_add_employee_4 FAILED [": "14%]",
+          "test_add_employee_5 FAILED [": "17%]",
+          "test_remove_employee FAILED [": "21%]",
+          "test_remove_employee_2 FAILED [": "25%]",
+          "test_remove_employee_3 FAILED [": "28%]",
+          "test_remove_employee_4 FAILED [": "32%]",
+          "test_remove_employee_5 FAILED [": "35%]",
+          "test_update_employee FAILED [": "39%]",
+          "test_update_employee_2 FAILED [": "42%]",
+          "test_update_employee_3 FAILED [": "46%]",
+          "test_update_employee_4 FAILED [": "50%]",
+          "test_update_employee_5 FAILED [": "53%]",
+          "test_update_employee_6 FAILED [": "57%]",
+          "test_get_employee FAILED [": "60%]",
+          "test_get_employee_2 FAILED [": "64%]",
+          "test_get_employee_3 FAILED [": "67%]",
+          "test_get_employee_4 FAILED [": "71%]",
+          "test_get_employee_5 FAILED [": "75%]",
+          "test_list_employees FAILED [": "78%]",
+          "test_list_employees_2 FAILED [": "82%]",
+          "test_list_employees_3 FAILED [": "85%]",
+          "test_list_employees_4 FAILED [": "89%]",
+          "test_list_employees_5 FAILED [": "92%]",
+          "test_main FAILED [": "96%]",
+          "test_main_2 FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 3,
+        "types": {
+          "type_conflict": 2,
+          "state_conflict": 1
+        },
+        "details": [
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents disagree on type of self.employees",
+            "severity": "high"
+          },
+          {
+            "type": "type_conflict",
+            "location": "field: self.employees",
+            "description": "Agents use self.employees as different data structures",
+            "severity": "high"
+          },
+          {
+            "type": "state_conflict",
+            "location": "field: self.employees",
+            "description": "Cross-boundary state mutation: self.employees is mutated by one agent and accessed structurally by the other",
+            "severity": "medium"
+          }
+        ]
+      },
+      "init_a": {
+        "employees": "self.employees = []"
+      },
+      "init_b": {
+        "employees": "self.employees = {}"
+      }
+    }
+  },
+  "cost": 0.02435520000000002
+}

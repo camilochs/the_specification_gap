@@ -1,0 +1,332 @@
+{
+  "task_id": "ClassEval_1",
+  "class_name": "AreaCalculator",
+  "group_a": [
+    "calculate_circle_area",
+    "calculate_cylinder_area",
+    "calculate_annulus_area"
+  ],
+  "group_b": [
+    "calculate_sphere_area",
+    "calculate_sector_area"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area PASSED [": "65%]",
+          "test_calculate_sector_area_2 PASSED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 PASSED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 1.0,
+        "passed": 26,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area PASSED [": "65%]",
+          "test_calculate_sector_area_2 PASSED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 PASSED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "radius": "self.radius = radius"
+      },
+      "init_b": {
+        "radius": "self.radius = radius"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.8461538461538461,
+        "passed": 22,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area FAILED [": "65%]",
+          "test_calculate_sector_area_2 FAILED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 FAILED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.8461538461538461,
+        "passed": 22,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area FAILED [": "65%]",
+          "test_calculate_sector_area_2 FAILED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 FAILED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "radius": "self.radius = radius"
+      },
+      "init_b": {
+        "radius": "self.radius = radius"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.8461538461538461,
+        "passed": 22,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area FAILED [": "65%]",
+          "test_calculate_sector_area_2 FAILED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 FAILED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.8461538461538461,
+        "passed": 22,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area FAILED [": "65%]",
+          "test_calculate_sector_area_2 FAILED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 FAILED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "radius": "self.radius = radius"
+      },
+      "init_b": {
+        "radius": "self.radius = radius"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.8461538461538461,
+        "passed": 22,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area FAILED [": "65%]",
+          "test_calculate_sector_area_2 FAILED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 FAILED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.8461538461538461,
+        "passed": 22,
+        "total": 26,
+        "per_test": {
+          "test_calculate_circle_area PASSED [": "3%]",
+          "test_calculate_circle_area_2 PASSED [": "7%]",
+          "test_calculate_circle_area_3 PASSED [": "11%]",
+          "test_calculate_circle_area_4 PASSED [": "15%]",
+          "test_calculate_circle_area_5 PASSED [": "19%]",
+          "test_calculate_sphere_area PASSED [": "23%]",
+          "test_calculate_sphere_area_2 PASSED [": "26%]",
+          "test_calculate_sphere_area_3 PASSED [": "30%]",
+          "test_calculate_sphere_area_4 PASSED [": "34%]",
+          "test_calculate_sphere_area_5 PASSED [": "38%]",
+          "test_calculate_cylinder_area PASSED [": "42%]",
+          "test_calculate_cylinder_area_2 PASSED [": "46%]",
+          "test_calculate_cylinder_area_3 PASSED [": "50%]",
+          "test_calculate_cylinder_area_4 PASSED [": "53%]",
+          "test_calculate_cylinder_area_5 PASSED [": "57%]",
+          "test5_calculate_sector_area_5 PASSED [": "61%]",
+          "test_calculate_sector_area FAILED [": "65%]",
+          "test_calculate_sector_area_2 FAILED [": "69%]",
+          "test_calculate_sector_area_3 PASSED [": "73%]",
+          "test_calculate_sector_area_4 FAILED [": "76%]",
+          "test_calculate_annulus_area PASSED [": "80%]",
+          "test_calculate_annulus_area_2 PASSED [": "84%]",
+          "test_calculate_annulus_area_3 PASSED [": "88%]",
+          "test_calculate_annulus_area_4 PASSED [": "92%]",
+          "test_calculate_annulus_area_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "radius": "self.radius = radius"
+      },
+      "init_b": {
+        "radius": "self.radius = radius"
+      }
+    }
+  },
+  "cost": 0.019458399999999987
+}

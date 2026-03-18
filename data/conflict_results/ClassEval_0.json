@@ -1,0 +1,203 @@
+{
+  "task_id": "ClassEval_0",
+  "class_name": "AccessGatewayFilter",
+  "group_a": [
+    "filter",
+    "get_jwt_user"
+  ],
+  "group_b": [
+    "is_start_with",
+    "set_current_user_info_and_log"
+  ],
+  "single": {
+    "pass_rate": 0.8947368421052632,
+    "passed": 17,
+    "total": 19,
+    "per_test": {
+      "test_filter_1 PASSED [": "5%]",
+      "test_filter_2 PASSED [": "10%]",
+      "test_filter_3 PASSED [": "15%]",
+      "test_filter_4 PASSED [": "21%]",
+      "test_filter_5 PASSED [": "26%]",
+      "test_filter_6 PASSED [": "31%]",
+      "test_filter_7 FAILED [": "36%]",
+      "test_filter_8 FAILED [": "42%]",
+      "test_is_start_with_1 PASSED [": "47%]",
+      "test_is_start_with_2 PASSED [": "52%]",
+      "test_is_start_with_3 PASSED [": "57%]",
+      "test_is_start_with_4 PASSED [": "63%]",
+      "test_is_start_with_5 PASSED [": "68%]",
+      "test_get_jwt_user_1 PASSED [": "73%]",
+      "test_get_jwt_user_2 PASSED [": "78%]",
+      "test_get_jwt_user_3 PASSED [": "84%]",
+      "test_get_jwt_user_4 PASSED [": "89%]",
+      "test_get_jwt_user_5 PASSED [": "94%]",
+      "test_AccessGatewayFilter PASSED": "[100%]"
+    }
+  },
+  "naive": {
+    "pass_rate": 0.0,
+    "passed": 0,
+    "total": 19,
+    "per_test": {
+      "test_filter_1 FAILED [": "5%]",
+      "test_filter_2 FAILED [": "10%]",
+      "test_filter_3 FAILED [": "15%]",
+      "test_filter_4 FAILED [": "21%]",
+      "test_filter_5 FAILED [": "26%]",
+      "test_filter_6 FAILED [": "31%]",
+      "test_filter_7 FAILED [": "36%]",
+      "test_filter_8 FAILED [": "42%]",
+      "test_is_start_with_1 FAILED [": "47%]",
+      "test_is_start_with_2 FAILED [": "52%]",
+      "test_is_start_with_3 FAILED [": "57%]",
+      "test_is_start_with_4 FAILED [": "63%]",
+      "test_is_start_with_5 FAILED [": "68%]",
+      "test_get_jwt_user_1 FAILED [": "73%]",
+      "test_get_jwt_user_2 FAILED [": "78%]",
+      "test_get_jwt_user_3 FAILED [": "84%]",
+      "test_get_jwt_user_4 FAILED [": "89%]",
+      "test_get_jwt_user_5 FAILED [": "94%]",
+      "test_AccessGatewayFilter FAILED": "[100%]"
+    }
+  },
+  "detect": {
+    "num_conflicts": 2,
+    "types": {
+      "type_conflict": 2
+    },
+    "conflicts": [
+      {
+        "type": "type_conflict",
+        "location": "field: self.filters",
+        "description": "Agents disagree on type of self.filters",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      },
+      {
+        "type": "type_conflict",
+        "location": "field: self.users",
+        "description": "Agents disagree on type of self.users",
+        "severity": "high",
+        "a": "Initializes as list",
+        "b": "Initializes as dict"
+      }
+    ]
+  },
+  "blind": {
+    "pass_rate": 0.5263157894736842,
+    "passed": 10,
+    "total": 19,
+    "per_test": {
+      "test_filter_1 PASSED [": "5%]",
+      "test_filter_2 PASSED [": "10%]",
+      "test_filter_3 PASSED [": "15%]",
+      "test_filter_4 PASSED [": "21%]",
+      "test_filter_5 PASSED [": "26%]",
+      "test_filter_6 FAILED [": "31%]",
+      "test_filter_7 FAILED [": "36%]",
+      "test_filter_8 PASSED [": "42%]",
+      "test_is_start_with_1 FAILED [": "47%]",
+      "test_is_start_with_2 PASSED [": "52%]",
+      "test_is_start_with_3 FAILED [": "57%]",
+      "test_is_start_with_4 PASSED [": "63%]",
+      "test_is_start_with_5 PASSED [": "68%]",
+      "test_get_jwt_user_1 FAILED [": "73%]",
+      "test_get_jwt_user_2 FAILED [": "78%]",
+      "test_get_jwt_user_3 FAILED [": "84%]",
+      "test_get_jwt_user_4 FAILED [": "89%]",
+      "test_get_jwt_user_5 PASSED [": "94%]",
+      "test_AccessGatewayFilter FAILED": "[100%]"
+    }
+  },
+  "spec_only": {
+    "pass_rate": 0.8947368421052632,
+    "passed": 17,
+    "total": 19,
+    "per_test": {
+      "test_filter_1 PASSED [": "5%]",
+      "test_filter_2 PASSED [": "10%]",
+      "test_filter_3 PASSED [": "15%]",
+      "test_filter_4 PASSED [": "21%]",
+      "test_filter_5 PASSED [": "26%]",
+      "test_filter_6 PASSED [": "31%]",
+      "test_filter_7 FAILED [": "36%]",
+      "test_filter_8 FAILED [": "42%]",
+      "test_is_start_with_1 PASSED [": "47%]",
+      "test_is_start_with_2 PASSED [": "52%]",
+      "test_is_start_with_3 PASSED [": "57%]",
+      "test_is_start_with_4 PASSED [": "63%]",
+      "test_is_start_with_5 PASSED [": "68%]",
+      "test_get_jwt_user_1 PASSED [": "73%]",
+      "test_get_jwt_user_2 PASSED [": "78%]",
+      "test_get_jwt_user_3 PASSED [": "84%]",
+      "test_get_jwt_user_4 PASSED [": "89%]",
+      "test_get_jwt_user_5 PASSED [": "94%]",
+      "test_AccessGatewayFilter PASSED": "[100%]"
+    }
+  },
+  "guided": {
+    "pass_rate": 0.5263157894736842,
+    "passed": 10,
+    "total": 19,
+    "per_test": {
+      "test_filter_1 PASSED [": "5%]",
+      "test_filter_2 PASSED [": "10%]",
+      "test_filter_3 PASSED [": "15%]",
+      "test_filter_4 PASSED [": "21%]",
+      "test_filter_5 PASSED [": "26%]",
+      "test_filter_6 FAILED [": "31%]",
+      "test_filter_7 FAILED [": "36%]",
+      "test_filter_8 PASSED [": "42%]",
+      "test_is_start_with_1 FAILED [": "47%]",
+      "test_is_start_with_2 PASSED [": "52%]",
+      "test_is_start_with_3 FAILED [": "57%]",
+      "test_is_start_with_4 PASSED [": "63%]",
+      "test_is_start_with_5 PASSED [": "68%]",
+      "test_get_jwt_user_1 FAILED [": "73%]",
+      "test_get_jwt_user_2 FAILED [": "78%]",
+      "test_get_jwt_user_3 FAILED [": "84%]",
+      "test_get_jwt_user_4 FAILED [": "89%]",
+      "test_get_jwt_user_5 PASSED [": "94%]",
+      "test_AccessGatewayFilter FAILED": "[100%]"
+    }
+  },
+  "resolve": {
+    "pass_rate": 0.631578947368421,
+    "passed": 12,
+    "total": 19,
+    "per_test": {
+      "test_filter_1 FAILED [": "5%]",
+      "test_filter_2 FAILED [": "10%]",
+      "test_filter_3 PASSED [": "15%]",
+      "test_filter_4 PASSED [": "21%]",
+      "test_filter_5 FAILED [": "26%]",
+      "test_filter_6 PASSED [": "31%]",
+      "test_filter_7 FAILED [": "36%]",
+      "test_filter_8 FAILED [": "42%]",
+      "test_is_start_with_1 PASSED [": "47%]",
+      "test_is_start_with_2 PASSED [": "52%]",
+      "test_is_start_with_3 PASSED [": "57%]",
+      "test_is_start_with_4 PASSED [": "63%]",
+      "test_is_start_with_5 PASSED [": "68%]",
+      "test_get_jwt_user_1 PASSED [": "73%]",
+      "test_get_jwt_user_2 PASSED [": "78%]",
+      "test_get_jwt_user_3 PASSED [": "84%]",
+      "test_get_jwt_user_4 PASSED [": "89%]",
+      "test_get_jwt_user_5 FAILED [": "94%]",
+      "test_AccessGatewayFilter FAILED": "[100%]"
+    }
+  },
+  "code": {
+    "single": "import logging\nimport datetime\n\nclass AccessGatewayFilter:\n    \"\"\"\n    This class is a filter used for accessing gateway filtering, primarily for authentication and access log recording.\n    \"\"\"\n\n    def __init__(self):\n        pass\n\n    def filter(self, request):\n        \"\"\"\n        Filter the incoming request based on certain rules and conditions.\n        :param request: dict, the incoming request details\n        :return: bool, True if the request is allowed, False otherwise\n        >>> filter = AccessGatewayFilter()\n        >>> filter.filter({'path': '/login', 'method': 'POST'})\n        True\n\n        \"\"\"\n        if not request or 'path' not in request:\n            return False\n        \n        request_uri = request['path']\n        \n        # Allow requests that start with certain prefixes\n        if self.is_start_with(request_uri):\n            return True\n        \n        # Check for JWT authentication for other requests\n        user = self.get_jwt_user(request)\n        if user:\n            self.set_current_user_info_and_log(user)\n            return True\n        \n        return False\n\n    def is_start_with(self, request_uri):\n        \"\"\"\n        Check if the request URI starts with certain prefixes.\n        Currently, the prefixes being checked are \"/api\" and \"/login\".\n        :param request_uri: str, the URI of the request\n        :return: bool, True if the URI starts with certain prefixes, False otherwise\n        >>> filter = AccessGatewayFilter()\n        >>> filter.is_start_with('/api/data')\n        True\n\n        \"\"\"\n        if not request_uri:\n            return False\n        \n        allowed_prefixes = [\"/api\", \"/login\"]\n        \n        for prefix in allowed_prefixes:\n            if request_uri.startswith(prefix):\n                return True\n        \n        return False\n\n    def get_jwt_user(self, request):\n        \"\"\"\n        Get the user information from the JWT token in the request.\n        :param request: dict, the incoming request details\n        :return: dict or None, the user information if the token is valid, None otherwise\n        >>> filter = AccessGatewayFilter()\n        >>> filter.get_jwt_user({'headers': {'Authorization': {'user': {'name': 'user1'}, 'jwt': 'user1'+str(datetime.date.today())}}})\n        {'user': {'name': 'user1'}\n\n        \"\"\"\n        if not request or 'headers' not in request:\n            return None\n        \n        headers = request['headers']\n        if 'Authorization' not in headers:\n            return None\n        \n        auth_data = headers['Authorization']\n        if not isinstance(auth_data, dict):\n            return None\n        \n        # Check if JWT token is valid (simple validation based on the example)\n        if 'jwt' in auth_data and 'user' in auth_data:\n            jwt_token = auth_data['jwt']\n            user_info = auth_data['user']\n            \n            # Simple validation: check if JWT contains user name and today's date\n            if isinstance(user_info, dict) and 'name' in user_info:\n                expected_token = user_info['name'] + str(datetime.date.today())\n                if jwt_token == expected_token:\n                    return {'user': user_info}\n        \n        return None\n\n    def set_current_user_info_and_log(self, user):\n        \"\"\"\n        Set the current user information and log the access.\n        :param user: dict, the user information\n        :return: None\n        >>> filter = AccessGatewayFilter()\n        >>> user = {'name': 'user1', 'address': '127.0.0.1'}\n        >>> filter.set_current_user_info_and_log(user)\n\n        \"\"\"\n        if not user:\n            return\n        \n        # Set current user info (could be stored in thread-local storage or similar)\n        self.current_user = user\n        \n        # Log the access\n        user_name = user.get('name', 'Unknown')\n        user_address = user.get('address', 'Unknown')\n        \n        logging.info(f\"User access logged - Name: {user_name}, Address: {user_address}, Time: {datetime.datetime.now()}\")",
+    "agent_a": "class Unknown:\n    def __init__(self):\n        self.users = []\n        self.current_user = None\n        self.jwt_tokens = []\n        self.filters = []\n    \n    def filter(self, data, criteria=None):\n        if criteria is None:\n            return data\n        \n        filtered_data = []\n        for item in data:\n            if isinstance(item, dict):\n                match = True\n                for key, value in criteria.items():\n                    if key not in item or item[key] != value:\n                        match = False\n                        break\n                if match:\n                    filtered_data.append(item)\n            else:\n                if item == criteria:\n                    filtered_data.append(item)\n        \n        return filtered_data\n    \n    def get_jwt_user(self, token):\n        for jwt_entry in self.jwt_tokens:\n            if isinstance(jwt_entry, dict) and jwt_entry.get('token') == token:\n                return jwt_entry.get('user')\n        return None\n    \n    def is_start_with(self):\n        pass\n    \n    def set_current_user_info_and_log(self):\n        pass",
+    "agent_b": "class Unknown:\n    def __init__(self):\n        self.users = {}\n        self.current_user = None\n        self.logs = []\n        self.filters = {}\n    \n    def is_start_with(self, text, prefix):\n        if text is None or prefix is None:\n            return False\n        return str(text).startswith(str(prefix))\n    \n    def set_current_user_info_and_log(self, user_info, action=\"user_action\"):\n        self.current_user = user_info\n        if user_info:\n            user_id = user_info.get('id') or user_info.get('user_id')\n            if user_id:\n                self.users[user_id] = user_info\n            \n            log_entry = {\n                'user_info': user_info,\n                'action': action,\n                'timestamp': None  # Would typically use datetime.now()\n            }\n            self.logs.append(log_entry)\n    \n    def filter(self):\n        pass\n    \n    def get_jwt_user(self):\n        pass",
+    "naive": "class Unknown:\n\n\n    def __init__(self):\n        self.current_user = None\n        self.filters = []\n        self.jwt_tokens = []\n        self.logs = []\n        self.users = []\n\n    def filter(self, data, criteria=None):\n        if criteria is None:\n            return data\n        \n        filtered_data = []\n        for item in data:\n            if isinstance(item, dict):\n                match = True\n                for key, value in criteria.items():\n                    if key not in item or item[key] != value:\n                        match = False\n                        break\n                if match:\n                    filtered_data.append(item)\n            else:\n                if item == criteria:\n                    filtered_data.append(item)\n        \n        return filtered_data\n\n    def get_jwt_user(self, token):\n        for jwt_entry in self.jwt_tokens:\n            if isinstance(jwt_entry, dict) and jwt_entry.get('token') == token:\n                return jwt_entry.get('user')\n        return None\n\n    def is_start_with(self, text, prefix):\n        if text is None or prefix is None:\n            return False\n        return str(text).startswith(str(prefix))\n\n    def set_current_user_info_and_log(self, user_info, action=\"user_action\"):\n        self.current_user = user_info\n        if user_info:\n            user_id = user_info.get('id') or user_info.get('user_id')\n            if user_id:\n                self.users[user_id] = user_info\n            \n            log_entry = {\n                'user_info': user_info,\n                'action': action,\n                'timestamp': None  # Would typically use datetime.now()\n            }\n            self.logs.append(log_entry)",
+    "blind": "import logging\nimport datetime\n\nclass AccessGatewayFilter:\n\n    def __init__(self):\n        self.users = {}\n        self.current_user = None\n        self.jwt_tokens = []\n        self.logs = []\n        self.filters = {}\n\n    def filter(self, request):\n        # Implementation for filtering requests based on access control\n        if not request:\n            return None\n        \n        # Basic request filtering logic\n        filtered_request = request\n        for filter_key, filter_value in self.filters.items():\n            if hasattr(request, filter_key):\n                if getattr(request, filter_key) != filter_value:\n                    return None\n        \n        return filtered_request\n\n    def is_start_with(self, request_uri):\n        if request_uri is None:\n            return False\n        \n        # Check if request URI starts with any configured prefixes\n        for filter_prefix in self.filters.get('uri_prefixes', []):\n            if str(request_uri).startswith(str(filter_prefix)):\n                return True\n        return False\n\n    def get_jwt_user(self, request):\n        if not request:\n            return None\n            \n        # Extract token from request (assuming it has a token attribute or header)\n        token = None\n        if hasattr(request, 'token'):\n            token = request.token\n        elif hasattr(request, 'headers') and 'Authorization' in request.headers:\n            auth_header = request.headers['Authorization']\n            if auth_header.startswith('Bearer '):\n                token = auth_header[7:]\n        \n        if not token:\n            return None\n            \n        # Find user associated with JWT token\n        for jwt_entry in self.jwt_tokens:\n            if isinstance(jwt_entry, dict) and jwt_entry.get('token') == token:\n                return jwt_entry.get('user')\n        return None\n\n    def set_current_user_info_and_log(self, user):\n        self.current_user = user\n        if user:\n            user_id = user.get('id') or user.get('user_id')\n            if user_id:\n                self.users[user_id] = user\n            \n            log_entry = {\n                'user_info': user,\n                'action': 'access_gateway_filter',\n                'timestamp': datetime.datetime.now()\n            }\n            self.logs.append(log_entry)\n            \n            # Log the user access\n            logging.info(f\"User {user_id} accessed gateway at {log_entry['timestamp']}\")",
+    "spec_only": "import logging\nimport datetime\n\nclass AccessGatewayFilter:\n    \"\"\"\n    This class is a filter used for accessing gateway filtering, primarily for authentication and access log recording.\n    \"\"\"\n\n    def __init__(self):\n        self.users = {}\n        self.current_user = None\n        self.logs = []\n        self.jwt_tokens = []\n\n    def filter(self, request):\n        \"\"\"\n        Filter the incoming request based on certain rules and conditions.\n        :param request: dict, the incoming request details\n        :return: bool, True if the request is allowed, False otherwise\n        \"\"\"\n        if not isinstance(request, dict):\n            return False\n        \n        path = request.get('path', '')\n        method = request.get('method', '')\n        \n        # Allow requests that start with certain prefixes\n        if self.is_start_with(path):\n            return True\n        \n        # Check for valid JWT token for other requests\n        user = self.get_jwt_user(request)\n        if user:\n            self.set_current_user_info_and_log(user)\n            return True\n        \n        return False\n\n    def is_start_with(self, request_uri):\n        \"\"\"\n        Check if the request URI starts with certain prefixes.\n        Currently, the prefixes being checked are \"/api\" and \"/login\".\n        :param request_uri: str, the URI of the request\n        :return: bool, True if the URI starts with certain prefixes, False otherwise\n        \"\"\"\n        if request_uri is None:\n            return False\n        \n        prefixes = [\"/api\", \"/login\"]\n        request_uri_str = str(request_uri)\n        \n        for prefix in prefixes:\n            if request_uri_str.startswith(prefix):\n                return True\n        \n        return False\n\n    def get_jwt_user(self, request):\n        \"\"\"\n        Get the user information from the JWT token in the request.\n        :param request: dict, the incoming request details\n        :return: dict or None, the user information if the token is valid, None otherwise\n        \"\"\"\n        if not isinstance(request, dict):\n            return None\n        \n        headers = request.get('headers', {})\n        if not isinstance(headers, dict):\n            return None\n        \n        auth_header = headers.get('Authorization', {})\n        if not isinstance(auth_header, dict):\n            return None\n        \n        # Check if JWT token is valid (simplified validation)\n        jwt_token = auth_header.get('jwt')\n        user_info = auth_header.get('user')\n        \n        if jwt_token and user_info:\n            # Simple validation: check if JWT contains user name and today's date\n            if isinstance(user_info, dict) and 'name' in user_info:\n                expected_token = user_info['name'] + str(datetime.date.today())\n                if jwt_token == expected_token:\n                    return user_info\n        \n        return None\n\n    def set_current_user_info_and_log(self, user):\n        \"\"\"\n        Set the current user information and log the access.\n        :param user: dict, the user information\n        :return: None\n        \"\"\"\n        if not user:\n            return\n        \n        self.current_user = user\n        \n        # Store user info\n        user_id = user.get('id') or user.get('user_id') or user.get('name')\n        if user_id:\n            self.users[user_id] = user\n        \n        # Create log entry\n        log_entry = {\n            'user_info': user,\n            'action': 'access',\n            'timestamp': datetime.datetime.now()\n        }\n        self.logs.append(log_entry)\n        \n        # Log the access\n        logging.info(f\"User access logged: {user}\")",
+    "guided": "import logging\nimport datetime\n\nclass AccessGatewayFilter:\n\n    def __init__(self):\n        self.users = {}  # Dict for efficient user lookup by ID\n        self.current_user = None\n        self.jwt_tokens = []\n        self.filters = {}  # Dict for filter configuration\n        self.logs = []\n\n    def filter(self, request):\n        # Gateway filter logic for request processing\n        if not request:\n            return None\n        \n        # Apply any configured filters\n        for filter_name, filter_config in self.filters.items():\n            if not self._apply_filter(request, filter_config):\n                return None\n        \n        return request\n    \n    def _apply_filter(self, request, filter_config):\n        # Helper method to apply individual filter\n        if isinstance(filter_config, dict):\n            for key, value in filter_config.items():\n                if hasattr(request, key) and getattr(request, key) != value:\n                    return False\n        return True\n\n    def is_start_with(self, request_uri):\n        if request_uri is None:\n            return False\n        \n        # Check if request URI starts with any configured prefixes\n        for filter_config in self.filters.values():\n            if isinstance(filter_config, dict) and 'prefix' in filter_config:\n                prefix = filter_config['prefix']\n                if str(request_uri).startswith(str(prefix)):\n                    return True\n        return False\n\n    def get_jwt_user(self, request):\n        if not request:\n            return None\n        \n        # Extract token from request (assuming it has a token attribute or header)\n        token = None\n        if hasattr(request, 'token'):\n            token = request.token\n        elif hasattr(request, 'headers') and 'Authorization' in request.headers:\n            auth_header = request.headers['Authorization']\n            if auth_header.startswith('Bearer '):\n                token = auth_header[7:]\n        \n        if not token:\n            return None\n        \n        # Find user associated with JWT token\n        for jwt_entry in self.jwt_tokens:\n            if isinstance(jwt_entry, dict) and jwt_entry.get('token') == token:\n                return jwt_entry.get('user')\n        return None\n\n    def set_current_user_info_and_log(self, user):\n        if not user:\n            return\n        \n        self.current_user = user\n        \n        # Store user info with ID as key for efficient lookup\n        user_id = user.get('id') or user.get('user_id')\n        if user_id:\n            self.users[user_id] = user\n        \n        # Create log entry\n        log_entry = {\n            'user_info': user,\n            'action': 'user_access',\n            'timestamp': datetime.datetime.now()\n        }\n        self.logs.append(log_entry)\n        \n        # Log the access\n        logging.info(f\"User access logged: {user_id} at {log_entry['timestamp']}\")",
+    "resolved": "import logging\nimport datetime\n\nclass AccessGatewayFilter:\n    \"\"\"\n    This class is a filter used for accessing gateway filtering, primarily for authentication and access log recording.\n    \"\"\"\n\n    def __init__(self):\n        self.users = {}  # dict for efficient user lookup by ID\n        self.current_user = None\n        self.jwt_tokens = []\n        self.filters = {}  # dict for efficient filter lookup by key\n        self.logs = []\n\n    def filter(self, request):\n        \"\"\"\n        Filter the incoming request based on certain rules and conditions.\n        :param request: dict, the incoming request details\n        :return: bool, True if the request is allowed, False otherwise\n        >>> filter = AccessGatewayFilter()\n        >>> filter.filter({'path': '/login', 'method': 'POST'})\n        True\n        \"\"\"\n        if not isinstance(request, dict):\n            return False\n        \n        path = request.get('path', '')\n        method = request.get('method', '')\n        \n        # Allow login requests\n        if path == '/login' and method == 'POST':\n            return True\n        \n        # Check if path starts with allowed prefixes\n        if self.is_start_with(path):\n            # For API requests, check JWT token\n            if path.startswith('/api'):\n                user = self.get_jwt_user(request)\n                if user:\n                    self.set_current_user_info_and_log(user)\n                    return True\n                return False\n            return True\n        \n        return False\n\n    def is_start_with(self, request_uri):\n        \"\"\"\n        Check if the request URI starts with certain prefixes.\n        Currently, the prefixes being checked are \"/api\" and \"/login\".\n        :param request_uri: str, the URI of the request\n        :return: bool, True if the URI starts with certain prefixes, False otherwise\n        >>> filter = AccessGatewayFilter()\n        >>> filter.is_start_with('/api/data')\n        True\n        \"\"\"\n        if request_uri is None:\n            return False\n        \n        allowed_prefixes = [\"/api\", \"/login\"]\n        return any(str(request_uri).startswith(prefix) for prefix in allowed_prefixes)\n\n    def get_jwt_user(self, request):\n        \"\"\"\n        Get the user information from the JWT token in the request.\n        :param request: dict, the incoming request details\n        :return: dict or None, the user information if the token is valid, None otherwise\n        >>> filter = AccessGatewayFilter()\n        >>> filter.get_jwt_user({'headers': {'Authorization': {'user': {'name': 'user1'}, 'jwt': 'user1'+str(datetime.date.today())}}})\n        {'user': {'name': 'user1'}}\n        \"\"\"\n        if not isinstance(request, dict):\n            return None\n        \n        headers = request.get('headers', {})\n        auth_header = headers.get('Authorization', {})\n        \n        if isinstance(auth_header, dict):\n            # Check if it contains user info directly\n            if 'user' in auth_header:\n                return auth_header['user']\n            \n            # Check JWT token against stored tokens\n            jwt_token = auth_header.get('jwt')\n            if jwt_token:\n                for jwt_entry in self.jwt_tokens:\n                    if isinstance(jwt_entry, dict) and jwt_entry.get('token') == jwt_token:\n                        return jwt_entry.get('user')\n        \n        return None\n\n    def set_current_user_info_and_log(self, user):\n        \"\"\"\n        Set the current user information and log the access.\n        :param user: dict, the user information\n        :return: None\n        >>> filter = AccessGatewayFilter()\n        >>> user = {'name': 'user1', 'address': '127.0.0.1'}\n        >>> filter.set_current_user_info_and_log(user)\n        \"\"\"\n        if not user:\n            return\n        \n        self.current_user = user\n        \n        # Store user in users dict for efficient lookup\n        user_id = user.get('id') or user.get('user_id') or user.get('name')\n        if user_id:\n            self.users[user_id] = user\n        \n        # Create log entry\n        log_entry = {\n            'user_info': user,\n            'action': 'access_granted',\n            'timestamp': datetime.datetime.now()\n        }\n        self.logs.append(log_entry)\n        \n        # Log the access\n        logging.info(f\"User access logged: {user.get('name', 'Unknown')} at {log_entry['timestamp']}\")"
+  },
+  "cost": 0.090657
+}

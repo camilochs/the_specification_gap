@@ -1,0 +1,338 @@
+{
+  "task_id": "ClassEval_23",
+  "class_name": "CombinationCalculator",
+  "group_a": [
+    "count",
+    "select",
+    "_select"
+  ],
+  "group_b": [
+    "count_all",
+    "select_all"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.9230769230769231,
+        "passed": 24,
+        "total": 26,
+        "per_test": {
+          "test_count PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "15%]",
+          "test_count_5 PASSED [": "19%]",
+          "test_count_all PASSED [": "23%]",
+          "test_count_all_2 PASSED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 PASSED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select PASSED [": "42%]",
+          "test_select_2 PASSED [": "46%]",
+          "test_select_3 PASSED [": "50%]",
+          "test_select_4 PASSED [": "53%]",
+          "test_select_5 PASSED [": "57%]",
+          "test_select_all PASSED [": "61%]",
+          "test_select_all_2 PASSED [": "65%]",
+          "test_select_all_3 PASSED [": "69%]",
+          "test_select_all_4 PASSED [": "73%]",
+          "test_select_all_5 PASSED [": "76%]",
+          "test_select2 PASSED [": "80%]",
+          "test_select2_2 PASSED [": "84%]",
+          "test_select2_3 PASSED [": "88%]",
+          "test_select2_4 PASSED [": "92%]",
+          "test_select2_5 PASSED [": "96%]",
+          "test_main PASSED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5769230769230769,
+        "passed": 15,
+        "total": 26,
+        "per_test": {
+          "test_count PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "15%]",
+          "test_count_5 PASSED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 FAILED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select FAILED [": "42%]",
+          "test_select_2 FAILED [": "46%]",
+          "test_select_3 FAILED [": "50%]",
+          "test_select_4 FAILED [": "53%]",
+          "test_select_5 FAILED [": "57%]",
+          "test_select_all PASSED [": "61%]",
+          "test_select_all_2 PASSED [": "65%]",
+          "test_select_all_3 PASSED [": "69%]",
+          "test_select_all_4 PASSED [": "73%]",
+          "test_select_all_5 PASSED [": "76%]",
+          "test_select2 PASSED [": "80%]",
+          "test_select2_2 PASSED [": "84%]",
+          "test_select2_3 PASSED [": "88%]",
+          "test_select2_4 PASSED [": "92%]",
+          "test_select2_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "datas": "self.datas = datas"
+      },
+      "init_b": {
+        "datas": "self.datas = datas",
+        "datas_dict": "self.datas_dict = {i: item for i, item in enumerate(datas)}"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.6538461538461539,
+        "passed": 17,
+        "total": 26,
+        "per_test": {
+          "test_count PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "15%]",
+          "test_count_5 PASSED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 PASSED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 PASSED [": "38%]",
+          "test_select PASSED [": "42%]",
+          "test_select_2 PASSED [": "46%]",
+          "test_select_3 PASSED [": "50%]",
+          "test_select_4 PASSED [": "53%]",
+          "test_select_5 PASSED [": "57%]",
+          "test_select_all FAILED [": "61%]",
+          "test_select_all_2 FAILED [": "65%]",
+          "test_select_all_3 FAILED [": "69%]",
+          "test_select_all_4 FAILED [": "73%]",
+          "test_select_all_5 FAILED [": "76%]",
+          "test_select2 PASSED [": "80%]",
+          "test_select2_2 PASSED [": "84%]",
+          "test_select2_3 PASSED [": "88%]",
+          "test_select2_4 PASSED [": "92%]",
+          "test_select2_5 PASSED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.23076923076923078,
+        "passed": 6,
+        "total": 26,
+        "per_test": {
+          "test_count FAILED [": "3%]",
+          "test_count_2 FAILED [": "7%]",
+          "test_count_3 FAILED [": "11%]",
+          "test_count_4 FAILED [": "15%]",
+          "test_count_5 FAILED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 FAILED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select PASSED [": "42%]",
+          "test_select_2 PASSED [": "46%]",
+          "test_select_3 PASSED [": "50%]",
+          "test_select_4 PASSED [": "53%]",
+          "test_select_5 PASSED [": "57%]",
+          "test_select_all FAILED [": "61%]",
+          "test_select_all_2 FAILED [": "65%]",
+          "test_select_all_3 FAILED [": "69%]",
+          "test_select_all_4 FAILED [": "73%]",
+          "test_select_all_5 FAILED [": "76%]",
+          "test_select2 FAILED [": "80%]",
+          "test_select2_2 FAILED [": "84%]",
+          "test_select2_3 FAILED [": "88%]",
+          "test_select2_4 PASSED [": "92%]",
+          "test_select2_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "datas": "self.datas = datas",
+        "m": "self.m = 0  # Number of elements in each combination"
+      },
+      "init_b": {
+        "datas": "self.datas = datas",
+        "n": "self.n = len(datas) if datas else 0"
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.4230769230769231,
+        "passed": 11,
+        "total": 26,
+        "per_test": {
+          "test_count PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "15%]",
+          "test_count_5 PASSED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 PASSED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select PASSED [": "42%]",
+          "test_select_2 PASSED [": "46%]",
+          "test_select_3 PASSED [": "50%]",
+          "test_select_4 PASSED [": "53%]",
+          "test_select_5 PASSED [": "57%]",
+          "test_select_all FAILED [": "61%]",
+          "test_select_all_2 FAILED [": "65%]",
+          "test_select_all_3 FAILED [": "69%]",
+          "test_select_all_4 FAILED [": "73%]",
+          "test_select_all_5 FAILED [": "76%]",
+          "test_select2 FAILED [": "80%]",
+          "test_select2_2 FAILED [": "84%]",
+          "test_select2_3 FAILED [": "88%]",
+          "test_select2_4 FAILED [": "92%]",
+          "test_select2_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.19230769230769232,
+        "passed": 5,
+        "total": 26,
+        "per_test": {
+          "test_count PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "15%]",
+          "test_count_5 PASSED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 FAILED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select FAILED [": "42%]",
+          "test_select_2 FAILED [": "46%]",
+          "test_select_3 FAILED [": "50%]",
+          "test_select_4 FAILED [": "53%]",
+          "test_select_5 FAILED [": "57%]",
+          "test_select_all FAILED [": "61%]",
+          "test_select_all_2 FAILED [": "65%]",
+          "test_select_all_3 FAILED [": "69%]",
+          "test_select_all_4 FAILED [": "73%]",
+          "test_select_all_5 FAILED [": "76%]",
+          "test_select2 FAILED [": "80%]",
+          "test_select2_2 FAILED [": "84%]",
+          "test_select2_3 FAILED [": "88%]",
+          "test_select2_4 FAILED [": "92%]",
+          "test_select2_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "datas": "self.datas = datas",
+        "n": "self.n = len(datas)"
+      },
+      "init_b": {
+        "datas": "self.datas = datas if isinstance(datas, list) else list(datas)",
+        "data_map": "self.data_map = {str(i): item for i, item in enumerate(self.datas)}"
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.5384615384615384,
+        "passed": 14,
+        "total": 26,
+        "per_test": {
+          "test_count PASSED [": "3%]",
+          "test_count_2 PASSED [": "7%]",
+          "test_count_3 PASSED [": "11%]",
+          "test_count_4 PASSED [": "15%]",
+          "test_count_5 PASSED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 PASSED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select PASSED [": "42%]",
+          "test_select_2 PASSED [": "46%]",
+          "test_select_3 PASSED [": "50%]",
+          "test_select_4 PASSED [": "53%]",
+          "test_select_5 PASSED [": "57%]",
+          "test_select_all PASSED [": "61%]",
+          "test_select_all_2 FAILED [": "65%]",
+          "test_select_all_3 FAILED [": "69%]",
+          "test_select_all_4 PASSED [": "73%]",
+          "test_select_all_5 PASSED [": "76%]",
+          "test_select2 FAILED [": "80%]",
+          "test_select2_2 FAILED [": "84%]",
+          "test_select2_3 FAILED [": "88%]",
+          "test_select2_4 FAILED [": "92%]",
+          "test_select2_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.19230769230769232,
+        "passed": 5,
+        "total": 26,
+        "per_test": {
+          "test_count FAILED [": "3%]",
+          "test_count_2 FAILED [": "7%]",
+          "test_count_3 FAILED [": "11%]",
+          "test_count_4 FAILED [": "15%]",
+          "test_count_5 FAILED [": "19%]",
+          "test_count_all FAILED [": "23%]",
+          "test_count_all_2 FAILED [": "26%]",
+          "test_count_all_3 FAILED [": "30%]",
+          "test_count_all_4 FAILED [": "34%]",
+          "test_count_all_5 FAILED [": "38%]",
+          "test_select PASSED [": "42%]",
+          "test_select_2 PASSED [": "46%]",
+          "test_select_3 PASSED [": "50%]",
+          "test_select_4 PASSED [": "53%]",
+          "test_select_5 PASSED [": "57%]",
+          "test_select_all FAILED [": "61%]",
+          "test_select_all_2 FAILED [": "65%]",
+          "test_select_all_3 FAILED [": "69%]",
+          "test_select_all_4 FAILED [": "73%]",
+          "test_select_all_5 FAILED [": "76%]",
+          "test_select2 FAILED [": "80%]",
+          "test_select2_2 FAILED [": "84%]",
+          "test_select2_3 FAILED [": "88%]",
+          "test_select2_4 FAILED [": "92%]",
+          "test_select2_5 FAILED [": "96%]",
+          "test_main FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "datas": "self.datas = datas",
+        "n": "self.n = len(datas)"
+      },
+      "init_b": {
+        "datas": "self.datas = {0: datas}"
+      }
+    }
+  },
+  "cost": 0.03585680000000002
+}

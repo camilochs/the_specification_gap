@@ -1,0 +1,552 @@
+{
+  "task_id": "ClassEval_18",
+  "class_name": "CamelCaseMap",
+  "n_tests": 37,
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 8.917111158370972
+      },
+      "majority": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 15.10867190361023,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 15.10867190361023,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 5.41646409034729
+      },
+      "majority": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 11.835313081741333,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 11.835313081741333,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 5.326444149017334
+      },
+      "majority": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 11.268807888031006,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 1,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 2,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 3,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          },
+          {
+            "id": 4,
+            "pass_rate": 0.972972972972973,
+            "passed": 36,
+            "total": 37
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 0.972972972972973,
+        "passed": 36,
+        "total": 37,
+        "elapsed": 11.268807888031006,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 1.0,
+        "passed": 37,
+        "total": 37,
+        "elapsed": 3.7103302478790283
+      },
+      "majority": {
+        "pass_rate": 1.0,
+        "passed": 37,
+        "total": 37,
+        "elapsed": 9.801079988479614,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        },
+        "individual_results": [
+          {
+            "id": 0,
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37
+          },
+          {
+            "id": 1,
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37
+          },
+          {
+            "id": 2,
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37
+          },
+          {
+            "id": 3,
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37
+          },
+          {
+            "id": 4,
+            "pass_rate": 1.0,
+            "passed": 37,
+            "total": 37
+          }
+        ]
+      },
+      "divresolve": {
+        "pass_rate": 1.0,
+        "passed": 37,
+        "total": 37,
+        "elapsed": 9.801079988479614,
+        "divergence": {
+          "overall_score": 0.0,
+          "per_method": {
+            "__getitem__": 0.0,
+            "__setitem__": 0.0,
+            "__delitem__": 0.0,
+            "__iter__": 0.0,
+            "__len__": 0.0,
+            "_convert_key": 0.0,
+            "_to_camel_case": 0.0
+          },
+          "most_divergent": [
+            [
+              "__getitem__",
+              0.0
+            ],
+            [
+              "__setitem__",
+              0.0
+            ],
+            [
+              "__delitem__",
+              0.0
+            ],
+            [
+              "__iter__",
+              0.0
+            ],
+            [
+              "__len__",
+              0.0
+            ],
+            [
+              "_convert_key",
+              0.0
+            ],
+            [
+              "_to_camel_case",
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "cost": 0.039297
+}

@@ -1,0 +1,324 @@
+{
+  "task_id": "ClassEval_88",
+  "class_name": "TriCalculator",
+  "group_a": [
+    "cos",
+    "taylor",
+    "tan"
+  ],
+  "group_b": [
+    "factorial",
+    "sin"
+  ],
+  "levels": {
+    "L0": {
+      "single": {
+        "pass_rate": 0.7692307692307693,
+        "passed": 20,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 PASSED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 PASSED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 PASSED [": "42%]",
+          "test_taylor_2 PASSED [": "46%]",
+          "test_taylor_3 PASSED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 PASSED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 PASSED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 PASSED [": "76%]",
+          "test_tan_1 PASSED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 PASSED [": "88%]",
+          "test_tan_4 PASSED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.7692307692307693,
+        "passed": 20,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 PASSED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 PASSED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 PASSED [": "42%]",
+          "test_taylor_2 PASSED [": "46%]",
+          "test_taylor_3 PASSED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 PASSED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 PASSED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 PASSED [": "76%]",
+          "test_tan_1 PASSED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 PASSED [": "88%]",
+          "test_tan_4 PASSED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "precision": "self.precision = 20  # Number of terms in Taylor series"
+      }
+    },
+    "L1": {
+      "single": {
+        "pass_rate": 0.7692307692307693,
+        "passed": 20,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 PASSED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 PASSED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 PASSED [": "42%]",
+          "test_taylor_2 PASSED [": "46%]",
+          "test_taylor_3 PASSED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 PASSED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 PASSED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 PASSED [": "76%]",
+          "test_tan_1 PASSED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 PASSED [": "88%]",
+          "test_tan_4 PASSED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.7692307692307693,
+        "passed": 20,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 PASSED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 PASSED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 PASSED [": "42%]",
+          "test_taylor_2 PASSED [": "46%]",
+          "test_taylor_3 PASSED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 PASSED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 PASSED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 PASSED [": "76%]",
+          "test_tan_1 PASSED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 PASSED [": "88%]",
+          "test_tan_4 PASSED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "pi": "self.pi = math.pi"
+      },
+      "init_b": {}
+    },
+    "L2": {
+      "single": {
+        "pass_rate": 0.6153846153846154,
+        "passed": 16,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 PASSED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 PASSED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 FAILED [": "42%]",
+          "test_taylor_2 FAILED [": "46%]",
+          "test_taylor_3 FAILED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 FAILED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 PASSED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 PASSED [": "76%]",
+          "test_tan_1 PASSED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 PASSED [": "88%]",
+          "test_tan_4 PASSED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.5,
+        "passed": 13,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 PASSED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 PASSED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 FAILED [": "42%]",
+          "test_taylor_2 FAILED [": "46%]",
+          "test_taylor_3 FAILED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 FAILED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 PASSED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 PASSED [": "76%]",
+          "test_tan_1 FAILED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 FAILED [": "88%]",
+          "test_tan_4 FAILED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {
+        "precision": "self.precision = 10  # Default number of terms for Taylor series"
+      },
+      "init_b": {}
+    },
+    "L3": {
+      "single": {
+        "pass_rate": 0.3076923076923077,
+        "passed": 8,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 FAILED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 FAILED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 FAILED [": "42%]",
+          "test_taylor_2 FAILED [": "46%]",
+          "test_taylor_3 FAILED [": "50%]",
+          "test_taylor_4 FAILED [": "53%]",
+          "test_taylor_5 FAILED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 FAILED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 FAILED [": "76%]",
+          "test_tan_1 FAILED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 FAILED [": "88%]",
+          "test_tan_4 FAILED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "split": {
+        "pass_rate": 0.34615384615384615,
+        "passed": 9,
+        "total": 26,
+        "per_test": {
+          "test_cos_1 FAILED [": "3%]",
+          "test_cos_2 FAILED [": "7%]",
+          "test_cos_3 PASSED [": "11%]",
+          "test_cos_4 FAILED [": "15%]",
+          "test_cos_5 FAILED [": "19%]",
+          "test_factorial_1 PASSED [": "23%]",
+          "test_factorial_2 PASSED [": "26%]",
+          "test_factorial_3 PASSED [": "30%]",
+          "test_factorial_4 PASSED [": "34%]",
+          "test_factorial_5 PASSED [": "38%]",
+          "test_taylor_1 FAILED [": "42%]",
+          "test_taylor_2 FAILED [": "46%]",
+          "test_taylor_3 FAILED [": "50%]",
+          "test_taylor_4 PASSED [": "53%]",
+          "test_taylor_5 FAILED [": "57%]",
+          "test_sin_1 FAILED [": "61%]",
+          "test_sin_2 FAILED [": "65%]",
+          "test_sin_3 PASSED [": "69%]",
+          "test_sin_4 FAILED [": "73%]",
+          "test_sin_5 FAILED [": "76%]",
+          "test_tan_1 FAILED [": "80%]",
+          "test_tan_2 FAILED [": "84%]",
+          "test_tan_3 FAILED [": "88%]",
+          "test_tan_4 FAILED [": "92%]",
+          "test_tan_5 PASSED [": "96%]",
+          "test_tricalculator FAILED": "[100%]"
+        }
+      },
+      "conflicts": {
+        "num_conflicts": 0,
+        "types": {},
+        "details": []
+      },
+      "init_a": {},
+      "init_b": {
+        "cache": "self.cache = {}"
+      }
+    }
+  },
+  "cost": 0.026166399999999923
+}
