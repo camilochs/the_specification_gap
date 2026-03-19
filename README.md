@@ -8,8 +8,7 @@ This repository contains the experimental framework, benchmark data, and analysi
 
 - **`src/`** -- Core modules: LLM client wrapper and AST-based conflict detector
 - **`scripts/`** -- Experiment runners (spec sensitivity, conflict resolution, divergence analysis)
-- **`data/`** -- AmbigClass benchmark (101 tasks, 4 spec levels) and all experimental results
-- **`paper/`** -- LaTeX source and compiled PDF
+- **`data/`** -- AmbigClass benchmark (100 tasks, 4 spec levels) and all experimental results
 - **`tests/`** -- Unit tests
 
 ## Setup
@@ -56,7 +55,7 @@ make test-unit   # unit tests only
 
 ```
 data/
-├── ambigclass/                    # Benchmark: 101 tasks x 4 spec levels (L0-L3)
+├── ambigclass/                    # Benchmark: 100 tasks x 4 spec levels (L0-L3)
 ├── classeval/                     # Source ClassEval tasks
 ├── conflict_results/              # Conflict resolution experiment
 ├── divergence_results/            # Divergence analysis
